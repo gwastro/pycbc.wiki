@@ -1,9 +1,9 @@
-### Kernels ###
+### Algorithmic Steps ###
 We'll consider 3 of the kernels within the inner loop of the PyCBC analysis code.
 
  1. **correlate**
 
-     The kernel multiples a complex template and data segment together to create the 'correlation' vector
+     multiples a complex template and data segment together to create the 'correlation' vector
 
  2. **ifft**
 
@@ -33,5 +33,14 @@ Callback wishlist
 
 * Callbacks for input/output of intermediate steps in the FFT
 
+#### Notes on Benchmarking ####
+* CUDA 6.5
+* Vector sizes are 2^20 points single precision unless otherwise noted
+* FFT batching is not used. 
+* in-situ analysis on Gaussian data
+* Results obtained by running under COMPUTE_PROFILE=1 and parsing the resultant log files. 
+
 ### Tesla K10 Results ###
 
+1) No Callbacks 
+| gputime
