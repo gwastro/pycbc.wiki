@@ -35,12 +35,44 @@ Callback wishlist
 
 #### Notes on Benchmarking ####
 * CUDA 6.5
-* Vector sizes are 2^20 points single precision unless otherwise noted
+* Vector sizes are 2^20 points complex single precision unless otherwise noted
 * FFT batching is not used. 
 * in-situ analysis on Gaussian data
+* host performance and GPU dead time are ignored.
 * Results obtained by running under COMPUTE_PROFILE=1 and parsing the resultant log files. 
 
 ### Tesla K10 Results ###
+![](http://i60.tinypic.com/28jij3k.png)
 
 1) No Callbacks 
-| gputime
+
+| Operation | Kernel | Average gputime (micro sec) | 
+| --------- | ------ | --------------- |
+| FFT | _ZN12spRadix0256B10k | 208.00 x 2|
+| FFT | _ZN12spRadix0016B10k | 180.25 |
+| Correlate | correlate | 175.18 |
+| Threshold | threshold_and_cluste | 75.41 |
+| Threshold | threshold_and_cluste |  5.14 |
+
+2) Fuse Correlate FFT
+
+| Operation | Kernel | Average gputime (micro sec) | 
+| --------- | ------ | --------------- |
+| FFT | _ZN12spRadix0256C18k (callback) | 319.51 |
+| FFT | _ZN12spRadix0256B10k | 198.09 |
+| FFT | _ZN12spRadix0016B10k | 181.27 |
+| Threshold | threshold_and_cluste | 75.48 |
+| Threshold | threshold_and_cluste |  5.23 |
+
+
+3) Fuse Correlate FFT, and return zeros for second half of vector
+
+| Operation | Kernel | Average gputime (micro sec) | 
+| --------- | ------ | --------------- |
+| FFT | _ZN12spRadix0256C18k (callback) | 254.62 |
+| FFT | _ZN12spRadix0256B10k | 198.03 |
+| FFT | _ZN12spRadix0016B10k | 181.27 |
+| Threshold | threshold_and_cluste | 75.58 |
+| Threshold | threshold_and_cluste |  5.14 |
+
+
