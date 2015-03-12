@@ -7,7 +7,7 @@ We'll consider 3 of the kernels within the inner loop of the PyCBC analysis code
 
  2. **ifft**
 
-     Using cuFFT, we take the correlation vector and inverse FFT it to produce an SNR time series.
+     Using cuFFT, we take the correlation vector and inverse FFT it to produce an SNR time series. This is a C2C out of place transform (2^20 points unless otherwise noted)
 
  3. **threshold**
 
