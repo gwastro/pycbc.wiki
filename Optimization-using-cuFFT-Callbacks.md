@@ -75,4 +75,17 @@ Callback wishlist
 | Threshold | threshold_and_cluste | 75.58 |
 | Threshold | threshold_and_cluste |  5.14 |
 
+#### Curious Results using Store Callback #####
+
+Adding a callback for the store operation has very strange results at the moment. Using the
+(3) load callback and adding a simple store callback that just writes out the results with no
+changes made, results in a very large performance regression in that last FFT kernel. One might
+expect there to be some overhead using the store callback, and so would be slightly slower
+than the (3) case alone. 
+
+| FFT | _ZN12spRadix0256C18k (load callback)| 254.61 |
+| FFT | _ZN12spRadix0256B10k | 198.12 |
+| FFT | _ZN12spRadix0016A18k (store callback) | 558.46 |
+| Threshold | threshold_and_cluste | 75.65 |
+| Threshold | threshold_and_cluste |  5.14 |
 
