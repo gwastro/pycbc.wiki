@@ -46,7 +46,7 @@ Callback wishlist
 
 1) No Callbacks 
 
-| Operation | Kernel | Average gputime (micro sec) | 
+| Operation | Kernel | Average gputime (µs) | 
 | --------- | ------ | --------------- |
 | FFT | _ZN12spRadix0256B10k | 208.00 x 2|
 | FFT | _ZN12spRadix0016B10k | 180.25 |
@@ -56,7 +56,7 @@ Callback wishlist
 
 2) Fuse Correlate FFT
 
-| Operation | Kernel | Average gputime (micro sec) | 
+| Operation | Kernel | Average gputime (µs) | 
 | --------- | ------ | --------------- |
 | FFT | _ZN12spRadix0256C18k (callback) | 319.51 |
 | FFT | _ZN12spRadix0256B10k | 198.09 |
@@ -67,7 +67,7 @@ Callback wishlist
 
 3) Fuse Correlate FFT, and return zeros for second half of vector
 
-| Operation | Kernel | Average gputime (micro sec) | 
+| Operation | Kernel | Average gputime (µs) | 
 | --------- | ------ | --------------- |
 | FFT | _ZN12spRadix0256C18k (callback) | 254.62 |
 | FFT | _ZN12spRadix0256B10k | 198.03 |
@@ -83,7 +83,7 @@ changes made, results in a very large performance regression in that last FFT ke
 expect there to be some overhead using the store callback, and so would be slightly slower
 than the (3) case alone. 
 
-| Operation | Kernel | Average gputime (micro sec) | 
+| Operation | Kernel | Average gputime (µs) | 
 | --------- | ------ | --------------- |
 | FFT | _ZN12spRadix0256C18k (load callback)| 254.61 |
 | FFT | _ZN12spRadix0256B10k | 198.12 |
