@@ -24,6 +24,8 @@ Future Variations that should be safe
 * Store template as real phase, calculate both phases within input callback
 * Store SNR timeseries as fp16
 * Move portion of thresholding code into output callback. 
+* Use exact non-zero input boundaries (How do we pass in the boundaries?)
+* Use exact non-corrupted output boundaries (How do we pass in the boundaries?)
 
 Future Variations that need accuracy checking
 
