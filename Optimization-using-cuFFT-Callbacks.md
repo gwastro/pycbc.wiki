@@ -83,6 +83,8 @@ changes made, results in a very large performance regression in that last FFT ke
 expect there to be some overhead using the store callback, and so would be slightly slower
 than the (3) case alone. 
 
+| Operation | Kernel | Average gputime (micro sec) | 
+| --------- | ------ | --------------- |
 | FFT | _ZN12spRadix0256C18k (load callback)| 254.61 |
 | FFT | _ZN12spRadix0256B10k | 198.12 |
 | FFT | _ZN12spRadix0016A18k (store callback) | 558.46 |
