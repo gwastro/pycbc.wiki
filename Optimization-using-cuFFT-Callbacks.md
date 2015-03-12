@@ -83,6 +83,8 @@ changes made, results in a very large performance regression in that last FFT ke
 expect there to be some overhead using the store callback, and so would be slightly slower
 than the (3) case alone. 
 
+##### Store callback that simply sets the output #####
+
 | Operation | Kernel | Average gputime (µs) | 
 | --------- | ------ | --------------- |
 | FFT | _ZN12spRadix0256C18k (load callback)| 254.61 |
@@ -91,3 +93,17 @@ than the (3) case alone.
 | Threshold | threshold_and_cluste | 75.65 |
 | Threshold | threshold_and_cluste |  5.14 |
 
+##### Store callback that does nothing (no output written at all!) #####
+
+Even if the store callback is a NOOP so that nothing is written to the output
+memory, it still seems to be anomalously slow. Even with some overhead,
+I would have expected this to be faster than the non-callback case as you save
+on the memory writes. 
+
+| Operation | Kernel | Average gputime (µs) | 
+| --------- | ------ | --------------- |
+| FFT | _ZN12spRadix0256C18k (load callback) | 254.97 |
+| FFT | _ZN12spRadix0256B10k | 197.76 |
+| FFT | _ZN12spRadix0016A18k (store callback) | 478.47 |
+| Threshold | threshold_and_cluste | 76.08 |
+| Threshold | threshold_and_cluste |  4.64 |
