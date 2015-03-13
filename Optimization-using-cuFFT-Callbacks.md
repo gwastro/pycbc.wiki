@@ -66,6 +66,18 @@ Callback wishlist
 | Threshold | threshold_and_cluste | 75.48 |
 | Threshold | threshold_and_cluste |  5.23 |
 
+    __device__ cufftComplex in_call(void* input, size_t offset,
+                                void* caller_info, void* shared) {
+        cufftComplex r;
+
+        cufftComplex s = ((cufftComplex*) input)[offset];
+        cufftComplex h = ((cufftComplex*) %s)[offset];
+
+        r.x = h.x * s.x + h.y * s.y;
+        r.y = h.x * s.y - h.y * s.x;
+
+        return r;
+    }
 
 3) Fuse Correlate FFT, and return zeros for second half of vector
 
@@ -77,6 +89,23 @@ Callback wishlist
 | Threshold | threshold_and_cluste | 75.58 |
 | Threshold | threshold_and_cluste |  5.14 |
 
+    __device__ cufftComplex in_call(void* input, size_t offset,
+                                void* caller_info, void* shared) {
+        if (offset > %s)
+            return (cufftComplex){0, 0};
+        else{
+            cufftComplex r;
+
+            cufftComplex s = ((cufftComplex*) input)[offset];
+            cufftComplex h = ((cufftComplex*) %s)[offset];
+
+            r.x = h.x * s.x + h.y * s.y;
+            r.y = h.x * s.y - h.y * s.x;
+
+            return r;
+        }
+
+    }
 #### Curious Results using Store Callback #####
 
 Adding a callback for the store operation has very strange results at the moment. Using the
@@ -95,6 +124,11 @@ than the (3) case alone.
 | Threshold | threshold_and_cluste | 75.65 |
 | Threshold | threshold_and_cluste |  5.14 |
 
+    __device__ void out_call(void *out, size_t offset, cufftComplex element,
+                             void *caller_info, void *shared){
+           ((cufftComplex*) out)[offset] = element;
+    }
+
 ##### Store callback that does nothing (no output written at all!) #####
 
 Even if the store callback is a NOOP so that nothing is written to the output
@@ -109,3 +143,7 @@ on the memory writes.
 | FFT | _ZN12spRadix0016A18k (store callback) | 478.47 |
 | Threshold | threshold_and_cluste | 76.08 |
 | Threshold | threshold_and_cluste |  4.64 |
+
+    __device__ void out_call(void *out, size_t offset, cufftComplex element,
+                             void *caller_info, void *shared){
+    }
