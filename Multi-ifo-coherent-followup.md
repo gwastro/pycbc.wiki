@@ -1,4 +1,4 @@
-# Offline PyCBC multi-ifo search with coherent followup
+# PyCBC Offline multi-ifo search with coherent followup
 
 ## Context
 
