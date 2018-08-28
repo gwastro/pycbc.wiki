@@ -1,5 +1,7 @@
 # PyCBC Offline multi-ifo search with coherent followup
 
+Note that this page is _publicly viewable_ so should not be used to record sensitive or confidential information.
+
 ## Context
 
 O3+ searches will involve 3+ advanced detectors taking data simultaneously (as did last ~month of O2).  [Dal Canton thesis (2015)](https://www.tib.eu/en/search/id/TIBKAT%3A836451694/Efficient-searches-for-spinning-compact-binaries/) indicates that for 3 or more ifos, an all-sky coherent search is more sensitive at given false alarm rate if sufficient computing power is available to search a dense sky grid.  (See also [Macleod et al. arXiv:1509.03426](https://arxiv.org/abs/1509.03426) for a coherent H1H2L1 search.)
