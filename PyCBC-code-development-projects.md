@@ -1,0 +1,5 @@
+Note that this page is _publicly viewable_ so should not be used to record sensitive or confidential information. 
+
+* [[PyCBC multi-detector search|Multi-ifo coherent followup]]
+* Project 2
+* ..
