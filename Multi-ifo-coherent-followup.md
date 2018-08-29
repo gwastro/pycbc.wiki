@@ -16,6 +16,10 @@ First steps towards this have been taken on [Marton's development branch](https:
 
 Future code development will proceed on the master branch of [PyCBC](https://github.com/gwastro/pycbc).
 
+### Background estimation
+
+1d time slides
+
 ## Prototyping & testing
 
 Synthetic / open 3-ifo data will be used for testing and comparison of sensitivity, methods paper etc.  For instance some chunks of O1 H1-L1 data with time-shifted O1 data relabelled (and relocated) to serve as V1. 
