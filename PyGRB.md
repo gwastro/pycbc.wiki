@@ -1,4 +1,4 @@
-# PyCBC Offline multi-ifo search with coherent followup
+# PyCBC multi-ifo coherent followup
 
 Note that this page is _publicly viewable_ so should not be used to record sensitive or confidential information.
 
