@@ -2,4 +2,4 @@
 
 [[Telecons]]
 
-[[Development projects]]
+[[PyCBC-code-development-projects]]
