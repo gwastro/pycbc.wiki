@@ -25,3 +25,11 @@
    * Simple implementation: Fisher's method, using fiducial "foreground time" (.01 * IFAR).
    * *Possibly better*: Take trials factor if additional ifos will reduce significance (might expect low snr)
    * *Possibly better*: Do a weighted combinations of p-values based on additional information (detector sensitivity, background).
+
+===== Testing Plan =====
+1) Verify FAR + pvalue combination gives self-consistent results (satisfies expected distribution)
+2) Verify production of coincidences, singles, and triples using Gaussian noise
+3) Verify that coinc files are understood and processed by gracedb and produce sensible results
+4) Verify coincidences on Gaussian noise + software injection.
+5) Repeat (4) with real noise and real events
+6) Run over long duration for stability + check distribution of triggers
