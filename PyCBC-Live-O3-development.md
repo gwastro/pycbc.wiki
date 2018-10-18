@@ -40,7 +40,7 @@
 
 #### Write methods paper
 1. Where?
-1. By when?
+1. By when? (Before first publication on O3 data would be nice!)
 
 (Don't need answers here yet, but this needs to be on the radar)
 
