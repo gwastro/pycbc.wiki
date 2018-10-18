@@ -33,3 +33,6 @@
 4) Verify coincidences on Gaussian noise + software injection.
 5) Repeat (4) with real noise and real events
 6) Run over long duration for stability + check distribution of triggers
+
+##### Write methods paper
+1) Where?
