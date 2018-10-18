@@ -26,7 +26,7 @@
    * *Possibly better*: Take trials factor if additional ifos will reduce significance (might expect low snr)
    * *Possibly better*: Do a weighted combinations of p-values based on additional information (detector sensitivity, background).
 
-===== Testing Plan =====
+===== Testing Plan
 1) Verify FAR + pvalue combination gives self-consistent results (satisfies expected distribution)
 2) Verify production of coincidences, singles, and triples using Gaussian noise
 3) Verify that coinc files are understood and processed by gracedb and produce sensible results
