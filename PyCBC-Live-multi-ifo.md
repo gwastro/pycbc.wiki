@@ -1,0 +1,27 @@
+### PyCBC Live Development
+
+#### Multi IFO Plan Outline #### 
+* Calculate all possible double coinc combinations
+* Pick "best" one
+* For all remaining IFOS calculate a p-value for the on-source time with the same template
+* combine double coinc FAR with pvalues from other ifos
+
+##### Methods and options for improvements #####
+* handling of singles
+   * *improvement*: handle case where one detector is non-vetoed by not the only "active" one.
+
+* Preparation of strain
+   * *improvement*: add in autogating
+
+* Calculation of the pvalue
+   * *improvement*: Better check of DQ in the background time
+
+* How to pick the "best" double coinc?
+   * Simple implementation: best far, largest SNR
+      * Downside: Larger trials factor
+   * *Possibly better*: Choose based on best instrument combination, past noise, sensitivity
+
+* How to combine FAR with pvalues from additional detectors?
+   * Simple implementation: Fisher's method, using fiducial "foreground time" (.01 * IFAR).
+   * *Possibly better*: Take trials factor if additional ifos will reduce significance (might expect low snr)
+   * *Possibly better*: Do a weighted combinations of p-values based on additional information (detector sensitivity, background).
