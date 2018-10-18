@@ -3,6 +3,6 @@ Note that this page is _publicly viewable_ so should not be used to record sensi
 * [[PyCBC offline multi-ifo coincident search]]
 * [[PyCBC offline multi-detector search via coherent followup|Multi-ifo coherent followup]]]
 * [[PyGRB|PyGRB]]
-* [[PyCBC Live - Multi IFO]]
+* [[PyCBC Live O3 Development]]
 * Project N
 * ..
