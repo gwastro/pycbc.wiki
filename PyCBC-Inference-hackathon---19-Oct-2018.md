@@ -11,3 +11,4 @@
   * Also add support for IFO-dep upper freq.
 * Add glitch + signal model - Bhooshan
 * Move data options to config file
+* Update unit tests in PR #2268 so it can be merged
