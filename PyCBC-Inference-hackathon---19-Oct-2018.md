@@ -1,6 +1,6 @@
-Action items
+## Action items
 
-Projects
+## Projects
 
 * Custom jump proposals - Alex Nitz
 * Support for ptemcee - Arunava
@@ -8,5 +8,5 @@ Projects
 * Support for cpnest - Sumit
 * ROQ support - Sebastian
 * IFO-dependent starting frequency for likelihood in config file - Stefan
- * Also add support for IFO-dep upper freq.
+  * Also add support for IFO-dep upper freq.
 * Add glitch + signal model - Bhooshan
