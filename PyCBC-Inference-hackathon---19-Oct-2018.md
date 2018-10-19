@@ -10,3 +10,4 @@
 * IFO-dependent starting frequency for likelihood in config file - Stefan
   * Also add support for IFO-dep upper freq.
 * Add glitch + signal model - Bhooshan
+* Move data options to config file
