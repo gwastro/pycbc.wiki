@@ -1,5 +1,3 @@
-## Action items
-
 ## Projects
 
 * Custom jump proposals - Alex Nitz
