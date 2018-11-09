@@ -4,6 +4,6 @@
 
 [[PyCBC-code-development-projects]]
 
-[[Making a merge request]]
+[[Making a pull request]]
 
 [[PyCBC-inference]]
