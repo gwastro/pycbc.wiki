@@ -1,1 +1,0 @@
-# How to make a merge request for the pycbc codebase

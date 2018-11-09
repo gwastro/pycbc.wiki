@@ -1,0 +1,1 @@
+# How to make a pull request for the pycbc codebase
