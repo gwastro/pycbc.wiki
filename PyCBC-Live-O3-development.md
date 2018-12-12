@@ -29,6 +29,8 @@
  * Additional Followup (Extra Credit)
    * plots of snr time series auto uploaded
    * plots of background, etc 
+
+ * Add ability to use SG chisq
  
 ##### Testing Plan
 1) Verify FAR + pvalue combination gives self-consistent results (satisfies expected distribution)
