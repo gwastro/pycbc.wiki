@@ -33,6 +33,8 @@
  * Add ability to use SG chisq
 
  * Save more metadata to the output HDF files: channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line.
+
+ * Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.
  
 ##### Testing Plan
 1) Verify FAR + pvalue combination gives self-consistent results (satisfies expected distribution)
