@@ -1,4 +1,4 @@
-Test combining pvalues with different fixed reference time using the fisher method.
+Test combining pvalues with a scaled reference time using the fisher method.
 
 ```
 import numpy, pylab
