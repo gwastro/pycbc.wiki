@@ -42,6 +42,8 @@ from numpy.random import seed
 seed(0)
 ```
 
+
+
 Compare (1) scaling reference time to taking (2) taking the max of the combined pvalue and original pvalue
 i.e. to minimize significance loss of certain candidates and (3) fisher method with fixed reference time.
 ```
