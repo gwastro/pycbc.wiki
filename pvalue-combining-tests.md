@@ -102,4 +102,4 @@ pylab.ylabel('Cumulative Rate')
 pylab.xlabel('IFAR (yrs)')
 pylab.savefig('combining.png')
 ```
-https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining.png
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/farchange.png)
