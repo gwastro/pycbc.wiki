@@ -38,6 +38,7 @@
  
 ##### Testing Plan
 1) Verify FAR + pvalue combination gives self-consistent results (satisfies expected distribution)
+    * [[pvalue combining tests]]
 2) Verify production of coincidences, singles, and triples using Gaussian noise
 3) Verify that coinc files are understood and processed by gracedb and produce sensible results
 4) Verify coincidences on Gaussian noise + software injection.
@@ -49,4 +50,6 @@
 1. By when? (Before first publication on O3 data would be nice!)
 
 (Don't need answers here yet, but this needs to be on the radar)
+
+
 
