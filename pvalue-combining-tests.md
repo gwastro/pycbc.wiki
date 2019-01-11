@@ -42,7 +42,7 @@ from numpy.random import seed
 seed(0)
 ```
 
-
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/farchange.png)
 
 Compare (1) scaling reference time to taking (2) taking the max of the combined pvalue and original pvalue
 i.e. to minimize significance loss of certain candidates and (3) fisher method with fixed reference time.
@@ -102,3 +102,4 @@ pylab.ylabel('Cumulative Rate')
 pylab.xlabel('IFAR (yrs)')
 pylab.savefig('combining.png')
 ```
+https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining.png
