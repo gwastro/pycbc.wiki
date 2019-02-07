@@ -40,14 +40,16 @@
 1) Verify FAR + pvalue combination gives self-consistent results (satisfies expected distribution)
     * [[pvalue combining tests]]
 2) Verify production of coincidences, singles, and triples using Gaussian noise
-3) Verify that coinc files are understood and processed by gracedb and produce sensible results
-4) Verify coincidences on Gaussian noise + software injection.
+3) Verify that coinc files are understood and processed by gracedb and produce sensible results (Bhooshan)
+4) Verify coincidences on Gaussian noise + software injection. (Bhooshan: Ongoing, Some issues)
 5) Repeat (4) with real noise and real events
 6) Run over long duration for stability + check distribution of triggers
+7) Data fetching and preprocessing to head node of MPI and then distribute (Bhooshan: Under development)
 
 #### Write methods paper
 1. Where?
-1. By when? (Before first publication on O3 data would be nice!)
+2. By when? (Before first publication on O3 data would be nice!)
+3. Paper with 5 detector network and for BNS and NSBH (q < 5) (may be)
 
 (Don't need answers here yet, but this needs to be on the radar)
 
