@@ -40,7 +40,7 @@
 1) Verify FAR + pvalue combination gives self-consistent results (satisfies expected distribution)
     * [[pvalue combining tests]]
 2) Verify production of coincidences, singles, and triples using Gaussian noise
-3) Verify that coinc files are understood and processed by gracedb and produce sensible results (Bhooshan, need recertification due to xml format change)
+3) Verify that coinc files are understood and processed by gracedb and produce sensible results (Bhooshan, need reverification due to xml format change)
 4) Verify coincidences on Gaussian noise + software injection. (Bhooshan: Ongoing, Some issues)
 5) Repeat (4) with real noise and real events
 6) Run over long duration for stability + check distribution of triggers
