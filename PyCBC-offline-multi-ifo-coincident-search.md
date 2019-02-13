@@ -2,7 +2,7 @@
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
-| Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic | Gareth | Trials factor 
+| Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic | Gareth | Trials factor done ([#2473](https://github.com/gwastro/pycbc/pull/2473)) |
 
 ## To-Done list
 * concidence finding
