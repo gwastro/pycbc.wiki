@@ -1,5 +1,30 @@
 # PyCBC offline multi ifo coincident search
 
+| Issue | description | Assigned to | Status |
+------------
+| Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic | Gareth | Trials factor 
+
+## To-Done list
+* concidence finding
+* Statmap
+* Statmap Inj
+* Combine_statmap
+
+## To-Do list
+* Multi-ifo ranking statistic
+  * both calculation and implementation need to be done
+  * (Trials factor done)
+* hdf_injfind (pull request submitted)
+* Output pages - list incomplete
+  * page_foundmissed
+  * page_segtable
+  * page_coinc_snrchi
+  * make_html_page (should not need updating, doesn't depend on workflow details)
+* Ensure optimal throughput of detector segments
+
+
+
+
 ## How does the code work
 
 The "[pycbc_create_offline_search_workflow](https://github.com/gwastro/pycbc/blob/master/bin/workflows/pycbc_create_offline_search_workflow)" executable creates the workflow.
@@ -42,20 +67,3 @@ The rank_method.coinc_multiifo is the used ranking statistic, currently only new
 * Once we have a combined backround, we need to get ifar values, that should be done similarly to pycbc_coinc_statmap, but it will need to be rewritten for the new background files and multiple detectors.
 * Need to set up injection finding.
 
-## To-Done list
-* concidence finding
-* Statmap
-* Statmap Inj
-* Combine_statmap
-
-## To-Do list
-* Multi-ifo ranking statistic
-  * both calculation and implementation need to be done
-  * (Trials factor done)
-* hdf_injfind (pull request submitted)
-* Output pages - list incomplete
-  * page_foundmissed
-  * page_segtable
-  * page_coinc_snrchi
-  * make_html_page (should not need updating, doesn't depend on workflow details)
-* Ensure optimal throughput of detector segments
