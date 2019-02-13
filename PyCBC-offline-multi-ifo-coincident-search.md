@@ -1,7 +1,7 @@
 # PyCBC offline multi ifo coincident search
 
 | Issue | description | Assigned to | Status |
-------------
+|---|---|---|---|
 | Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic | Gareth | Trials factor 
 
 ## To-Done list
