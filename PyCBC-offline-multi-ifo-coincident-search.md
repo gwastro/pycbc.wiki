@@ -21,6 +21,8 @@
 * Ensure optimal throughput of detector segments
 
 
+***
+
 
 
 ## How does the code work
