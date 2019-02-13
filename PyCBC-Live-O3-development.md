@@ -43,7 +43,7 @@
 3) Verify that coinc files are understood and processed by gracedb and produce sensible results (Bhooshan, need reverification due to xml format change)
 4) Verify coincidences on Gaussian noise + software injection. (Bhooshan: Ongoing, Some issues)
 5) Repeat (4) with real noise and real events 
-6) Run over long duration for stability + check distribution of triggers (Khun Sang: Will contribute to items 4,5 and 6 in ER14 and preO3 stage)
+6) Run over long duration for stability + check distribution of triggers (Khun Sang: Will contribute to items 4,5 and 6 in pre-ER14, ER14)
 7) Data fetching and preprocessing to head node of MPI and then distribute (Bhooshan: Under development)
 
 #### Write methods paper
