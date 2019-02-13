@@ -57,5 +57,5 @@ The rank_method.coinc_multiifo is the used ranking statistic, currently only new
   * page_foundmissed
   * page_segtable
   * page_coinc_snrchi
-  * make_html_page?
+  * make_html_page (should not need updating, doesn't depend on workflow details)
 * Ensure optimal throughput of detector segments
