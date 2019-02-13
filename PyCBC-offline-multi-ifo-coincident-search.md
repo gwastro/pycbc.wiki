@@ -5,7 +5,7 @@
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 | Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic | Gareth | Trials factor done ([#2473](https://github.com/gwastro/pycbc/pull/2473)) |
-| concidence finding | | Marton | Done |
+| concidence finding | [link to code](https://github.com/gwastro/pycbc/blob/master/bin/hdfcoinc/pycbc_multiifo_coinc_findtrigs)| Marton | Done  ([#2449](https://github.com/gwastro/pycbc/pull/2449))|
 | Statmap | | Marton | Done |
 | Statmap Inj | | Marton | I'm not 100% sure (Gareth) |
 | Combine_statmap | | Gareth | Done (link to PR) | 
