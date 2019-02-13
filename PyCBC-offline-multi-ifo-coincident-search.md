@@ -5,22 +5,17 @@
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 | Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic | Gareth | Trials factor done ([#2473](https://github.com/gwastro/pycbc/pull/2473)) |
-| concidence finding | | | Done |
-* Statmap
-* Statmap Inj
-* Combine_statmap
-
-## To-Do list
-* Multi-ifo ranking statistic
-  * both calculation and implementation need to be done
-  * (Trials factor done)
-* hdf_injfind (pull request submitted)
-* Output pages - list incomplete
+| concidence finding | | Marton | Done |
+| Statmap | | Marton | Done |
+| Statmap Inj | | Marton | I'm not 100% sure (Gareth) |
+| Combine_statmap | | Gareth | Done (link to PR) | 
+| hdf_injfind | find injections according to time input | | Gareth | pull request submitted - (link)
+| Output pages - list incomplete
   * page_foundmissed
   * page_segtable
   * page_coinc_snrchi
-  * make_html_page (should not need updating, doesn't depend on workflow details)
-* Ensure optimal throughput of detector segments
+  * make_html_page (should not need updating, doesn't depend on workflow details) | | | |
+| Ensure optimal throughput of detector segments | Need to ensure that all work goes together | all | ongoing|
 
 
 ***
