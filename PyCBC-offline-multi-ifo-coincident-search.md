@@ -9,7 +9,7 @@
 | Statmap | | Marton | Done |
 | Statmap Inj | | Marton |([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
-| hdf_injfind | find injections according to time input | | Gareth | pull request submitted - (link)
+| hdf_injfind | find injections according to time input | Gareth | PR submitted - ([#2499](https://github.com/gwastro/pycbc/pull/2499))
 | Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | | | |
 | Ensure optimal throughput of detector segments | Need to ensure that all work goes together | all | ongoing|
 
