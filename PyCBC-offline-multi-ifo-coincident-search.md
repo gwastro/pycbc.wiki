@@ -7,8 +7,8 @@
 | Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic | Gareth | Trials factor done ([#2473](https://github.com/gwastro/pycbc/pull/2473)) |
 | concidence finding | [link to code](https://github.com/gwastro/pycbc/blob/master/bin/hdfcoinc/pycbc_multiifo_coinc_findtrigs)| Marton | Done  ([#2449](https://github.com/gwastro/pycbc/pull/2449))|
 | Statmap | | Marton | Done |
-| Statmap Inj | | Marton | I'm not 100% sure (Gareth) |
-| Combine_statmap | | Gareth | Done (link to PR) | 
+| Statmap Inj | | Marton |([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
+| Combine_statmap | | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
 | hdf_injfind | find injections according to time input | | Gareth | pull request submitted - (link)
 | Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | | | |
 | Ensure optimal throughput of detector segments | Need to ensure that all work goes together | all | ongoing|
