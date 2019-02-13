@@ -10,7 +10,7 @@
 | Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | Combine coincidences from different combinations | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
 | hdf_injfind | find injections according to time input | Gareth | PR submitted - ([#2499](https://github.com/gwastro/pycbc/pull/2499))
-| Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | | Gareth (+ others?) | foundmissed has been started |
+| Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | Make output pretty, displaying all det combinations? currently hard-coded for H1L1 | Gareth (+ others?) | foundmissed has been started |
 | Ensure optimal throughput of detector segments | Need to ensure that all work goes together | all | ongoing|
 
 
