@@ -10,11 +10,7 @@
 | Statmap Inj | | Marton | I'm not 100% sure (Gareth) |
 | Combine_statmap | | Gareth | Done (link to PR) | 
 | hdf_injfind | find injections according to time input | | Gareth | pull request submitted - (link)
-| Output pages - list incomplete
-  * page_foundmissed
-  * page_segtable
-  * page_coinc_snrchi
-  * make_html_page (should not need updating, doesn't depend on workflow details) | | | |
+| Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | | | |
 | Ensure optimal throughput of detector segments | Need to ensure that all work goes together | all | ongoing|
 
 
