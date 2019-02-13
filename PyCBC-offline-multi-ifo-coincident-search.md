@@ -41,3 +41,21 @@ The rank_method.coinc_multiifo is the used ranking statistic, currently only new
    * Proposal: get the triggers from all sources (4 in case of 3 detectors). The triggers that come from only 2 detector times are left alone, and all triggers that come from 4 files (3 detector times) get a trials factor (/4) applied (similarly to [pycbc_combine_statmap](https://github.com/gwastro/pycbc/blob/master/bin/hdfcoinc/pycbc_combine_statmap)). This would require a ranking statistic that takes into account which detectors are online at a given time. Also, clustering should be done after this step (need to remove it from pycbc_multiifo_coinc_findtrigs).
 * Once we have a combined backround, we need to get ifar values, that should be done similarly to pycbc_coinc_statmap, but it will need to be rewritten for the new background files and multiple detectors.
 * Need to set up injection finding.
+
+## To-Done list
+* concidence finding
+* Statmap
+* Statmap Inj
+* Combine_statmap
+
+## To-Do list
+* Multi-ifo ranking statistic
+  * both calculation and implementation need to be done
+  * (Trials factor done)
+* hdf_injfind (pull request submitted)
+* Output pages - list incomplete
+  * page_foundmissed
+  * page_segtable
+  * page_coinc_snrchi
+  * make_html_page?
+* Ensure optimal throughput of detector segments
