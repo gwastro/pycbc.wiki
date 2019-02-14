@@ -9,9 +9,11 @@
 | Statmap |  | Marton | Done |
 | Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | Combine coincidences from different combinations | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
-| hdf_injfind | find injections according to time input | Gareth | PR submitted - ([#2499](https://github.com/gwastro/pycbc/pull/2499))
-| Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | Make output pretty, displaying all det combinations? currently hard-coded for H1L1 | Gareth (+ others?) | foundmissed has been started |
-| Ensure optimal throughput of detector segments | Need to ensure that all work goes together | all | ongoing|
+| Add combine_statmap to workflow | above code is currently not included in any workflow |  | Not started | 
+| hdf_injfind | match injections to times of coincidences | Gareth | PR submitted - ([#2499](https://github.com/gwastro/pycbc/pull/2499))|
+| Add hdf_injfind to workflow | make it possible to give `--ifos` as an input to hdf_injfind |  | not started |
+| Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | Make output pretty, displaying all det combinations? currently hard-coded for H1L1 | Gareth + Connor | foundmissed has been started |
+| Ensure optimal/consistent use of detector segments | Need to ensure that all work goes together and segment information is not repeated | all | ongoing ([Issue #2498](https://github.com/gwastro/pycbc/issues/2498)) |
 
 
 ***
