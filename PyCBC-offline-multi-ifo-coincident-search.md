@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic, multiple codes| Gareth | Trials factor done (part of [#2473](https://github.com/gwastro/pycbc/pull/2473)) |
 | coincidence finding | [link to code](https://github.com/gwastro/pycbc/blob/master/bin/hdfcoinc/pycbc_multiifo_coinc_findtrigs)| Marton | Done  ([#2449](https://github.com/gwastro/pycbc/pull/2449))|
-| Statmap |  | Marton | Done |
+| Statmap | Combine Coincs to map between stat and fap and hierarchical removal | Marton | Done |
 | Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | Combine coincidences from different combinations | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
 | Add combine_statmap to workflow | above code is currently not included in any workflow |  | Not started | 
