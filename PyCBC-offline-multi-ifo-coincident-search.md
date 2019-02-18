@@ -4,8 +4,10 @@
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
-| Multi-ifo ranking statistic| Calculate and implement Multi-ifo ranking statistic, multiple codes| Gareth | Trials factor done (part of [#2473](https://github.com/gwastro/pycbc/pull/2473)) |
-| coincidence finding | [link to code](https://github.com/gwastro/pycbc/blob/master/bin/hdfcoinc/pycbc_multiifo_coinc_findtrigs)| Marton | Done  ([#2449](https://github.com/gwastro/pycbc/pull/2449))|
+| Coincidence finding | [link to code](https://github.com/gwastro/pycbc/blob/master/bin/hdfcoinc/pycbc_multiifo_coinc_findtrigs)| Marton | Done  ([#2449](https://github.com/gwastro/pycbc/pull/2449))|
+| Default multi-ifo statistic|Calculate simple ranking stat and IFAR for each type of coinc, combine IFAR via trials factor| Gareth |Done (part of [#2473](https://github.com/gwastro/pycbc/pull/2473))|
+| Improved multi-ifo statistic:noise model| Calculate and implement noise element of multi-ifo ranking statistic | Gareth |Noise rate calculation underway |
+| Improved multi-ifo statistic:signal model| Calculate and implement signal element of multi-ifo ranking statistic | Gareth/+? |  |
 | Statmap | Combine Coincs to map between stat and fap and hierarchical removal | Marton | Done |
 | Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | Combine coincidences from different combinations | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
