@@ -15,7 +15,7 @@
 | hdf_injfind | match injections to times of coincidences | Gareth | PR submitted - ([#2499](https://github.com/gwastro/pycbc/pull/2499))|
 | Add hdf_injfind to workflow | make it possible to give `--ifos` as an input to hdf_injfind |  | not started |
 | Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | Make output pretty, displaying all det combinations? currently hard-coded for H1L1 | Gareth + Connor | foundmissed has been started |
-| Ensure optimal/consistent use of detector segments | Need to ensure that all work goes together and segment information is not repeated | all | ongoing ([Issue #2498](https://github.com/gwastro/pycbc/issues/2498)) |
+| Fix storage format of coinc segments in coinc code and jobs downstream | Don't have redundant/misleading information duplicated between different datasets | Marton (Gareth to check implications for downstream code) | ongoing ([Issue #2498](https://github.com/gwastro/pycbc/issues/2498)) |
 
 
 ***
