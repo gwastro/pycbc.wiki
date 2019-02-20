@@ -9,7 +9,7 @@
 | Improved multi-ifo statistic:noise model| Calculate and implement noise element of multi-ifo ranking statistic | Gareth |Noise rate calculation underway |
 | Improved multi-ifo statistic:signal model| Calculate and implement signal element of multi-ifo ranking statistic | Gareth/+? |  |
 | Statmap | Combine Coincs to map between stat and fap and hierarchical removal | Marton | Done |
-| Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
+| Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |Done ([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | Combine coincidences from different combinations | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
 | Add combine_statmap to workflow | above code is currently not included in any workflow |  | Not started | 
 | hdf_injfind | match injections to times of coincidences | Gareth | PR submitted - ([#2499](https://github.com/gwastro/pycbc/pull/2499))|
