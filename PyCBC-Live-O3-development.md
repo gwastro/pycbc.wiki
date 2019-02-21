@@ -16,7 +16,7 @@
 | Task | Description | Assigned to | Relevance + Status|
 |---|---|---|---|
 |Data fetching and precessing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Is it relevant for O3?? |
-|Autogating| Applying autogating to strain| | | 
+|Autogating| Applying autogating to strain| Liting Xiao | Liting needs help | 
 |SG Chisq| Use SG chisq and relevant statistics | | |
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| | |
 |Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | |
