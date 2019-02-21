@@ -1,0 +1,57 @@
+### PyCBC Live Development
+
+## To Do Table for O3/ER14
+
+| Issue | description | Assigned to | Status |
+|---|---|---|---|
+|Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | | |
+|Verify triggers: Simulated data| To check triple, double coincs and single trigger| | |
+|Verify triggers: Replay (real) data| To check triple, double coincs and single trigger| | |
+|Long duration for stability | To check lags, memory leaks | Tito, Khun Sang (?) | | 
+|GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Checked coinc file. Upload needs to cheked again|
+|Follow-up early trigger| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
+
+
+## Additional things
+| Task | Description | Assigned to | Relevance + Status|
+|---|---|---|---|
+|Data fetching and precessing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Is it relevant for O3?? |
+|Autogating| Applying autogating to strain| | | 
+|SG Chisq| Use SG chisq and relevant statistics | | |
+|Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| | |
+|Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | |
+|Trigger followup | Upload plots of trigger SNR time series and background | | |
+
+
+#### Multi IFO Plan Outline #### 
+* Calculate all possible double coinc combinations
+* Pick "best" one
+* For all remaining IFOS calculate a p-value for the on-source time with the same template
+* combine double coinc FAR with pvalues from other ifos
+
+##### Methods and options for improvements #####
+* handling of singles
+   * *improvement*: handle case where one detector is non-vetoed by not the only "active" one.
+
+* Preparation of strain
+   * *improvement*: add in autogating
+
+* Calculation of the pvalue
+   * *improvement*: Better check of DQ in the background time
+
+* How to pick the "best" double coinc?
+   * Simple implementation: best far, largest SNR
+      * Downside: Larger trials factor
+   * *Possibly better*: Choose based on best instrument combination, past noise, sensitivity
+
+* How to combine FAR with pvalues from additional detectors?
+   * Simple implementation: Fisher's method, using fiducial "foreground time" (.01 * IFAR).
+   * *Possibly better*: Take trials factor if additional ifos will reduce significance (might expect low snr)
+   * *Possibly better*: Do a weighted combinations of p-values based on additional information (detector sensitivity, background).
+
+#### Write methods paper
+1. Where?
+2. By when? (Before first publication on O3 data would be nice!)
+3. Paper with 5 detector network and for BNS and NSBH (q < 5) (may be)
+
+(Don't need answers here yet, but this needs to be on the radar)
