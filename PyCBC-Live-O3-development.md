@@ -10,6 +10,7 @@
 |Long duration for stability | To check lags, memory leaks | Tito, Khun Sang (?) | | 
 |GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Checked coinc file. Upload needs to cheked again|
 |Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
+|Phase-time-amp files for HLV| | |Tito has made the files, but how do we test them?|
 
 
 ## Additional things
