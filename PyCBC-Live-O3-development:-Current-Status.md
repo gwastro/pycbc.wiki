@@ -55,3 +55,5 @@
 3. Paper with 5 detector network and for BNS and NSBH (q < 5) (may be)
 
 (Don't need answers here yet, but this needs to be on the radar)
+
+Older page for reference: [[PyCBC-Live-O3-development]]
