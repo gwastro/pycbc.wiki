@@ -9,7 +9,7 @@
 |Verify triggers: Replay (real) data| To check triple, double coincs and single trigger| | |
 |Long duration for stability | To check lags, memory leaks | Tito, Khun Sang (?) | | 
 |GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Checked coinc file. Upload needs to cheked again|
-|Follow-up early trigger| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
+|Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
 
 
 ## Additional things
