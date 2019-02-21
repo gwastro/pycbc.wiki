@@ -18,11 +18,13 @@
 |---|---|---|---|
 |Data fetching and processing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Not necessary for O3 but good to investigate |
 |Autogating| Applying autogating to strain| Liting Xiao | Liting needs help | 
-|SG Chisq| Use SG chisq and relevant statistics | | |
+|SG Chisq| Use SG chisq and relevant statistics | | Sometimes in O3 |
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| | Good to have for rapid responses in O3|
 |Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | Minor improvement|
 |Trigger followup | Upload plots of trigger SNR time series and background | | Good to have for rapid responses in O3|
 | Run on Python 3 | | | Good to have towards end of 2019|
+|p_astro|PyCBC Live should become compatible with the code for generating p_astro in low latency| | Sometimes in O3|
+|Better handling of single-detector triggers| Signals loud in one detector but not others should generate triggers with an appropriate FAR| | Sometimes in O3 |
 
 
 #### Multi IFO Plan Outline #### 
