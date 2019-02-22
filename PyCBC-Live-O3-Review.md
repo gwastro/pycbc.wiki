@@ -16,7 +16,7 @@ Contact:
 
 Procedure: using either offline data or commissioning/ER data, wait for triggers to be uploaded (with all possible ifo combinations) and run BAYESTAR on them.
 
-Contact:
+Contact:Bhooshan
 
 ## Show that the sensitivity computed with injections is comparable to some reference
 
