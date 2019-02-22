@@ -4,7 +4,7 @@
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
-|Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | | |
+|Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex| |
 |Verify triggers: Simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers: Replay (real) data| To check triple, double coincs and single trigger| | |
 |Long duration for stability | To check lags, memory leaks | Tito, Khun Sang (?) | | 
