@@ -24,7 +24,7 @@ Reference could be the O2 PyCBC Live configuration, or O3 offline search.
 
 Procedure: TBD. Reuse the data/scripts for the O2 review?
 
-Contact:
+Contact: (Bhooshan ?: Already working on injections and testing)
 
 ## Show that the sensitivity increases with 3 detectors compared to 2
 
