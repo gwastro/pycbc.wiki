@@ -2,9 +2,9 @@
 
 ## Show that the analysis is stable on online data and has the accepted latency
 
-Procedure: let the pipeline run on commissioning/ER14 data and monitor the duty factor and the lag, making sure all combinations of detectors are explored.
+Procedure: let the pipeline run on commissioning/ER14 data and monitor the duty factor, lag and memory usage, making sure all combinations of detectors are explored.
 
-Contact:
+Contact: Tito
 
 ## Show that it produces false alarms at the expected rate
 
@@ -24,7 +24,7 @@ Reference could be the O2 PyCBC Live configuration, or O3 offline search.
 
 Procedure: TBD. Reuse the data/scripts for the O2 review?
 
-Contact: (Bhooshan ?: Already working on injections and testing)
+Contact: Bhooshan
 
 ## Show that the sensitivity increases with 3 detectors compared to 2
 
