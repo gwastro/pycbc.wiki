@@ -2,7 +2,7 @@
 
 ## Show that the analysis is stable on online data and has the accepted latency
 
-Procedure: let the pipeline run on commissioning/ER14 data and monitor the duty factor, lag and memory usage, making sure all combinations of detectors are explored.
+Procedure: let the pipeline run on O2 replay data and monitor the duty factor, lag and memory usage, making sure all combinations of detectors are explored.
 
 Contact: Tito
 
