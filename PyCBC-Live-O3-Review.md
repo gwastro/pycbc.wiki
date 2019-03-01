@@ -1,5 +1,7 @@
 # Review items for PyCBC Live analysis in O3
 
+The major difference from the O2 analysis is that triggers are now generated from all detectors. This works by first generating double coincidences from all possible detector pairs, then picking the most significant double, and finally using the SNR time series in the remaining detectors to [derive a p-value](https://github.com/gwastro/pycbc/wiki/pvalue-combining-tests), which is then used to modify the FAR of the original double coincidence.
+
 ## Show that the analysis is stable on online data and has the accepted latency
 
 Procedure: let the pipeline run on O2 replay data and monitor the duty factor, lag and memory usage, making sure all combinations of detectors are explored.
