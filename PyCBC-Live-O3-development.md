@@ -26,6 +26,7 @@
 | Run on Python 3 | | | Good to have towards end of 2019|
 |p_astro|PyCBC Live should become compatible with the code for generating p_astro in low latency| | Sometimes in O3|
 |Better handling of single-detector triggers| Signals loud in one detector but not others should generate triggers with an appropriate FAR| | Sometimes in O3 |
+| iDQ integration | Can low-latency iDQ info be used to improve VT? | | Hopefully in O3 |
 
 
 #### Multi IFO Plan Outline #### 
