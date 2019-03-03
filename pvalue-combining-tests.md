@@ -47,62 +47,96 @@ pylab.savefig('farchange_0p1_max.png')
 
 ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/farchange_0p1_max.png)
 
-Compare (1) scaling reference time to taking (2) taking the max of the combined pvalue and original pvalue
-i.e. to minimize significance loss of certain candidates and (3) fisher method with fixed reference time.
+Compare (1) scaling reference time to (2) fisher method with fixed reference time and (3) taking the max of the combined pvalue and original pvalue with trials factor to minimize significance of certain candidates. 
 ```
 import numpy, pylab
 from scipy.stats import combine_pvalues
 from numpy.random import uniform
 from numpy.random import seed
-seed(0)
+#seed(0)
 
 def ptof(p, ft):
-   return numpy.log(1.0-p) / -ft
+   return numpy.log(1.0 - p) / -ft
 
 def ftop(f, ft):
    return 1 - numpy.exp(-ft * f)
 
-size = 1000000
+def fisher_combine(p, q):
+    combvals = [combine_pvalues([v1, v2], method='fisher')[1] for v1, v2 in zip(p, q)]
+    return numpy.array(combvals)
 
+size = 200000
+
+# p1 represents 'original' result from 2-ifo bg
 p1 = uniform(0, 1, size=size)
+# p2 represents 3- or 3+n-ifo followup
 p2 = uniform(0, 1, size=size)
 
-cp = [combine_pvalues([v1, v2], method='fisher')[1] for v1, v2 in zip(p1, p2)]
-cp = numpy.array(cp)
+print 'Combining with Fisher'
+# combine (implicitly using actual livetime)
+cp = fisher_combine(p1, p2)
 
-ftime = .1 # Choosing units so this is a little over a month
-btime = ftime * size
+ftime = 0.1  # choosing units so this is a little over a month
+btime = ftime * size  # total time over all random trials
 
+# 'ifars' is original 2-ifo IFAR
 ifars = 1.0 / ptof(p1, ftime)
 cifars = 1.0 / ptof(cp, ftime)
 
-
+print 'Maximizing with trials factor'
+# maximize between original and adjusted IFAR and add trials factor
 mifars = numpy.maximum(ifars, cifars) / 2.0
-mifars.sort()
+
+# define cumulative rate to plot as y-axis for sorted output IFAR values
+crate = numpy.arange(size, 0, -1) / btime
+
+print 'Scaling and combining'
+
+fixedlt = False
+if fixedlt:
+    # first 'scaling' method uses a fixed notional livetime
+    lt = 0.5
+    # convert original FARs to notional p-values
+    p3 = ftop(1.0 / ifars, lt)
+    cp2 = fisher_combine(p3, p2)
+    sifar = 1.0 / ptof(cp2, lt)
+else:
+    # new 'scaling' method uses notional livetime of fac * 2-ifo IFAR
+    # the p-value corresponding to this is always 1 - exp(-fac)
+    # so calculate it for e.g. IFAR = foreground time
+    ifarfac = 0.02
+    lt = ifarfac * ifars
+    p3 = ftop(1./ftime, ifarfac * ftime)
+    cp2 = fisher_combine(p3 * numpy.ones_like(p2), p2)
+    sifar = 1.0 / ptof(cp2, lt)
 
 ifars.sort()
 cifars.sort()
-
-cnum = numpy.arange(size, 0, -1) / btime
-
-p3 = ftop(cnum, .01* 1.0/cnum)
-print p3
-p3 = p3[0]
-cp2 = [combine_pvalues([p3, v2], method='fisher')[1] for v2 in p2]
-cp2 = numpy.array(cp2)
-sifar = 1.0 / ptof(cp2, .01 * 1.0/cnum)
+mifars.sort()
 sifar.sort()
 
-pylab.plot(sifar, cnum, label='scaling')
-pylab.plot(mifars, cnum, label='max(combined, coinc)')
-pylab.plot(cifars, cnum, label='combined (Fisher)')
-pylab.plot(ifars, cnum, label='ifars uniform pvalues')
-pylab.plot(1./cnum, cnum, linestyle='--')
+if fixedlt:
+    pylab.plot(sifar, crate, label=r'scaling, $t=%.2g$' % lt, alpha=0.6)
+else:
+    pylab.plot(sifar, crate, label=r'scaling, $t=%.2g\times$IFAR$_0$' % ifarfac, alpha=0.6)
+pylab.plot(cifars, crate, label='combined (Fisher)', alpha=0.6)
+pylab.plot(mifars, crate, label='max(combined, coinc)', alpha=0.6)
+pylab.plot(ifars, crate, label='original ifars', alpha=0.6)
+pylab.plot(1./crate, crate, c='k', linestyle='--', label='1/IFAR', alpha=0.4)
 pylab.legend()
 pylab.xscale('log')
 pylab.yscale('log')
-pylab.ylabel('Cumulative Rate')
-pylab.xlabel('IFAR (yrs)')
-pylab.savefig('combining.png')
+pylab.ylabel('Cumulative Rate (/yr)')
+pylab.xlabel('IFAR (yr)')
+pylab.savefig('combining_0p02IFAR.png')
 ```
-![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining.png)
+
+IFAR check for combining via Fisher method with fixed livetime
+
+|0.02yr |0.05yr |0.1yr |0.5yr |
+|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02.png)|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05.png)|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1.png)|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5.png)|
+
+IFAR check for combining via Fisher method with implied livetime = const*2-ifo IFAR
+
+|0.02yr |0.05yr |0.1yr |0.5yr |
+|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02IFAR.png)|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05IFAR.png)|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1IFAR.png)|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5IFAR.png)|
