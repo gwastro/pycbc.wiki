@@ -1,5 +1,6 @@
-Test combining pvalues from 1) the 2-ifo time slide background estimate 2) the 3+-ifo (new)SNR time series followup, with a nominal analysis time using the Fisher method.
+Test combining pvalues from 1) the 2-ifo time slide background estimate 2) the 3+-ifo (new)SNR time series followup, using the Fisher method given a nominal analysis time.
 
+## Outcome of combining and maximizing
 ```
 import numpy, pylab
 from scipy.stats import combine_pvalues
@@ -47,7 +48,9 @@ pylab.savefig('farchange_0p1_max.png')
 
 ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/farchange_0p1_max.png)
 
-Compare (1) scaling reference time to (2) fisher method with fixed reference time and (3) taking the max of the combined pvalue and original pvalue with trials factor to minimize significance of certain candidates. 
+## Checking consistency
+
+Compare (1) scaling reference time to (2) fisher method with fixed reference time and (3) taking max of the combined pvalue and original pvalue with trials factor to minimize significance of certain candidates. 
 ```
 import numpy, pylab
 from scipy.stats import combine_pvalues
@@ -131,12 +134,22 @@ pylab.xlabel('IFAR (yr)')
 pylab.savefig('combining_0p02IFAR.png')
 ```
 
-IFAR check for combining via Fisher method with fixed livetime
+### IFAR checks for combining via Fisher method with fixed livetime
 
-| 0.02yr | 0.05yr | 0.1yr | 0.5yr |
-| ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02.png)|![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05.png) | ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1.png) | ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5.png) |
+0.02yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02.png) 
 
-IFAR check for combining via Fisher method with implied livetime = const*2-ifo IFAR
+0.05yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05.png) 
 
-| 0.02*IFAR | 0.05*IFAR | 0.1*IFAR | 0.5*IFAR |
-| ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02IFAR.png) |![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05IFAR.png) | ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1IFAR.png) | ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5IFAR.png) |
+0.1yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1.png)
+
+0.5yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5.png) 
+
+### IFAR checks for combining via Fisher method with implied livetime = const*2-ifo IFAR
+
+0.02 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02IFAR.png) 
+
+0.05 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05IFAR.png) 
+
+0.1 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1IFAR.png)
+
+0.5 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5IFAR.png) 
