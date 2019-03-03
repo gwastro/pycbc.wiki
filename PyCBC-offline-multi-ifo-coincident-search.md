@@ -12,9 +12,9 @@
 | Statmap | Combine Coincs to map between stat and fap and hierarchical removal | Marton | Done |
 | Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |Done ([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | Combine coincidences from different combinations | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
-| Add combine_statmap to workflow | above code is currently not included in any workflow |  | Not started | 
+| Add combine_statmap to workflow | above code is currently not included in any workflow | Marton | Started [#2539](https://github.com/gwastro/pycbc/pull/2539) | 
 | hdf_injfind | match injections to times of coincidences | Gareth | Done [#2499](https://github.com/gwastro/pycbc/pull/2499)|
-| Add hdf_injfind to workflow | make it possible to give `--ifos` as an input to hdf_injfind |  | not started |
+| Add hdf_injfind to workflow | make it possible to give `--ifos` as an input to hdf_injfind | Marton | Started [#2539](https://github.com/gwastro/pycbc/pull/2539) |
 | Output pages - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | Make output pretty, displaying all det combinations? currently hard-coded for H1L1 | Gareth + Connor | <ul><li>foundmissed merged ([#2516](https://github.com/gwastro/pycbc/pull/2516))</li><li>segtable Done ([#2519](https://github.com/gwastro/pycbc/pull/2519))</li><li>snrchi not started</li></ul> |
 | Fix storage format of coinc segments in coinc code and jobs downstream | Don't have redundant/misleading information duplicated between different datasets | Marton (Gareth to check implications for downstream code) | Done, PR [#2517](https://github.com/gwastro/pycbc/pull/2517) |
 
