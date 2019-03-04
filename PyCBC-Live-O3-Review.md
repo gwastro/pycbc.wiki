@@ -30,6 +30,9 @@ Procedure: TBD. Reuse the data/scripts for the O2 review?
 
 Contact: Bhooshan
 
+Scripts to run the example are on IUCAA cluster at: /home/bhooshan.gadre/work/pycbc_O3_online_test/injection/scripts
+(THe script with hw_inj will be finalize soon)
+
 ## Show that the sensitivity increases with 3 detectors compared to 2
 
 Optional?
