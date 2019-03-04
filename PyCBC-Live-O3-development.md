@@ -19,7 +19,7 @@
 |---|---|---|---|
 |Data fetching and processing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Not necessary for O3 but good to investigate |
 |Autogating| Applying autogating to strain| Liting Xiao | Liting needs help | 
-|SG Chisq| Use SG chisq and relevant statistics | | Sometimes in O3 |
+|SG Chisq| Use SG chisq and relevant statistics | Ian | https://github.com/gwastro/pycbc/pull/2542 |
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| | Good to have for rapid responses in O3|
 |Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | Minor improvement|
 |Trigger followup | Upload plots of trigger SNR time series and background | | Good to have for rapid responses in O3|
