@@ -7,7 +7,7 @@
 | Coincidence finding | [link to code](https://github.com/gwastro/pycbc/blob/master/bin/hdfcoinc/pycbc_multiifo_coinc_findtrigs)| Marton | Done  ([#2449](https://github.com/gwastro/pycbc/pull/2449))|
 | Foreground censor  | Remove coincs from 'closed box' single-ifo results plotted / followed up | ? | Not started |
 | Default multi-ifo statistic|Calculate simple ranking stat and IFAR for each type of coinc, combine IFAR via trials factor| Gareth |Done (part of [#2473](https://github.com/gwastro/pycbc/pull/2473))|
-| Improved multi-ifo statistic:noise model| Calculate and implement noise element of multi-ifo ranking statistic | Gareth |Noise rate calculation underway, ([#2509](https://github.com/gwastro/pycbc/pull/2509)) |
+| Improved multi-ifo statistic:noise & network sensitivity model| Calculate and implement noise element of multi-ifo ranking statistic | Gareth |see [[Multiifo-Ranking-Statistic-Development]] for components of this |
 | Improved multi-ifo statistic:signal model| Calculate and implement signal element of multi-ifo ranking statistic | Gareth/+? |  |
 | Statmap | Combine Coincs to map between stat and fap and hierarchical removal | Marton | Done |
 | Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton |Done ([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
