@@ -6,3 +6,4 @@
 | Approximation of network sensitivity from sigma^2 | Not yet, include in coinc_rate module | plot sensitivity vs time /mass/etc. compare to standard plots |
 | Add in network sensitivity into statistic | Not yet, into stat.py | Newstat vs previousstat as function of time/coinc type |
 | Signal extent over time difference | not yet coded, coinc_rate module | compare to noise trigger extent |
+| Proper combination of different types of coinc via statistic value (not FAR) | Will be in multiifo_combine_statmap | compare foundmissed/sensitivity before and after | 
