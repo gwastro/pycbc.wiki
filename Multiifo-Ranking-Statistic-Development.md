@@ -1,1 +1,8 @@
-| hello | hi |
+| Name of problem/issue | Status | Testing/Verification | 
+| --- | --- | --- |
+| Total noise rate for each type of coinc | started coded | predicted rate vs timeslide rate |
+| Relate total number of single triggers to thresholded fit | Not yet, set up plotting script | see distribution and fitting of below-threshold triggers | 
+| convert predicted noise rate into statistic | Not yet, write class in stat.py | plot newstat vs combined newsnr or similar |
+| Approximation of network sensitivity from sigma^2 | Not yet, include in coinc_rate module | plot sensitivity vs time /mass/etc. compare to standard plots |
+| Add in network sensitivity into statistic | Not yet, into stat.py | Newstat vs previousstat as function of time/coinc type |
+| Signal extent over time difference | not yet coded, coinc_rate module | compare to noise trigger extent |
