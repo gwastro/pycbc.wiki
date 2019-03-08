@@ -4,7 +4,7 @@
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
-|Reduce memory usage on master node| #2523 | Tito | Testing |
+|Reduce memory usage on master node| [#2523](https://github.com/gwastro/pycbc/pull/2523) | Alex/Tito | Done |
 |Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex| |
 |Verify triggers from simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers from O2 replay | To check triple, double coincs and single trigger| | |
