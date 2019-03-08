@@ -11,7 +11,7 @@
 |Verify stability of multidetector analysis | Check lag, duty factor and memory usage over time | Tito, Khun Sang (?) | Ongoing | 
 |GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Checked coinc file. Upload needs to cheked again|
 |Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
-|Phase-time-amp files for all HLV combinations | | Tito | Files created, to be tested on O2 replay |
+|Phase-time-amp files for all HLV combinations | | Tito | Under test |
 
 
 ## Additional things
