@@ -4,7 +4,7 @@
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
-|Reduce memory usage on master node| [#2523](https://github.com/gwastro/pycbc/pull/2523) | Alex/Tito | Done |
+|Reduce memory usage on master node| [#2523](https://github.com/gwastro/pycbc/pull/2523) | Alex/Tito | ✓ |
 |Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex| |
 |Verify triggers from simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers from O2 replay | To check triple, double coincs and single trigger| | |
@@ -20,7 +20,7 @@
 |Data fetching and processing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Not necessary for O3 but good to investigate |
 |Autogating| Applying autogating to strain| Liting Xiao | https://github.com/gwastro/pycbc/pull/2556 | 
 |SG Chisq| Use SG chisq and relevant statistics | Ian | https://github.com/gwastro/pycbc/pull/2542 |
-|Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| | Good to have for rapid responses in O3|
+|Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | Basically done in [#2538](https://github.com/gwastro/pycbc/pull/2538), should also save latency/duty factor. |
 |Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | Minor improvement|
 |Trigger followup | Upload plots of trigger SNR time series and background | | Good to have for rapid responses in O3|
 | Run on Python 3 | | | Good to have towards end of 2019|
