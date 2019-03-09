@@ -10,6 +10,10 @@ Procedure: let the pipeline run on O2 replay data and monitor the duty factor, l
 
 Contact: Tito
 
+Outcome: [daily cumulative distributions of lag](https://ldas-jobs.ligo.caltech.edu/~pycbc.live/O2_replay/)
+
+Signoff:
+
 ## Show that it produces false alarms at the expected rate
 
 Procedure: plot the rate of triggers vs their FAR after running on real data (possibly from the first item).
@@ -18,9 +22,11 @@ Contact:
 
 ## Show that triggers can be uploaded to GraceDB and that BAYESTAR can create skymaps
 
-Procedure: using either offline data or commissioning/ER data, wait for triggers to be uploaded (with all possible ifo combinations) and run BAYESTAR on them.
+Procedure: using the O2 replay analysis, wait for triggers to be uploaded (with all possible ifo combinations) and check that BAYESTAR completes successfully.
 
 Contact:
+
+Signoff:
 
 ## Show that the sensitivity computed with injections is comparable to some reference
 
@@ -43,13 +49,19 @@ Contact:
 
 ## Agree on configuration choices
 
+[Current configuration](https://git.ligo.org/ligo-cbc/pycbc-config/blob/master/O3/pycbc_live/run_ER14.sh)
+
 * Pregated/ungated strain
 * State/DQ channels and flags
 * SNR threshold, NewSNR threshold, GraceDB upload threshold
 * Choice of ranking statistic
 
+Signoff:
+
 ## Show effectualness of template bank with most up to date PSDs
 
 Procedure: banksim
 
-Contact:
+Contact: Soumen?
+
+Signoff:
