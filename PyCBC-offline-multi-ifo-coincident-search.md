@@ -66,3 +66,20 @@ The rank_method.coinc_multiifo is the used ranking statistic, currently only new
 * Once we have a combined backround, we need to get ifar values, that should be done similarly to pycbc_coinc_statmap, but it will need to be rewritten for the new background files and multiple detectors.
 * Need to set up injection finding.
 
+## Failing plotting codes
+
+The following plotting codes are currently known to fail.
+
+* pycbc_foreground_minifollowup - This runs once and sets up the minifollowups. Fixing this is priority amongst these as there will likely also be failures within the minifollowups dax. Looks like it's not understanding the new time format.
+* pycbc_page_foreground - This runs once and dumps the list of triggers in a table format. Looks like it's not understanding the new time format.
+* pycbc_page_ifar - This runs a bunch of times to make various counts vs FAR plots. This appears hardcoded for H1L1, so fails on the individual STATMAP files. It also fails on the combined STATMAP job as a bunch of the background stuff is not stored there. Not sure what plot we might want to make on the combined file.
+* pycbc_page_snrifar - This also runs a bunch of times and makes various statistic vs FAR plots. Some instances of this are running, but it fails when running on the combined STATMAP file. Might need to think about what we actually want in that case as not all of the background information is now stored.
+* pycbc_page_snrratehist - Same situation as `pycbc_page_snrifar`
+
+To see failures, if you have the current version of the code installed in CIT go to this directory:
+
+```
+/home/spxiwh/aLIGO/O3/devel/offline_multiifo/DEBUG_JOBS
+```
+
+and run `. ${EXECUTABLE_OF_CHOICE}_failure.sh`. The error message can be viewed from within this directory, but you can also copy the whole thing away to aid debugging.
