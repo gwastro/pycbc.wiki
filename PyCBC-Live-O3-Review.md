@@ -26,6 +26,9 @@ Procedure: using the O2 replay analysis, wait for triggers to be uploaded (with 
 
 Contact:
 
+Outcome:
+* [GW170817](https://gracedb-playground.ligo.org/events/G12239/view/)
+
 Signoff:
 
 ## Show that the sensitivity computed with injections is comparable to some reference
