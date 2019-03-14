@@ -4,11 +4,11 @@
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
-|Reduce memory usage on master node| [#2523](https://github.com/gwastro/pycbc/pull/2523) | Alex/Tito | ✓ |
+|Reduce memory usage on master node|  | Alex/Tito | [Done](https://github.com/gwastro/pycbc/pull/2523) |
 |Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex| |
 |Verify triggers from simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers from O2 replay | To check triple, double coincs and single trigger| | |
-|Verify stability of multidetector analysis | Check lag, duty factor and memory usage over time | Tito, Khun Sang (?) | Occasional periods of high lag still observed both in production and replay | 
+|Verify stability of multidetector analysis | Check lag, duty factor and memory usage over time | Tito, Khun Sang (?) | Stable over O(hours), need longer test | 
 |GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Uploading works, need to fix a few BAYESTAR-related bugs |
 |Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
 |Phase-time-amp files for all HLV combinations | | Tito | Under test |
@@ -22,7 +22,7 @@
 |Autogating| Applying autogating to strain| Liting Xiao | [#2556](https://github.com/gwastro/pycbc/pull/2556) Needs testing | 
 |SG Chisq| Use SG chisq and relevant statistics | Ian | [#2542](https://github.com/gwastro/pycbc/pull/2542) Needs testing |
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | Basically done in [#2538](https://github.com/gwastro/pycbc/pull/2538), should also save latency/duty factor. |
-|Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | Minor improvement|
+|Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | [Done](https://github.com/gwastro/pycbc/pull/2575)|
 |Trigger followup | Upload plots of trigger SNR time series and background | | Good to have for rapid responses in O3|
 | Run on Python 3 | | | Good to have towards end of 2019|
 |p_astro|PyCBC Live should become compatible with the code for generating p_astro in low latency| | Sometimes in O3|
