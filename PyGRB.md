@@ -7,3 +7,17 @@ PyGRB is a matched-filtering search that looks for CBC signals associated with s
 
 ## Development 
 We are making a coherent matched-filtering executable, called pycbc_multi_inspiral. Development work is in the fork repositories https://github.com/idorrington92/pycbc/tree/coherent_mfilter and https://github.com/a-r-williamson/pycbc/tree/coherent_mfilter. The plan is to first develop an executable to calculate the coherent SNR for a single sky point (a lot of progress has already been made towards achieving this), then to make it loop over a sky patch, and finally to add time slides. The postprocessing, which is very memory consuming, will be rewritten so that it uses hdf5 files, rather than xml ones.
+
+## To-Do
+| Issue | description | Assigned to | Status |
+|---|---|---|---|
+| Frame filelist must be a list of GWFs | Cache file functionality to be removed at some point in the nearish future | ? | Not started |
+| Remove precessing stuff from event manager | If we are sure we don't want precessing stuff, then there is no point event manager storing these values, so we should remove them. | Iain | Waiting for objections to removing this code |
+| Add chisq cut | At the moment the power chisq is calculated and saved but no cut is made | Iain | Not started |
+| Add other chisq tests | At the moment we only use the power chisq test. pycbc_multi_inspiral is (in theory) able to calculate the other chisq values if it is given the correct options (though this has not been tested). But at the moment the workflow generation script does not give it these values | Iain | Not started | 
+| Find a new reweighted SNR | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Iain with help from Ian and Steve and anyone else who has a bright idea | Thinking deeply about this | 
+| Circularly polarised coherent SNR | This requires a new function to replace the current projection matrix function. It needs find two matricies (left and right polarised), so will then require changes later in the code to apply both of these matrices. | Iain | Not started | 
+| Search over sky grid | At the moment we can only search over one sky point. | Tito agreed to this about 18 months ago, and I think did some work on it. Not sure how far he got. | Possibly started | 
+| Time slides | We need to implement long and short time slides. This will require changes to event manager: Keep track of which time slide we are on and to treat events from a different time slide as separate events | Iain | Not started | 
+| xml to hdf | Changing the postprocessing to use hdf instead of xml to speed things up. | Duncan | Not started | 
+| Postprocessing and webpage work | Ask Francesco, I can't remember | Francesco and his student | Don't know | 
