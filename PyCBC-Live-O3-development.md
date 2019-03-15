@@ -24,7 +24,7 @@
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | Basically done in [#2538](https://github.com/gwastro/pycbc/pull/2538), should also save latency/duty factor. |
 |Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | [Done](https://github.com/gwastro/pycbc/pull/2575)|
 |Trigger followup | Upload plots of trigger SNR time series and background | | Good to have for rapid responses in O3|
-| Run on Python 3 | | | Good to have towards end of 2019|
+| Run on Python 3 | | Tito | Good to have towards end of 2019|
 |p_astro|PyCBC Live should become compatible with the code for generating p_astro in low latency| | Sometimes in O3|
 |Better handling of single-detector triggers| Signals loud in one detector but not others should generate triggers with an appropriate FAR| | Sometimes in O3 |
 | iDQ integration | Can low-latency iDQ info be used to improve VT? | | Hopefully in O3 |
