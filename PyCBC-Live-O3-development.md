@@ -5,7 +5,7 @@
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 |Reduce memory usage on master node|  | Alex/Tito | [Done](https://github.com/gwastro/pycbc/pull/2523) |
-|Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex| |
+|Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex, Tito | [Seems to work](https://github.com/gwastro/pycbc/pull/2572), needs more testing |
 |Verify triggers from simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers from O2 replay | To check triple, double coincs and single trigger| | |
 |Verify stability of multidetector analysis | Check lag, duty factor and memory usage over time | Tito, Khun Sang (?) | Stable over O(hours), need longer test | 
