@@ -25,7 +25,7 @@
 
 The following plotting codes are currently known to fail.
 
-* pycbc_foreground_minifollowup - This runs once and sets up the minifollowups. Fixing this is priority amongst these as there will likely also be failures within the minifollowups dax. Looks like it's not understanding the new time format. Started by Marton [#2579](https://github.com/gwastro/pycbc/pull/2579)
+* pycbc_foreground_minifollowup - This runs once and sets up the minifollowups. Fixing this is priority amongst these as there will likely also be failures within the minifollowups dax. Looks like it's not understanding the new time format. Done by Marton [#2579](https://github.com/gwastro/pycbc/pull/2579)
 * pycbc_page_foreground - This runs once and dumps the list of triggers in a table format. Looks like it's not understanding the new time format.
 * pycbc_page_ifar - This runs a bunch of times to make various counts vs FAR plots. This appears hardcoded for H1L1, so fails on the individual STATMAP files. It also fails on the combined STATMAP job as a bunch of the background stuff is not stored there. Not sure what plot we might want to make on the combined file.
 * pycbc_page_snrifar - This also runs a bunch of times and makes various statistic vs FAR plots. Some instances of this are running, but it fails when running on the combined STATMAP file. Might need to think about what we actually want in that case as not all of the background information is now stored.
