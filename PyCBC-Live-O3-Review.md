@@ -10,7 +10,10 @@ Procedure: let the pipeline run on O2 replay data and monitor the duty factor, l
 
 Contact: Tito
 
-Outcome: [daily cumulative distributions of lag](https://ldas-jobs.ligo.caltech.edu/~pycbc.live/O2_replay/)
+Outcome:
+* [daily cumulative distributions of lag](https://ldas-jobs.ligo.caltech.edu/~pycbc.live/O2_replay/)
+* Memory usage appears stable.
+* Remaining lag issues when 3 detectors are observing, under investigation.
 
 Signoff:
 
