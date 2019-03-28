@@ -23,7 +23,7 @@ Procedure: plot the rate of triggers vs their FAR after running on replay data.
 
 Contact: Tito
 
-Outcome:
+Outcome: [preliminary plot showing agreement](https://ldas-jobs.ligo.caltech.edu/~tito/pycbc/live/rate_replay_2.png)
 
 Signoff:
 
