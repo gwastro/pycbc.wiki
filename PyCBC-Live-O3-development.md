@@ -9,7 +9,7 @@
 |Verify triggers from simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers from O2 replay | To check triple, double coincs and single trigger| | |
 |Verify stability of multidetector analysis | Check lag, duty factor and memory usage over time | Tito, Khun Sang (?) | Stable over O(hours), lag still often too high | 
-|GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Uploading works, need to fix a few BAYESTAR-related bugs |
+|GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Works |
 |Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
 |Phase-time-amp files for all HLV combinations | | Tito | Under test |
 
