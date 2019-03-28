@@ -19,9 +19,13 @@ Signoff:
 
 ## Show that it produces false alarms at the expected rate
 
-Procedure: plot the rate of triggers vs their FAR after running on real data (possibly from the first item).
+Procedure: plot the rate of triggers vs their FAR after running on replay data.
 
-Contact:
+Contact: Tito
+
+Outcome:
+
+Signoff:
 
 ## Show that triggers can be uploaded to GraceDB and that BAYESTAR can create skymaps
 
