@@ -57,7 +57,7 @@
    * *Possibly better*: Do a weighted combinations of p-values based on additional information (detector sensitivity, background).
 
 #### Write methods paper
-1. Where?
+1. Where?  here's a repo .. https://github.com/gwastro/pycbc_live_o3
 2. By when? (Before first publication on O3 data would be nice!)
 3. Paper with 5 detector network and for BNS and NSBH (q < 5) (may be)
 
