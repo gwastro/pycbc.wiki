@@ -59,7 +59,7 @@ Contact:
 
 ## Agree on configuration choices
 
-[Current configuration](https://git.ligo.org/ligo-cbc/pycbc-config/blob/master/O3/pycbc_live/run_ER14.sh)
+[Current configuration](https://git.ligo.org/ligo-cbc/pycbc-config/blob/master/O3/pycbc_live/run_O3.sh)
 
 * Pregated/ungated strain
 * State/DQ channels and flags
