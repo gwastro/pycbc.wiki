@@ -1,6 +1,6 @@
 ### PyCBC Live Development
 
-## [O3 Review page](wiki/PyCBC-Live-O3-Review)
+## [O3 Review page](https://github.com/gwastro/pycbc/wiki/PyCBC-Live-O3-Review)
 ## To Do Table for O3/ER14
 
 | Issue | description | Assigned to | Status |
