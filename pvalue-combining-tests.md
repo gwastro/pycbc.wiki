@@ -13,16 +13,15 @@ def ptof(p, ft):
     # calculates FAR corresponding to p-value 'p' and foreground time 'ft'
     return numpy.log(1.0-p) / -ft
 
-ftime = 0.1
+# use a fixed notional livetime to do conversions
+ftime = 0.0001
 # IFAR from 2-ifo coinc background estimate
-ifars = [0.01, 0.1, 1, 10, 100]
+ifars = [0.0001, 0.001, 0.01, 0.1, 1, 10]
 # 'added' p-values resulting from 3rd (etc.) ifo followup
 pvalues = numpy.logspace(-4, 0, num=50)
 
 for ifar in ifars:
-    # use a fixed notional livetime to do conversions
-    ftime = 0.1
-
+    # p-value from 2-ifo coinc IFAR
     p1 = ftop(1.0/ifar, ftime)
 
     # Fisher combination
@@ -46,7 +45,7 @@ pylab.legend()
 pylab.savefig('farchange_0p1_max.png')
 ```
 
-![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/farchange_0p1_max.png)
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/farchange_0p001_max.png)
 
 ## Checking consistency
 
