@@ -1,6 +1,13 @@
 Test combining pvalues from 1) the 2-ifo time slide background estimate 2) the 3+-ifo (new)SNR time series followup, using the Fisher method given a nominal analysis time.
 
 ## Outcome of combining and maximizing
+
+Procedure followed:
+1. Convert 2-ifo coinc IFAR to p-value (p1) using a notional livetime (eg 0.001yr ~ 9 hours)
+1. Combine p1 with p-value resulting from 3rd ifo SNR time series (p2) via Fisher method
+1. Convert this combined p-value back to IFAR
+1. Take the maximum of this combined IFAR and the original 2-ifo IFAR to avoid any event being made much less significant by 'followup', apply trials factor of 2 to the result.
+
 ```
 import numpy, pylab
 from scipy.stats import combine_pvalues
@@ -14,7 +21,7 @@ def ptof(p, ft):
     return numpy.log(1.0-p) / -ft
 
 # use a fixed notional livetime to do conversions
-ftime = 0.0001
+ftime = 0.001
 # IFAR from 2-ifo coinc background estimate
 ifars = [0.0001, 0.001, 0.01, 0.1, 1, 10]
 # 'added' p-values resulting from 3rd (etc.) ifo followup
