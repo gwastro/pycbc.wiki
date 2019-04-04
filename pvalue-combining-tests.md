@@ -56,7 +56,16 @@ pylab.savefig('farchange_0p1_max.png')
 
 ## Checking consistency
 
-Compare (1) scaling reference time to (2) fisher method with fixed reference time and (3) taking max of the combined pvalue and original pvalue with trials factor to minimize significance of certain candidates. 
+Here we do a Monte Carlo study of the consistency of the 'p-value combination' procedure above.  There are two parameters to consider: the rate of events for which this 'followup' is done, and the notional livetime `ftime` used to convert (I)FAR to p-value and back.  We describe the event rate via the waiting time `wt` to next event. 
+
+We will find that 
+1. If the notional/conversional livetime `ftime` >> inverse event rate `wt`, the 'combined' IFAR is not consistent; too many false alarms are produced. 
+2. If `ftime` << `wt` the 'combined' IFAR is over-conservative, too few false alarms. 
+3. If `ftime` == `wt` the 'combined' IFAR is consistent.
+4. If `ftime` = `k wt` for about 1<k<5, the 'combined IFAR' is still consistent.  I.e. the conversion livetime may be somewhat larger than the inverse event rate without problems emerging.  
+
+The script below compares (1) the original IFARs, (2) p-value combination via Fisher method with livetime = waiting time to next event (3) p-value combination via Fisher method with a _different_, fixed reference time, and (4) taking the max of combination IFAR with-fixed-reference-time and original IFAR, with trials factor 2. 
+We will consider a basic event rate of 10^4 per year, i.e. `wt` just below 1 hour. 
 ```
 import numpy, pylab
 from scipy.stats import combine_pvalues
@@ -85,12 +94,12 @@ print 'Combining with Fisher'
 # combine (implicitly using actual livetime)
 cp = fisher_combine(p1, p2)
 
-ftime = 0.1  # choosing units so this is a little over a month
-btime = ftime * size  # total time over all random trials
+wt = 0.1  # actual waiting time between events - choosing units so this is a little over a month
+btime = wt * size  # total time over all random trials
 
 # 'ifars' is original 2-ifo IFAR
-ifars = 1.0 / ptof(p1, ftime)
-cifars = 1.0 / ptof(cp, ftime)
+ifars = 1.0 / ptof(p1, wt)
+cifars = 1.0 / ptof(cp, wt)
 
 print 'Maximizing with trials factor'
 # maximize between original and adjusted IFAR and add trials factor
@@ -101,21 +110,21 @@ crate = numpy.arange(size, 0, -1) / btime
 
 print 'Scaling and combining'
 
-fixedlt = False
+fixedlt = True
 if fixedlt:
     # first 'scaling' method uses a fixed notional livetime
-    lt = 0.5
+    ftime = 0.5
     # convert original FARs to notional p-values
-    p3 = ftop(1.0 / ifars, lt)
+    p3 = ftop(1.0 / ifars, ftime)
     cp2 = fisher_combine(p3, p2)
-    sifar = 1.0 / ptof(cp2, lt)
+    sifar = 1.0 / ptof(cp2, ftime)
 else:
     # new 'scaling' method uses notional livetime of fac * 2-ifo IFAR
     # the p-value corresponding to this is always 1 - exp(-fac)
     # so calculate it for e.g. IFAR = foreground time
     ifarfac = 0.02
     lt = ifarfac * ifars
-    p3 = ftop(1./ftime, ifarfac * ftime)
+    p3 = ftop(1./ft, ifarfac * ft)
     cp2 = fisher_combine(p3 * numpy.ones_like(p2), p2)
     sifar = 1.0 / ptof(cp2, lt)
 
