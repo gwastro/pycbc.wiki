@@ -61,7 +61,7 @@ Here we do a Monte Carlo study of the consistency of the 'p-value combination' p
 We will find that 
 1. If the notional/conversional livetime `ftime` >> inverse event rate `wt`, the 'combined' IFAR is not consistent; too many false alarms are produced. 
 2. If `ftime` << `wt` the 'combined' IFAR is over-conservative, too few false alarms. 
-3. If `ftime` == `wt` the 'combined' IFAR is consistent.
+3. If `ftime` == `wt` the 'combined' IFAR is consistent or marginally conservative.
 4. If `ftime` = `k wt` for about 1<k<5, the 'combined IFAR' is still consistent.  I.e. the conversion livetime may be somewhat larger than the inverse event rate without problems emerging.  
 
 The script below compares (1) the original IFARs, (2) p-value combination via Fisher method with livetime = waiting time to next event (3) p-value combination via Fisher method with a _different_, fixed reference time, and (4) taking the max of combination IFAR with-fixed-reference-time and original IFAR, with trials factor 2. 
@@ -149,22 +149,22 @@ pylab.xlabel('IFAR (yr)')
 pylab.savefig('combining_0p02IFAR.png')
 ```
 
-### IFAR checks for combining via Fisher method with fixed livetime
+### Waiting time 0.001yr, conversion livetime 1e-4yr
 
-0.02yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02.png) 
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p001_0p0001) 
+The combined-via-Fisher-method IFAR and the max-with-trials-factor IFAR are both over-conservative. 
 
-0.05yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05.png) 
+### Waiting time 1e-4yr, conversion livetime 1e-4yr
 
-0.1yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1.png)
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p0001) 
+The combined-via-Fisher-method IFAR is completely consistent; the max-with-trials-factor IFAR is slightly conservative.  We think this is because the combined IFAR is correlated with the original IFAR, ie they do not represent completely independent trials. 
 
-0.5yr ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5.png) 
+### Waiting time 1e-4yr, conversion livetime 0.001yr
 
-### IFAR checks for combining via Fisher method with implied livetime = const*2-ifo IFAR
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p001) 
+The combined-via-Fisher-method IFAR is inconsistent; the max-with-trials-factor IFAR is somewhat less inconsistent but still clearly above the 1/IFAR line. 
 
-0.02 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p02IFAR.png) 
+### Waiting time 1e-4yr, conversion livetime 5e-4yr
 
-0.05 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p05IFAR.png) 
-
-0.1 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p1IFAR.png)
-
-0.5 x IFAR ![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_0p5IFAR.png) 
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p0005)
+The combined-via-Fisher IFAR is slightly inconsistent (small excess of false alarms), however the max-with-trials-factor step appears to remove essentially the entire excess. 
