@@ -65,7 +65,7 @@ We will find that
 4. If `ftime` = `k wt` for about 1<k<5, the 'combined IFAR' is still consistent.  I.e. the conversion livetime may be somewhat larger than the inverse event rate without problems emerging.  
 
 The script below compares (1) the original IFARs, (2) p-value combination via Fisher method with livetime = waiting time to next event (3) p-value combination via Fisher method with a _different_, fixed reference time, and (4) taking the max of combination IFAR with-fixed-reference-time and original IFAR, with trials factor 2. 
-We will consider a basic event rate of 10^4 per year, i.e. `wt` just below 1 hour. 
+We will consider a basic event rate of 10^4 per year, i.e. `wt` just below 1 hour.  (We also make a plot for a rate 10^3 per year as an illustrative case.)
 ```
 import numpy, pylab
 from scipy.stats import combine_pvalues
@@ -83,7 +83,7 @@ def fisher_combine(p, q):
     combvals = [combine_pvalues([v1, v2], method='fisher')[1] for v1, v2 in zip(p, q)]
     return numpy.array(combvals)
 
-size = 200000
+size = 500000
 
 # p1 represents 'original' result from 2-ifo bg
 p1 = uniform(0, 1, size=size)
@@ -94,16 +94,17 @@ print 'Combining with Fisher'
 # combine (implicitly using actual livetime)
 cp = fisher_combine(p1, p2)
 
-wt = 0.1  # actual waiting time between events - choosing units so this is a little over a month
+wt = 0.0001  # actual (average) waiting time between events
+# 0.1yr is a bit over a month
+# 0.01yr ~ 3.7 days
+# 0.001yr ~ 8.7h
+# 0.0001yr ~ 52min
+# 0.00001yr ~ 5.2min
 btime = wt * size  # total time over all random trials
 
 # 'ifars' is original 2-ifo IFAR
 ifars = 1.0 / ptof(p1, wt)
 cifars = 1.0 / ptof(cp, wt)
-
-print 'Maximizing with trials factor'
-# maximize between original and adjusted IFAR and add trials factor
-mifars = numpy.maximum(ifars, cifars) / 2.0
 
 # define cumulative rate to plot as y-axis for sorted output IFAR values
 crate = numpy.arange(size, 0, -1) / btime
@@ -112,8 +113,8 @@ print 'Scaling and combining'
 
 fixedlt = True
 if fixedlt:
-    # first 'scaling' method uses a fixed notional livetime
-    ftime = 0.5
+    # first method uses a fixed notional livetime
+    ftime = 0.0005
     # convert original FARs to notional p-values
     p3 = ftop(1.0 / ifars, ftime)
     cp2 = fisher_combine(p3, p2)
@@ -123,10 +124,14 @@ else:
     # the p-value corresponding to this is always 1 - exp(-fac)
     # so calculate it for e.g. IFAR = foreground time
     ifarfac = 0.02
-    lt = ifarfac * ifars
-    p3 = ftop(1./ft, ifarfac * ft)
+    ftime = ifarfac * ifars
+    # dummy IFAR value
+    p3 = ftop(1./wt, ifarfac * wt)
     cp2 = fisher_combine(p3 * numpy.ones_like(p2), p2)
-    sifar = 1.0 / ptof(cp2, lt)
+    sifar = 1.0 / ptof(cp2, ftime)
+
+# maximize between original and adjusted IFAR and add trials factor
+mifars = numpy.maximum(ifars, sifar) / 2.0
 
 ifars.sort()
 cifars.sort()
@@ -134,19 +139,19 @@ mifars.sort()
 sifar.sort()
 
 if fixedlt:
-    pylab.plot(sifar, crate, label=r'scaling, $t=%.2g$' % lt, alpha=0.6)
+    pylab.plot(sifar, crate, label=r'combined, livetime $t=%.2g$' % lt, alpha=0.6)
 else:
-    pylab.plot(sifar, crate, label=r'scaling, $t=%.2g\times$IFAR$_0$' % ifarfac, alpha=0.6)
-pylab.plot(cifars, crate, label='combined (Fisher)', alpha=0.6)
-pylab.plot(mifars, crate, label='max(combined, coinc)', alpha=0.6)
-pylab.plot(ifars, crate, label='original ifars', alpha=0.6)
+    pylab.plot(sifar, crate, label=r'combined, livetime $%.2g\times$IFAR$_0$' % ifarfac, alpha=0.6)
+#pylab.plot(cifars, crate, label='combined (Fisher)', alpha=0.6)
+pylab.plot(mifars, crate, label='max(combined,orig)/2', alpha=0.6)
+pylab.plot(ifars, crate, label='orig ifars', alpha=0.6)
 pylab.plot(1./crate, crate, c='k', linestyle='--', label='1/IFAR', alpha=0.4)
 pylab.legend()
 pylab.xscale('log')
 pylab.yscale('log')
 pylab.ylabel('Cumulative Rate (/yr)')
 pylab.xlabel('IFAR (yr)')
-pylab.savefig('combining_0p02IFAR.png')
+pylab.savefig('combining_wait0p0001_0p0005.png')
 ```
 
 ### Waiting time 0.001yr, conversion livetime 1e-4yr
