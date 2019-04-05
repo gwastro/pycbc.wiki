@@ -151,20 +151,20 @@ pylab.savefig('combining_0p02IFAR.png')
 
 ### Waiting time 0.001yr, conversion livetime 1e-4yr
 
-![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p001_0p0001) 
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p001_0p0001.png) 
 The combined-via-Fisher-method IFAR and the max-with-trials-factor IFAR are both over-conservative. 
 
 ### Waiting time 1e-4yr, conversion livetime 1e-4yr
 
-![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p0001) 
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p0001.png) 
 The combined-via-Fisher-method IFAR is completely consistent; the max-with-trials-factor IFAR is slightly conservative.  We think this is because the combined IFAR is correlated with the original IFAR, ie they do not represent completely independent trials. 
 
 ### Waiting time 1e-4yr, conversion livetime 0.001yr
 
-![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p001) 
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p001.png) 
 The combined-via-Fisher-method IFAR is inconsistent; the max-with-trials-factor IFAR is somewhat less inconsistent but still clearly above the 1/IFAR line. 
 
 ### Waiting time 1e-4yr, conversion livetime 5e-4yr
 
-![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p0005)
+![](https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/combining_wait0p0001_0p0005.png)
 The combined-via-Fisher IFAR is slightly inconsistent (small excess of false alarms), however the max-with-trials-factor step appears to remove essentially the entire excess. 
