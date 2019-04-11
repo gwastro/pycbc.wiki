@@ -87,4 +87,8 @@ pycbc_condition_strain \
 		--channel-name V1:FAKE_STRAIN \
 		--injection-file H1L1V1-INJECTIONS_BNS.xml.gz
 
+mkdir H1 L1 V1
+mv H1-FAKE_STRAIN-$(gpsstart)-16384.gwf H1/
+mv L1-FAKE_STRAIN-$(gpsstart)-16384.gwf L1/
+mv V1-FAKE_STRAIN-$(gpsstart)-16384.gwf V1/
 ```
