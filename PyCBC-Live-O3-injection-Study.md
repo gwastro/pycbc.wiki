@@ -41,3 +41,49 @@ lalapps_inspinj \
 ```
 
  - For optimal SNR: f-lower = 25
+
+### Generate fake strain data using PSDs and injections
+```
+gpsstart=1238500817
+gpsend=1238517201
+fs=2048
+
+# For H1
+pycbc_condition_strain \
+		--fake-strain-from-file H1_1238509009_asd.txt \
+		--fake-strain-seed 1234 \
+		--output-strain-file H1-FAKE_STRAIN-$(gpsstart)-16384.gwf \
+		--gps-start-time $(gpsstart) \
+		--gps-end-time $(gpsend) \
+		--sample-rate $(fs) \
+		--low-frequency-cutoff 20 \
+		--channel-name H1:FAKE_STRAIN \
+		--injection-file H1L1V1-INJECTIONS_BNS.xml.gz
+
+
+# For L1
+pycbc_condition_strain \
+		--fake-strain-from-file L1_1238509009_asd.txt \
+		--fake-strain-seed 2345 \
+		--output-strain-file L1-FAKE_STRAIN-$(gpsstart)-16384.gwf \
+		--gps-start-time $(gpsstart) \
+		--gps-end-time $(gpsend) \
+		--sample-rate $(fs) \
+		--low-frequency-cutoff 20 \
+		--channel-name L1:FAKE_STRAIN \
+		--injection-file H1L1V1-INJECTIONS_BNS.xml.gz
+
+
+# For V1
+pycbc_condition_strain \
+		--fake-strain-from-file V1_1238509009_asd.txt \
+		--fake-strain-seed 3456 \
+		--output-strain-file H1-FAKE_STRAIN-$(gpsstart)-16384.gwf \
+		--gps-start-time $(gpsstart) \
+		--gps-end-time $(gpsend) \
+		--sample-rate $(fs) \
+		--low-frequency-cutoff 20 \
+		--channel-name V1:FAKE_STRAIN \
+		--injection-file H1L1V1-INJECTIONS_BNS.xml.gz
+
+```
