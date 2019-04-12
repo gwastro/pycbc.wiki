@@ -24,7 +24,7 @@ Procedure: plot the rate of triggers vs their FAR after running on replay data.
 
 Contact: Tito
 
-Outcome: [preliminary plot showing agreement](https://ldas-jobs.ligo.caltech.edu/~tito/pycbc/live/rate_replay_2.png)
+Outcome: [plot showing agreement over 6 days](https://ldas-jobs.ligo.caltech.edu/~tito/pycbc/live/o3_initial_review/trigger_rate_replay.png)
 
 Signoff:
 
@@ -45,7 +45,7 @@ Reference could be the O2 PyCBC Live configuration, or O3 offline search.
 
 Procedure: TBD. Reuse the data/scripts for the O2 review?
 
-Contact: Bhooshan
+Contact: Bhooshan/Tito
 
 [wiki page](https://github.com/gwastro/pycbc/wiki/PyCBC-Live-O3-injection-Study)
 
@@ -61,10 +61,15 @@ Contact:
 
 [Current configuration](https://git.ligo.org/ligo-cbc/pycbc-config/blob/master/O3/pycbc_live/run_O3.sh)
 
-* Pregated/ungated strain
-* State/DQ channels and flags
-* SNR threshold, NewSNR threshold, GraceDB upload threshold
-* Choice of ranking statistic
+* Uses pre-gated strain
+* State/DQ channels and flags as in O2
+ * New ETMX saturation flag for H and L not yet used
+ * Virgo's GOOD_DQ bit currently used as CAT2 rather than CAT1
+ * Florent's veto stream for PyCBC not yet used
+ * A [patch](https://github.com/gwastro/pycbc/pull/2636) is being tested to enable the above points
+* SNR and NewSNR thresholds lowered to 4.5
+* GraceDB upload threshold
+* Ranking statistic uses sine-Gaussian veto and phase-time-amplitude check for all detector pairs
 
 Signoff:
 
