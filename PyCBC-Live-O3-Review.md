@@ -63,10 +63,10 @@ Contact:
 
 * Uses pre-gated strain
 * State/DQ channels and flags as in O2
- * New ETMX saturation flag for H and L not yet used
- * Virgo's GOOD_DQ bit currently used as CAT2 rather than CAT1
- * Florent's veto stream for PyCBC not yet used
- * A [patch](https://github.com/gwastro/pycbc/pull/2636) is being tested to enable the above points
+    * New ETMX saturation flag for H and L not yet used
+    * Virgo's GOOD_DQ bit currently used as CAT2 rather than CAT1
+    * Florent's veto stream for PyCBC not yet used
+    * A [patch](https://github.com/gwastro/pycbc/pull/2636) is being tested to enable the above points
 * SNR and NewSNR thresholds lowered to 4.5
 * GraceDB upload threshold
 * Ranking statistic uses sine-Gaussian veto and phase-time-amplitude check for all detector pairs
