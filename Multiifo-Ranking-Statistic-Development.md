@@ -1,6 +1,6 @@
 | Name of problem/issue | Status | Testing/Verification | 
 | --- | --- | --- |
-| Total noise rate for each type of coinc | started coded | predicted rate vs timeslide rate |
+| Total noise rate for each type of coinc | started coded | [predicted rate vs timeslide rate](https://github.com/gwastro/pycbc/wiki/Multiifo-coincident-rate-estimation) |
 | Relate total number of single triggers to thresholded fit | Not yet, set up plotting script | see distribution and fitting of below-threshold triggers | 
 | convert predicted noise rate into statistic | Not yet, write class in stat.py | plot newstat vs combined newsnr or similar |
 | Approximation of network sensitivity from sigma^2 | Not yet, include in coinc_rate module | plot sensitivity vs time /mass/etc. compare to standard plots |
