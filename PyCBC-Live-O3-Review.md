@@ -35,7 +35,8 @@ Procedure: using the O2 replay analysis, wait for triggers to be uploaded (with 
 Contact:
 
 Outcome:
-* [GW170817](https://gracedb-playground.ligo.org/events/G12239/view/)
+* [GW170817](https://gracedb-playground.ligo.org/events/G12239/view/) (may disappear at some point)
+* [GW170814](https://gracedb-playground.ligo.org/events/G15714/view/) (may disappear at some point)
 
 Signoff:
 
@@ -47,7 +48,8 @@ Procedure: TBD. Reuse the data/scripts for the O2 review?
 
 Contact: Bhooshan/Tito
 
-[wiki page](https://github.com/gwastro/pycbc/wiki/PyCBC-Live-O3-injection-Study)
+[reanalysis of old O2 injections](https://www.lsc-group.phys.uwm.edu/ligovirgo/cbcnote/PycbcReviewCall20190412#Tests_with_O2_injections)
+[wiki page with O3-style injections](https://github.com/gwastro/pycbc/wiki/PyCBC-Live-O3-injection-Study)
 
 ## Show that the sensitivity increases with 3 detectors compared to 2
 
