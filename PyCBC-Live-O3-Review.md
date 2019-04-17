@@ -76,6 +76,7 @@ Contact:
 Signoff:
 
 ## Show effectualness of template bank with most up to date PSDs
+ * Template Bank is in used for ER14/EarlyO3 is [here](https://git.ligo.org/soumen.roy/HybridBankResults/tree/master/ER13/H1L1/OptFlow)
 
 Procedure: banksim
 
