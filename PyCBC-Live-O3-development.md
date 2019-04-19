@@ -20,17 +20,18 @@
 ## Additional things
 | Task | Description | Assigned to | Relevance + Status|
 |---|---|---|---|
-| Unit testing | | | As soon as possible |
+| Unit testing | | Tito | Basic check [done](https://github.com/gwastro/pycbc/pull/2571), can always be improved |
 |Data fetching and processing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Not necessary for O3 but good to investigate |
 |Autogating| Applying autogating to strain| Liting Xiao | [Done](https://github.com/gwastro/pycbc/pull/2627), needs testing | 
 |SG Chisq| Use SG chisq and relevant statistics | Ian | [Done](https://github.com/gwastro/pycbc/pull/2542), needs testing |
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | Basically done in [#2538](https://github.com/gwastro/pycbc/pull/2538), should also save latency/duty factor. |
 |Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | [Done](https://github.com/gwastro/pycbc/pull/2575)|
-|Trigger followup | Upload plots of trigger SNR time series and background | | Good to have for rapid responses in O3|
+|Trigger followup | Upload plots of trigger SNR time series and background | Ian | SNR series and PSD [done](https://github.com/gwastro/pycbc/pull/2628), background next |
 | Run on Python 3 | | Tito | Good to have towards end of 2019|
 |p_astro|PyCBC Live should become compatible with the code for generating p_astro in low latency| | Sometimes in O3|
 |Better handling of single-detector triggers| Signals loud in one detector but not others should generate triggers with an appropriate FAR| | Sometimes in O3 |
 | iDQ integration | Can low-latency iDQ info be used to improve VT? | | Hopefully in O3 |
+| Better state/DQ settings | More flexible per-detector settings and support for Virgo's veto streams | Tito | [Done](https://github.com/gwastro/pycbc/pull/2636) |
 
 
 #### Multi IFO Plan Outline #### 
