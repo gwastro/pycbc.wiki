@@ -41,8 +41,8 @@ To see failures, if you have the current version of the code installed in CIT go
 
 and run `. ${EXECUTABLE_OF_CHOICE}_failure.sh`. The error message can be viewed from within this directory, but you can also copy the whole thing away to aid debugging.
 
-## Presumed fixed plotting codes 
+## Plotting codes running in current workflow
 
-* pycbc_page_foundmissed - This runs a lot of times and makes found-missed injection diagnostic plots. I believe this code is now working (#2516, #2553, #2581)
-* pycbc_foreground_minifollowup - This is supposed to run once and set up the minifollowups. Fixing this is priority amongst these as there will likely also be failures within the minifollowups dax. Looks like it's not understanding the new time format. Done by Marton [#2579](https://github.com/gwastro/pycbc/pull/2579)
+* pycbc_page_foundmissed - This runs a lot of times and makes found-missed injection diagnostic plots.  (#2516, #2553, #2581)
+* pycbc_foreground_minifollowup - This runs once and sets up the minifollowups.  Done by Marton [#2579](https://github.com/gwastro/pycbc/pull/2579)
 
