@@ -28,9 +28,13 @@ mean **actual** noise coinc rate per template = 4.5e-7 Hz
 directory: `/home/tdent/o2/analysis/o3dev/a22/multiifo_20190419_expfit_decim_shuffle2/output`
 
 mean expected rate per template in different coincidences:
+
 Mean trigger rate in each template for HLV coincidences is 1.101e-10 Hz
+
 Mean trigger rate in each template for HL coincidences is 4.563e-07 Hz
+
 Mean trigger rate in each template for LV coincidences is 9.555e-07 Hz
+
 Mean trigger rate in each template for HV coincidences is 9.750e-07 Hz
 
 
@@ -41,8 +45,11 @@ directory: `/home/tdent/o2/analysis/o3dev/a20/multiifo_20190419_expfit_decim_shu
 mean expected rate per template in different coincidences:
 
 Mean trigger rate in each template for HLV coincidences is 1.095e-10 Hz
+
 Mean trigger rate in each template for HL coincidences is 4.550e-07 Hz
+
 Mean trigger rate in each template for LV coincidences is 9.524e-07 Hz
+
 Mean trigger rate in each template for HV coincidences is 9.712e-07 Hz
 
 * _O3 a1: 20 splitbanks, mchirp-sort, keep-loudest-interval=1.072, keep-loudest-num=50, minimal DQ_
