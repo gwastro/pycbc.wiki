@@ -15,24 +15,28 @@ This 'overestimate' is the predicted rate divided by the true rate, there may be
 ## 2-detector coincidence overestimate of trigger rates
 [[https://raw.githubusercontent.com/wiki/gwastro/pycbc/images/H1L1_overestimate_hist_fit_by_template.png| lt=H1L1 overestimate of trigger rates]]
 
-## Mean H1L1 coincidence rate from some example runs
+## Mean H1L1 expected coincidence rate from some example runs
 
 This rate can be used as a benchmark/constant standard for scaling rates from other ifo combinations and/or data periods to obtain numbers of order 1. 
 
-_O2 a22: 15 splitbanks, random-sort, keep-loudest-interval=1, keep-loudest-num=100_
+* directory `/home/tdent/o2/analysis/o3dev/a22/multiifo_20190406_klsgv/output`
+
+mean **actual** noise coinc rate per template = 4.5e-7 Hz
+
+* _O2 a22: 15 splitbanks, random-sort, keep-loudest-interval=1, keep-loudest-num=100_
 
 directory: `/home/tdent/o2/analysis/o3dev/a22/multiifo_20190419_expfit_decim_shuffle2/output`
 
-mean rate per template = (...) Hz
+mean expected rate per template = (...) Hz
 
-_O2 a20: 15 splitbanks, random-sort keep-loudest-interval=1, keep-loudest-num=100_
+* _O2 a20: 15 splitbanks, random-sort keep-loudest-interval=1, keep-loudest-num=100_
 
 directory: `/home/tdent/o2/analysis/o3dev/a20/multiifo_20190419_expfit_decim_shuffle/output`
 
-mean rate per template = (...) Hz
+mean expected rate per template = (...) Hz
 
-_O3 a1: 20 splitbanks, mchirp-sort, keep-loudest-interval=1.072, keep-loudest-num=50, minimal DQ_
+* _O3 a1: 20 splitbanks, mchirp-sort, keep-loudest-interval=1.072, keep-loudest-num=50, minimal DQ_
 
 directory: `/home/tdent/o3/analysis/c00_clean/hl/a1/redo_coinc/output`
 
-mean rate per template = (...) Hz
+mean expected rate per template = (...) Hz
