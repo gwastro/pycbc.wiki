@@ -17,13 +17,13 @@ This 'overestimate' is the predicted rate divided by the true rate, there may be
 
 ## Mean H1L1 expected coincidence rate from some example runs
 
-This rate can be used as a benchmark/constant standard for scaling rates from other ifo combinations and/or data periods to obtain numbers of order 1. 
+This rate can be used as a benchmark/constant standard for scaling rates from other ifo combinations and/or data periods to obtain numbers of order 1.  Here we look at a few recent runs representative of 2-OGC or O3 production settings.
 
 * directory `/home/tdent/o2/analysis/o3dev/a22/multiifo_20190406_klsgv/output`
 
 mean **actual** noise coinc rate per template = 4.5e-7 Hz
 
-* _O2 a22: 15 splitbanks, random-sort, keep-loudest-interval=1, keep-loudest-num=100_
+* _O2 a22: 15 splitbanks, random-sort, keep-loudest-interval=1, keep-loudest-num=100, coinc threshold 0.005_
 
 directory: `/home/tdent/o2/analysis/o3dev/a22/multiifo_20190419_expfit_decim_shuffle2/output`
 
@@ -38,7 +38,7 @@ LV coincidences is 9.555e-07 Hz
 HV coincidences is 9.750e-07 Hz
 
 
-* _O2 a20: 15 splitbanks, random-sort keep-loudest-interval=1, keep-loudest-num=100_
+* _O2 a20: 15 splitbanks, random-sort keep-loudest-interval=1, keep-loudest-num=100, coinc threshold 0.005_
 
 directory: `/home/tdent/o2/analysis/o3dev/a20/multiifo_20190419_expfit_decim_shuffle/output`
 
