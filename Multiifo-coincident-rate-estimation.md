@@ -52,7 +52,8 @@ LV coincidences is 9.524e-07 Hz
 
 HV coincidences is 9.712e-07 Hz
 
-* _O3 a1: 20 splitbanks, mchirp-sort, keep-loudest-interval=1.072, keep-loudest-num=50, minimal DQ_
+* _O3 a1: 20 splitbanks, mchirp-sort, keep-loudest-interval=1.072, keep-loudest-num=100, minimal DQ_, coinc threshold 0.002
 
-directory: `/home/tdent/o3/analysis/c00_clean/hl/a1/redo_coinc/output`
+directory:  `/home/tdent/o3/analysis/c00_clean/hlv/a1/initial/output`
 
+Mean HL coincidences per template: 4.985e-07
