@@ -1,6 +1,6 @@
 # Introduction to PyCBC Singularity Images
 
-Please read the [overview of containerization](https://tin6150.github.io/psg/blogger_container_hpc.html) for those not familir with container technology.
+Please read the [overview of containerization](https://tin6150.github.io/psg/blogger_container_hpc.html) for those not familiar with container technology.
 
 ## Building Singularity PyCBC Images
 
