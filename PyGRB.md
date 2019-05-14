@@ -21,3 +21,4 @@ We are making a coherent matched-filtering executable, called pycbc_multi_inspir
 | Time slides | We need to implement long and short time slides. This will require changes to event manager: Keep track of which time slide we are on and to treat events from a different time slide as separate events | Iain | Not started - except for the event id stuff mentioned above. | 
 | xml to hdf | Changing the postprocessing to use hdf instead of xml to speed things up. | Duncan | Started | 
 | Postprocessing and webpage work | Ask Francesco, I can't remember | Francesco and his student | Don't know | 
+| Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Works when run on head node. Testing it for a full analysis now. |
