@@ -20,5 +20,40 @@ We are making a coherent matched-filtering executable, called pycbc_multi_inspir
 | Search over sky grid | At the moment we can only search over one sky point. | Tito agreed to this about 18 months ago, and I think did some work on it. Not sure how far he got. | Iain has made the output file event ids to be sky grid/time slide friendly by making functionality to not save multiple single ifo triggers when they are repeated due to sky grid/time slide | 
 | Time slides | We need to implement long and short time slides. This will require changes to event manager: Keep track of which time slide we are on and to treat events from a different time slide as separate events | Iain | Not started - except for the event id stuff mentioned above. | 
 | xml to hdf | Changing the postprocessing to use hdf instead of xml to speed things up. | Duncan | Started | 
-| Postprocessing and webpage work | Ask Francesco, I can't remember | Francesco and his student | Don't know | 
+| Postprocessing and webpage work | Switch to PyCBC style webpage and webpage generation. | Francesco and his student Gino | [WIP](https://github.com/ginoContestabile/pycbc/tree/pygrb_pp_rewrite) | 
 | Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Works when run on head node. Testing it for a full analysis now. |
+
+## Results webpage
+There are 6 executables used in the PyGRB post-processing:
+1. pylal_cbc_cohptf_sbv_plotter
+1. pylal_cbc_cohptf_injcombiner
+1. pylal_cbc_cohptf_injfinder
+1. pylal_cbc_cohptf_trig_cluster
+1. pylal_cbc_cohptf_trig_combiner
+1. pylal_cbc_cohptf_efficiency
+
+Francesco and Gino are working on the first one, Duncan is rewriting 2-5, and the 6th one can be tackled at the end. The intention is to abandon PyLAL, moving everything to pycbc.
+
+pylal_cbc_cohptf_sbv_plotter produces many plots and the results webpage.  Since it had many lines of code that were repeated over and over, we began by writing two functions, one for timeseries plots and one for “scatter plots,” we removed the repeated lines of code and we called the two functions instead.  Right now we are relying on those two functions and creatgin single pycbc executables for individual plots (actually in some cases they generate 2: a zoomed in version and a standard version of the same plot).  While we do this, we are writing up a post-processing-only workflow generator that calls each executable and then collects all the plots in a pycbc style webpage ([e.g.](https://geo2.arcca.cf.ac.uk/~spxfp1/LVC/new_pygrb_webpage_workflow/)).  Therefore, once we are done writing all the plotting executables, we will have a post-processing workflow generator that can be pasted at the end of the offline GRB workflow generator.
+
+All this is happening on https://github.com/ginoContestabile/pycbc/tree/pygrb_pp_rewrite.  For now, we are gathering the exectuables in pycbc/bin/pygrb and all utils in pycbc/results/pygrb_plotting_utils.py.    Once we are done, we can move things around to better places.
+
+The work Duncan is about to complete will essentially change the input that all these plotting scripts need to handle (from xml to hdf5 format).  So what it would make sense for Cameron and/or Tessa to do, once Duncan is done, is to rewrite things like lines 85 to 157 of https://github.com/ginoContestabile/pycbc/blob/pygrb_pp_rewrite/bin/pygrb/pycbc_pygrb_plot_coh_coinc.  This is where all the input is read by one of the new plotting scripts (right now those lines are copied and pasted around, as it didn’t make sense to touch them much before the switch to hdf5).  You should redesign those lines so that they can read the new hdf5 files, and so that they call functions and use classes to be placed in pycbc/results/pygrb_plotting_utils.py.  Note that you will have to adjust the class defined in https://github.com/ginoContestabile/pycbc/blob/pygrb_pp_rewrite/pycbc/results/pygrb_plotting_utils.py#L106.
+
+I think that Duncan and Gino will more or less finish at the same time.  We should then merger their work, so that you guys can kick-start your tasks.  And then after that we can move on to pylal_cbc_cohptf_efficiency.
+
+For the record there are PyLAL dependencies here and there in PyGRB that we have to kill eventually.  In gwastro/pycbc/master we have:
+* pycbc/results/legacy_grb.py: from pylal import antenna
+* bin/pycbc_fit_sngl_trigs: from pylal import SnglInspiralUtils as sniuls
+* bin/pygrb/pycbc_make_grb_summary_page: from pylal import grbsummary,rate,antenna,git_version
+* bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp
+
+In ginoContestabile/pycbc/pygrb_pp_rewrite/bin/pygrb/* we have:
+* from pylal import MultiInspiralUtils
+* from pylal.dq import dqSegmentUtils
+* from pylal.coh_PTF_pyutils import get_bestnr, calculate_contours, readSegFiles, get_det_response
+* from pylal import SimInspiralUtils,MultiInspiralUtils,plotutils,git_version
+* from pylal.dq import dqSegmentUtils,dqHTMLUtils
+* from pylal.coh_PTF_pyutils import get_bestnr, readSegFiles, get_f_resp, sim_inspiral_get_theta # makePaperPlots
+
+Some of these will be removed naturally when switching to reading in hdf5 files instead of xml ones.
