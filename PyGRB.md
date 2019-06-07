@@ -23,7 +23,7 @@ We are making a coherent matched-filtering executable, called pycbc_multi_inspir
 | Postprocessing and webpage work | Switch to PyCBC style webpage and webpage generation. | Francesco and his student Gino | [WIP](https://github.com/ginoContestabile/pycbc/tree/pygrb_pp_rewrite) | 
 | Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
 | Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Tessa/Cam | Starting soon |
-| Rewrite injection code | These use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search | Needs a volunteer | Not started |
+| Rewrite injection code | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search | Needs a volunteer | Not started |
 | Rewrite efficiencies codes | Need to use hdf5 | Needs a volunteer | Not started |
 
 ## Results webpage
