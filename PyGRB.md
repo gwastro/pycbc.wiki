@@ -6,7 +6,7 @@ Note that this page is _publicly viewable_ so should not be used to record sensi
 PyGRB is a matched-filtering search that looks for CBC signals associated with short duration gamma-ray bursts (GRBs). Currently the workflow uses a mixture of PyCBC and lalapps_cohPTF executable. We are working to fully integrate PyGRB into PyCBC. This will allow us to use optimised PyCBC code to speed up our analysis and to drop the maintenance of lalapps_cohPTF. 
 
 ## Development 
-We are making a coherent matched-filtering executable, called pycbc_multi_inspiral. Development work is in the fork repositories https://github.com/idorrington92/pycbc/tree/coherent_mfilter and https://github.com/a-r-williamson/pycbc/tree/coherent_mfilter. The plan is to first develop an executable to calculate the coherent SNR for a single sky point (a lot of progress has already been made towards achieving this), then to make it loop over a sky patch, and finally to add time slides. The postprocessing, which is very memory consuming, will be rewritten so that it uses hdf5 files, rather than xml ones.
+We are making a coherent matched-filtering executable, called pycbc_multi_inspiral. The plan is to first develop an executable to calculate the coherent SNR for a single sky point (now finished), then to make it loop over a sky patch, and finally to add time slides. The postprocessing, which is very memory consuming, will be rewritten so that it uses hdf5 files, rather than xml ones. We will also start using PyCBC style webpages for the output. 
 
 ## To-Do
 | Issue | description | Assigned to | Status |
@@ -22,7 +22,9 @@ We are making a coherent matched-filtering executable, called pycbc_multi_inspir
 | xml to hdf | Changing the postprocessing to use hdf instead of xml to speed things up. | Duncan | Trig combiner and trig cluster have been done (though they will not work for timeslides). Inj cluster and inj combiner to be done soon. | 
 | Postprocessing and webpage work | Switch to PyCBC style webpage and webpage generation. | Francesco and his student Gino | [WIP](https://github.com/ginoContestabile/pycbc/tree/pygrb_pp_rewrite) | 
 | Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
-| Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Tessa/Cam | Starting soon | 
+| Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Tessa/Cam | Starting soon |
+| Rewrite injection code | These use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search | Needs a volunteer | Not started |
+| Rewrite efficiencies codes | Need to use hdf5 | Needs a volunteer | Not started |
 
 ## Results webpage
 There are 6 executables used in the PyGRB post-processing:
