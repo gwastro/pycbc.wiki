@@ -6,6 +6,9 @@ The major difference from the O2 analysis is that triggers are now generated fro
 
 [GitHub milestone for ER14](https://github.com/gwastro/pycbc/milestone/44)
 
+### A list of candidate events in O2 replay after changes in https://git.ligo.org/sccb/requests/issues/205
+ - Added to the review call minutes: https://www.lsc-group.phys.uwm.edu/ligovirgo/cbcnote/PycbcReviewCall20190607
+
 ## Show that the analysis is stable on online data and has the accepted latency
 
 Procedure: let the pipeline run on O2 replay data and monitor the duty factor, lag and memory usage, making sure all combinations of detectors are explored.
