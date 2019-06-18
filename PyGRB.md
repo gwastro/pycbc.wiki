@@ -35,7 +35,7 @@ There are 6 executables used in the PyGRB post-processing:
 1. [https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_injfinder](pylal_cbc_cohptf_injfinder)
 1. [https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_trig_cluster](pylal_cbc_cohptf_trig_cluster)
 1. [https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_trig_combiner](pylal_cbc_cohptf_trig_combiner)
-1.[https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_efficiency](pylal_cbc_cohptf_efficiency)
+1. [https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_efficiency](pylal_cbc_cohptf_efficiency)
 
 Francesco and Gino are working on the first one, Duncan is rewriting 2-5, and the 6th one can be tackled at the end. The intention is to abandon PyLAL, moving everything to pycbc.
 
