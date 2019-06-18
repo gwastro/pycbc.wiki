@@ -22,12 +22,11 @@ We are making a coherent matched-filtering executable, called pycbc_multi_inspir
 | Search over sky grid | At the moment we can only search over one sky point. | Tito agreed to this about 18 months ago, and I think did some work on it. Not sure how far he got. | Iain has made the output file event ids to be sky grid/time slide friendly by making functionality to not save multiple single ifo triggers when they are repeated due to sky grid/time slide | 
 | Time slides | We need to implement long and short time slides. This will require changes to event manager: Keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Iain (and maybe Duncan) | Not started - except for the event id stuff mentioned above. | 
 | xml to hdf | Changing the postprocessing to use hdf instead of xml to speed things up. | Duncan | Trig combiner and trig cluster have been done (though they will not work for timeslides). Inj finder and inj combiner to be done soon. | 
-| Postprocessing and webpage work | Switch to PyCBC style webpage and webpage generation. | Francesco and his student Gino | [WIP](https://github.com/ginoContestabile/pycbc/tree/pygrb_pp_rewrite) | 
+| Postprocessing and webpage work. Includes writing the workflow. | Switch to PyCBC style webpage and webpage generation. | Francesco and his student Gino | [WIP](https://github.com/ginoContestabile/pycbc/tree/pygrb_pp_rewrite) | 
 | Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
 | Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Tessa/Cam | Starting soon |
 | Rewrite injection code | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search | Needs a volunteer | Not started |
 | Rewrite efficiencies codes | Need to use hdf5 | Needs a volunteer | Not started |
-| Post processing workflow generation rewrite | Needs to not rely on pylal | Not Iain | Not started |
 
 ## Results webpage
 There are 6 executables used in the PyGRB post-processing:
