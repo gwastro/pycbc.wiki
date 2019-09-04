@@ -32,6 +32,7 @@
 |Better handling of single-detector triggers| Signals loud in one detector but not others should generate triggers with an appropriate FAR| | Sometimes in O3 |
 | iDQ integration | Can low-latency iDQ info be used to improve VT? | | Hopefully in O3 |
 | Better state/DQ settings | More flexible per-detector settings and support for Virgo's veto streams | Tito | [Done](https://github.com/gwastro/pycbc/pull/2636) |
+| Report why detectors are not used | When a detector is not used, report the reason in the output file (state vector, bad PSD, late frame files etc) | | Best before O3b |
 
 
 #### Multi IFO Plan Outline #### 
