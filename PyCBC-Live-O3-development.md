@@ -20,7 +20,8 @@
 ## Additional things
 | Task | Description | Assigned to | Relevance + Status|
 |---|---|---|---|
-| Unit testing | | Tito | Basic check [done](https://github.com/gwastro/pycbc/pull/2571), can always be improved |
+| Basic unit testing | | Tito | [Done](https://github.com/gwastro/pycbc/pull/2571) |
+| Full test scripts | Create a set of scripts to verify the correct behavior of the full search | | ASAP |
 |Data fetching and processing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Not necessary for O3 but good to investigate |
 |Autogating| Applying autogating to strain| Liting Xiao | [Done](https://github.com/gwastro/pycbc/pull/2627), needs testing | 
 |SG Chisq| Use SG chisq and relevant statistics | Ian | [Done](https://github.com/gwastro/pycbc/pull/2542), needs testing |
