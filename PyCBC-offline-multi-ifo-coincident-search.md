@@ -18,6 +18,7 @@
 | Plotting/result display codes - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | Codes may be currently hard-coded for H1L1 - see 'Failing plotting codes' below  | Gareth + Ian | <ul><li>foundmissed merged ([#2516](https://github.com/gwastro/pycbc/pull/2516))</li><li>segtable Done ([#2519](https://github.com/gwastro/pycbc/pull/2519))</li><li>Remaining section 2&3 plots DONE ([#2557](https://github.com/gwastro/pycbc/pull/2557))</li><li>Ian working on Section 4 & 7 integration (see list of failures below)</li><li>Section 5 and 6 plots not yet integrated</li><li>Summary page not yet integrated</li></ul>|
 | Add plots/tables to workflow | ? | Some plots present, in progress |
 | Fix storage format of coinc segments in coinc code and jobs downstream | Don't have redundant/misleading information duplicated between different datasets | Marton (Gareth to check implications for downstream code) | Done, PR [#2517](https://github.com/gwastro/pycbc/pull/2517) |
+| Hierarchical Removal | Hierarchical removal has been missed or ignored in some codes. Add this in | Tom |  |
 
 ***
 
