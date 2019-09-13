@@ -8,7 +8,7 @@
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 |Reduce memory usage on master node|  | Alex/Tito | [Done](https://github.com/gwastro/pycbc/pull/2523) |
-|Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex, Tito | [Seems to work](https://github.com/gwastro/pycbc/pull/2572), needs more testing |
+|Verify FAR + pvalue combination | To see if satisfies expected distribution as shown here: [[pvalue combining tests]] | Tom, Alex, Tito | [Seems to work](https://github.com/gwastro/pycbc/pull/2572), deployed |
 |Verify triggers from simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers from O2 replay | To check triple, double coincs and single trigger| | |
 |Verify stability of multidetector analysis | Check lag, duty factor and memory usage over time | Tito, Khun Sang (?) | Stable over O(hours), lag still often too high | 
@@ -16,9 +16,15 @@
 |Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
 |Phase-time-amp files for all HLV combinations | | Tito | Under test |
 
+## To Do Table for O3b
+
+| Issue | description | Assigned to | Status |
+|---|---|---|---|
+| P_astro improvement | Calculate relative probabilities of source types based on template chirp mass - optionally also incorporate some redshift/distance measure. Question : whether code belongs in pycbc live or gwcelery (gracedb alert content generator package)? | Veronica V./TD (initial codes by A. Curiel) | Development |
+| Single-ifo trigger alerts | Estimate single trigger FAR based on fitting existing O3a triggers (relevant region of the bank TBD) plus 'conservative' trials factor.  Followup for such triggers? |  Veronica V., Gareth D., TD, .. | Initial planning |
 
 ## Additional things
-| Task | Description | Assigned to | Relevance + Status|
+| Task | Description | Assigned to | Relevance + Status |
 |---|---|---|---|
 | Basic unit testing | | Tito | [Done](https://github.com/gwastro/pycbc/pull/2571) |
 | Full test scripts | Create a set of scripts to verify the correct behavior of the full search | | ASAP |
