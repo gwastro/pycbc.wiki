@@ -20,6 +20,18 @@
 | Fix storage format of coinc segments in coinc code and jobs downstream | Don't have redundant/misleading information duplicated between different datasets | Marton (Gareth to check implications for downstream code) | Done, PR [#2517](https://github.com/gwastro/pycbc/pull/2517) |
 | Hierarchical Removal | Hierarchical removal has been missed or ignored in some codes. Add this in | Tom |  |
 
+## Small things to do table
+i.e. adding things to results pages
+| Issue | description | Assigned to | Status |
+| Loudest coincidence table | Open box results page | Unassigned |  |
+| SNRIFAR plot | Weird overlapping numbers issue, see e.g. [this plot](https://www.atlas.aei.uni-hannover.de/work/ahnitz/projects/2-ogc/statmap_runs/bbhstat/O1/5-x1/output/html/7._open_box_result/7.02_H1L1_coincidences/H1L1-PLOT_SNRIFAR_FULL_DATA_FULL_2DET_H1L1_VETOES_IFAR-1130754617-1350000.png) | Unassigned | |
+| SNRIFAR plot | Weird overlapping numbers issue, see e.g. [this plot](https://www.atlas.aei.uni-hannover.de/work/ahnitz/projects/2-ogc/statmap_runs/bbhstat/O1/5-x1/output/html/7._open_box_result/7.02_H1L1_coincidences/H1L1-PLOT_SNRIFAR_FULL_DATA_FULL_2DET_H1L1_VETOES_IFAR-1130754617-1350000.png). Also wants ylabel on right hand side to say what these mean| Unassigned | |
+| SNRIFAR plot | Plot should return IFO combination in title for differentiation on summary pages | Unassigned | |
+| Loudest events Detector Combination | Explicitly state the detector combination in Loudest Event Followup (both open box and missed injections) | Unassigned | |
+| Loudest events IFAR | If IFAR is low it is showing as 0.00, check whether this should be in sig figures (i.e `g` style string formatting) | Unassigned | |
+| SNR rate hist plot | >5sigma returns to white background, not consistent with snrifar plot | Unassigned | |
+
+
 ***
 
 ## Failing plotting codes
