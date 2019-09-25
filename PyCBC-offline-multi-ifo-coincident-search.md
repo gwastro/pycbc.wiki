@@ -21,8 +21,11 @@
 | Hierarchical Removal | Hierarchical removal has been missed or ignored in some codes. Add this in | Tom |  |
 
 ## Small things to do table
+
 i.e. adding things to results pages
+
 | Issue | description | Assigned to | Status |
+|---|---|---|---|
 | Loudest coincidence table | Open box results page | Unassigned |  |
 | SNRIFAR plot | Weird overlapping numbers issue, see e.g. [this plot](https://www.atlas.aei.uni-hannover.de/work/ahnitz/projects/2-ogc/statmap_runs/bbhstat/O1/5-x1/output/html/7._open_box_result/7.02_H1L1_coincidences/H1L1-PLOT_SNRIFAR_FULL_DATA_FULL_2DET_H1L1_VETOES_IFAR-1130754617-1350000.png) | Unassigned | |
 | SNRIFAR plot | Weird overlapping numbers issue, see e.g. [this plot](https://www.atlas.aei.uni-hannover.de/work/ahnitz/projects/2-ogc/statmap_runs/bbhstat/O1/5-x1/output/html/7._open_box_result/7.02_H1L1_coincidences/H1L1-PLOT_SNRIFAR_FULL_DATA_FULL_2DET_H1L1_VETOES_IFAR-1130754617-1350000.png). Also wants ylabel on right hand side to say what these mean| Unassigned | |
