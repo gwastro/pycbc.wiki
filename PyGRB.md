@@ -5,7 +5,7 @@ Note that this page is _publicly viewable_ so should not be used to record sensi
 ## Context
 PyGRB is a matched-filtering search that looks for CBC signals associated with short duration gamma-ray bursts (GRBs). Currently the workflow uses a mixture of PyCBC and lalapps_cohPTF executable. We are working to fully integrate PyGRB into PyCBC. This will allow us to use optimised PyCBC code to speed up our analysis and to drop the maintenance of lalapps_cohPTF. 
 
-A flowchart of the PyGRB workflow can be seen [here](https://geo2.arcca.cf.ac.uk/~c1551011/thesis_plots/pygrb_flowchart.png).
+A flowchart of the PyGRB workflow can be seen [here](https://geo2.arcca.cf.ac.uk/~c1551011/thesis_plots/not_new_plots/pygrb_flowchart.png).
 
 ## Development 
 We are making a coherent matched-filtering executable, called pycbc_multi_inspiral. The plan is to first develop an executable to calculate the coherent SNR for a single sky point (now finished), then to make it loop over a sky patch, and finally to add time slides. The postprocessing, which is very memory consuming, will be rewritten so that it uses hdf5 files, rather than xml ones. We will also start using PyCBC style webpages for the output. 
