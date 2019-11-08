@@ -12,7 +12,7 @@
 
 
 ## Methods to demonstrate
-* reduced SNR threshold
+* ~~reduced SNR threshold~~
 * ~~clustering single triggers~~
 * multi-dimensional background smoothing
 * multi-ifo coincidence
