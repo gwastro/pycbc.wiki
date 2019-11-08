@@ -25,6 +25,7 @@
   * 3 detector 2ogc stat
   * 2 detector 2ogc stat
   * 2 detector O2 statistic
+
 Need to consider:
 * Injection sets (current sets are too close for fake design sensitivity searches) - current ideas:
   * Uniform in distance between 5000 and 600000
