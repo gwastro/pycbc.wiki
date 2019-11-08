@@ -26,7 +26,13 @@
   * 2 detector 2ogc stat
   * 2 detector O2 statistic
 Need to consider:
-* Injection sets (current sets are too close for fake design sensitivity searches) - which ones to use?
+* Injection sets (current sets are too close for fake design sensitivity searches) - current ideas:
+  * Uniform in distance between 5000 and 600000
+  * BNS: mass 1 - 2.5, spin 0-0.4, uniform in component mass
+  * BBH: mass 2.5 - 50, spin 0-0.998, uniform in log mass
+  * ~~NSBH: mass1 2.5 - 50, mass2 1 - 2.5, spin1 - 0-0.998, spin2 - 0.-04, uniform in log mass~~
+
+
 * Using PSD variation in Gaussian noise runs doesn't really make sense
 
 
