@@ -28,9 +28,9 @@
 
 Need to consider:
 * Injection sets (current sets are too close for fake design sensitivity searches) - current ideas:
-  * Uniform in distance between 5000 and 600000
-  * BNS: mass 1 - 2.5, spin 0-0.4, uniform in component mass
-  * BBH: mass 2.5 - 50, spin 0-0.998, uniform in log mass
+  * Uniform in chirp distance between 5000 and 600000
+  * BNS: mass 1 - 2.5, spin 0-0.4, uniform in component mass BNSSTT2
+  * BBH: mass 2.5 - 50, spin 0-0.998, uniform in log mass. Spin aligned BBHSEOBNRv4
   * ~~NSBH: mass1 2.5 - 50, mass2 1 - 2.5, spin1 - 0-0.998, spin2 - 0.-04, uniform in log mass~~
 
 
