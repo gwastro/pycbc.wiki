@@ -21,19 +21,21 @@
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 | P_astro improvement | Calculate relative probabilities of source types based on template chirp mass - optionally also incorporate some redshift/distance measure. Question : whether code belongs in pycbc live or gwcelery (gracedb alert content generator package)? | Veronica V./TD (initial codes by A. Curiel) | Initial commit of area calc module [#2951](https://github.com/gwastro/pycbc/pull/2951), need to calibrate distance/redshift estimate & integrate into PLive |
-| Single-ifo trigger alerts | Estimate single trigger FAR based on fitting existing O3a triggers (relevant region of the bank TBD) plus 'conservative' trials factor.  Followup for such triggers? |  Veronica V., Gareth D., TD, .. | Initial planning |
+| Single-ifo trigger alerts | Estimate single trigger FAR based on fitting existing O3a triggers (relevant region of the bank TBD) plus 'conservative' trials factor.  Followup for such triggers? |  Veronica V., Gareth D., TD, .. | [WIP](https://github.com/gwastro/pycbc/pull/2980) |
 
 ## Additional things
 | Task | Description | Assigned to | Relevance + Status |
 |---|---|---|---|
-| Basic unit testing | | Tito | [Done](https://github.com/gwastro/pycbc/pull/2571) |
-| Full test scripts | Create a set of scripts to verify the correct behavior of the full search | | ASAP |
+| Automated testing | Add a basic unit test to Travis | Tito | [Done](https://github.com/gwastro/pycbc/pull/2571) |
+| Automated testing | Create a set of scripts to verify the correct behavior of the full search | | ASAP |
 |Data fetching and processing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Not necessary for O3 but good to investigate |
-|Autogating| Applying autogating to strain| Liting Xiao | [Done](https://github.com/gwastro/pycbc/pull/2627), needs testing | 
-|SG Chisq| Use SG chisq and relevant statistics | Ian | [Done](https://github.com/gwastro/pycbc/pull/2542), needs testing |
-|Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | Basically done in [#2538](https://github.com/gwastro/pycbc/pull/2538), should also save latency/duty factor. |
-|Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| | [Done](https://github.com/gwastro/pycbc/pull/2575)|
-|Trigger followup | Upload plots of trigger SNR time series and background | Ian | SNR series and PSD [done](https://github.com/gwastro/pycbc/pull/2628), background next |
+|Autogating| Applying autogating to strain| Liting Xiao | [Done](https://github.com/gwastro/pycbc/pull/2627) | 
+|SG Chisq| Use SG chisq and relevant statistics | Ian | [Done](https://github.com/gwastro/pycbc/pull/2542) |
+|Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | [Done](https://github.com/gwastro/pycbc/pull/2538) |
+| Save lag and duty factor to HDF files | Removes the need to parse log files | | |
+|Data-fetching after template generation| Start reading frames at a time after the template waveforms have been generated. This should reduce the amount of lookback frames that need to be present. Sometimes this results in a file not found error if the bank takes a long time to generate.| Alex | [Done](https://github.com/gwastro/pycbc/pull/2575)|
+|Trigger followup | Upload plots of trigger SNR time series and PSD | Ian | [Done](https://github.com/gwastro/pycbc/pull/2628) |
+| Trigger followup | Upload plots of background | | |
 | Run on Python 3 | | Tito | [Done](https://github.com/gwastro/pycbc/pull/2798) |
 |p_astro|PyCBC Live should become compatible with the code for generating p_astro in low latency| | Sometimes in O3|
 |Better handling of single-detector triggers| Signals loud in one detector but not others should generate triggers with an appropriate FAR| | Sometimes in O3 |
