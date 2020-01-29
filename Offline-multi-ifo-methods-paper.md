@@ -45,7 +45,7 @@ https://www.overleaf.com/23453475pcfkmqbrvwbj
 As of 2020-01-29, Gareth thinks that the paper is in a good form and wants final checks
  * Tom to look at the part where we discuss the choice of distributions of injections
  * Alexander Nitz to check over the PTA consistency section -particularly the distribution of amplitude ratio for noise coincidences
- * VT is calculation definition
+ * check/improve VT calculation definition
  * chirp distance definition
  * Some more padding and 
  * acknowledgements - GWOSC/CIT?
