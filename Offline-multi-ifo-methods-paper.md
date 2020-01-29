@@ -47,6 +47,5 @@ As of 2020-01-29, Gareth thinks that the paper is in a good form and wants final
  * Alexander Nitz to check over the PTA consistency section -particularly the distribution of amplitude ratio for noise coincidences
  * check/improve VT calculation definition
  * chirp distance definition
- * Some more padding and 
  * acknowledgements - GWOSC/CIT?
  * ~~Citation for BNSSTT2~~
