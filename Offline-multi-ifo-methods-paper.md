@@ -12,17 +12,21 @@
 ## Methods to demonstrate
 * ~~reduced SNR threshold~~
 * ~~clustering single triggers~~
-* multi-dimensional background smoothing
+* ~~multi-dimensional background smoothing~~
 * multi-ifo coincidence
 * multi-ifo ranking statistic(s)
-* Better treatment of non-stationary data 
-* Anything else?
+* FAR combination
 
 ## Analyses for testing
 * Gaussian noise runs:
   * 3 detector 2ogc stat
+    * CIT: `/home/gareth.davies/analyses/pycbc/multiifodev/fake_o2/a22/HLV/output_3/`
   * 2 detector 2ogc stat
-  * 2 detector O2 statistic
+    * CIT: `/home/gareth.davies/analyses/pycbc/multiifodev/fake_o2/a22/HL-o3stat/output/`
+* O2 data
+  * 3 detector analysis of chunk a20
+    * CIT: `/home/gareth.davies/analyses/pycbc/multiifodev/o2_comparison/a20_HLV/output_3/`
+  * compare this to the cvmfs analysis (as used in GWTC-1)
 
 Need to consider:
 * Injection sets (current sets are too close for fake design sensitivity searches) - current ideas:
