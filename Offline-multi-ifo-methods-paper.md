@@ -12,7 +12,7 @@
 ## Methods to demonstrate
 * ~~reduced SNR threshold~~
 * ~~clustering single triggers~~
-* ~~multi-dimensional background smoothing~~
+* multi-dimensional background smoothing - in appendix: asssec:sngl_fitting
 * multi-ifo coincidence
 * multi-ifo ranking statistic(s)
 * FAR combination
