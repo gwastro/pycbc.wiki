@@ -49,4 +49,4 @@ As of 2020-01-29, Gareth thinks that the paper is in a good form and wants final
  * chirp distance definition
  * Some more padding and 
  * acknowledgements - GWOSC/CIT?
- * Citation for BNSSTT2
+ * ~~Citation for BNSSTT2~~
