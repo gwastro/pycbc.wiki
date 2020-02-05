@@ -49,4 +49,5 @@ As of 2020-01-29, Gareth thinks that the paper is in a good form and wants final
  * ~~chirp distance definition~~
  * acknowledgements - CIT?
  * ~~Citation for BNSSTT2~~
+2020-02-05, the paper is uploaded to DCC and ready to push the review button once we have a reviewer, and the following is todo after this point:
  * sine-gaussian veto
