@@ -29,7 +29,7 @@ i.e. adding things to results pages
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
-| Loudest coincidence table | Open box results page needs a loudest coincidence table | Unassigned |  |
+| Loudest coincidence table | Open box results page needs a loudest coincidence table | Koustav is working on this |  |
 | SNRIFAR plot | Weird overlapping numbers issue, see e.g. [this plot](https://www.atlas.aei.uni-hannover.de/work/ahnitz/projects/2-ogc/statmap_runs/bbhstat/O1/5-x1/output/html/7._open_box_result/7.02_H1L1_coincidences/H1L1-PLOT_SNRIFAR_FULL_DATA_FULL_2DET_H1L1_VETOES_IFAR-1130754617-1350000.png). Also wants ylabel on right hand side to say what these mean | Koustav | Done |
 | SNRIFAR plot | Plot should return IFO combination in title for differentiation on summary pages | Connor | Done |
 | Loudest events Detector Combination | Explicitly state the detector combination in Loudest Event Followup (both open box and missed injections) | Unassigned | |
