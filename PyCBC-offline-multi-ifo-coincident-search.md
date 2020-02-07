@@ -8,7 +8,7 @@
 | Foreground censor  | Remove coincs from 'closed box' single-ifo results plotted / followed up | Marton | Done [#2568](https://github.com/gwastro/pycbc/pull/2568)|
 | Default multi-ifo statistic|Calculate simple ranking stat and IFAR for each type of coinc, combine IFAR via trials factor| Gareth |Done (part of [#2473](https://github.com/gwastro/pycbc/pull/2473))|
 | Improved multi-ifo statistic:noise & network sensitivity model| Calculate and implement noise element of multi-ifo ranking statistic | Gareth |see [[Multiifo-Ranking-Statistic-Development]] for components of this |
-| Improved multi-ifo statistic:signal model| Calculate and implement signal element of multi-ifo ranking statistic | Gareth/+? |  |
+| Improved multi-ifo statistic:signal model| Calculate and implement signal element of multi-ifo ranking statistic | Gareth+Alex | Done |
 | Statmap | Combine Coincs to map between stat and fap and hierarchical removal | Marton | Done |
 | Statmap Inj | equivalent of statmap, but for injinj/fullinj/injfull | Marton | Done ([#2474](https://github.com/gwastro/pycbc/pull/2474)) |
 | Combine_statmap | Combine coincidences from different combinations | Gareth | Done [#2473](https://github.com/gwastro/pycbc/pull/2473) | 
@@ -18,7 +18,10 @@
 | Plotting/result display codes - list incomplete<ul><li> page_foundmissed</li><li>page_segtable</li><li>page_coinc_snrchi</li></ul> | Codes may be currently hard-coded for H1L1 - see 'Failing plotting codes' below  | Gareth + Ian | <ul><li>foundmissed merged ([#2516](https://github.com/gwastro/pycbc/pull/2516))</li><li>segtable Done ([#2519](https://github.com/gwastro/pycbc/pull/2519))</li><li>Remaining section 2&3 plots DONE ([#2557](https://github.com/gwastro/pycbc/pull/2557))</li><li>Ian working on Section 4 & 7 integration (see list of failures below)</li><li>Section 5 and 6 plots not yet integrated</li><li>Summary page not yet integrated</li></ul>|
 | Add plots/tables to workflow | See below table| Some plots present, in progress |
 | Fix storage format of coinc segments in coinc code and jobs downstream | Don't have redundant/misleading information duplicated between different datasets | Marton (Gareth to check implications for downstream code) | Done, PR [#2517](https://github.com/gwastro/pycbc/pull/2517) |
-| Hierarchical Removal | Hierarchical removal has been missed or ignored in some codes. Add this in | Tom |  |
+| Hierarchical Removal | Hierarchical removal has been missed or ignored in some codes. Add this in | Tom/Gareth | Done |
+| Optimisation | HLV coinc jobs are usinga  lot of memory | Ian/Tom/Gareth |  |
+
+
 
 ## Small things to do table
 
@@ -27,8 +30,8 @@ i.e. adding things to results pages
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 | Loudest coincidence table | Open box results page needs a loudest coincidence table | Unassigned |  |
-| SNRIFAR plot | Weird overlapping numbers issue, see e.g. [this plot](https://www.atlas.aei.uni-hannover.de/work/ahnitz/projects/2-ogc/statmap_runs/bbhstat/O1/5-x1/output/html/7._open_box_result/7.02_H1L1_coincidences/H1L1-PLOT_SNRIFAR_FULL_DATA_FULL_2DET_H1L1_VETOES_IFAR-1130754617-1350000.png). Also wants ylabel on right hand side to say what these mean | Unassigned | |
-| SNRIFAR plot | Plot should return IFO combination in title for differentiation on summary pages | Unassigned | |
+| SNRIFAR plot | Weird overlapping numbers issue, see e.g. [this plot](https://www.atlas.aei.uni-hannover.de/work/ahnitz/projects/2-ogc/statmap_runs/bbhstat/O1/5-x1/output/html/7._open_box_result/7.02_H1L1_coincidences/H1L1-PLOT_SNRIFAR_FULL_DATA_FULL_2DET_H1L1_VETOES_IFAR-1130754617-1350000.png). Also wants ylabel on right hand side to say what these mean | Koustav | Done |
+| SNRIFAR plot | Plot should return IFO combination in title for differentiation on summary pages | Connor | Done |
 | Loudest events Detector Combination | Explicitly state the detector combination in Loudest Event Followup (both open box and missed injections) | Unassigned | |
 | Loudest events IFAR | If IFAR is low it is showing as 0.00, check whether this should be in sig figures (i.e `g` style string formatting) | Unassigned | |
 | SNR rate hist plot | >5sigma returns to white background, not consistent with snrifar plot | Unassigned | |
