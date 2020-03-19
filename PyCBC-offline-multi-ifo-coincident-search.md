@@ -43,13 +43,15 @@ i.e. adding things to results pages
 
 The following plotting codes are currently known to fail.
 
-* pycbc_page_foreground - This is supposed to run once and dumps the list of triggers in a table format. Looks like it's not understanding the new time format.
-* pycbc_page_ifar - This runs a bunch of times to make various counts vs FAR plots. This appears hardcoded for H1L1, so fails on the individual STATMAP files. It also fails on the combined STATMAP job as a bunch of the background stuff is not stored there. Not sure what plot we might want to make on the combined file.
-* pycbc_page_snrifar - This also runs a bunch of times and makes various statistic vs FAR plots. Some instances of this are running, but it fails when running on the combined STATMAP file. Might need to think about what we actually want in that case as not all of the background information is now stored.
-* pycbc_page_snrratehist - Same situation as `pycbc_page_snrifar`
-* pycbc_injection_minifollowup - This is failing complaining that some trigger times are not within data segments ... Possibly the code is trying to followup H1L1 missing injections also in V1??
-* pycbc_page_coinc_snrchi - This is supposed to run a bunch of times, I think, to make chisq plots. Seems to be expecting old format input (trigger_id1 doesn't exist)
-* pycbc_page_injtable - This runs once per injection run and makes a table of injection details. I believe this code is expecting old format input (time1 doesn't exist)
+| code | description | Status |
+|---|---|---|
+| pycbc_page_foreground | This is supposed to run once and dumps the list of triggers in a table format. Looks like it's not understanding the new time format. | To Do |
+| pycbc_page_ifar | This runs a bunch of times to make various counts vs FAR plots. This appears hardcoded for H1L1, so fails on the individual STATMAP files. It also fails on the combined STATMAP job as a bunch of the background stuff is not stored there. Not sure what plot we might want to make on the combined file.|  |
+| pycbc_page_snrifar | This also runs a bunch of times and makes various statistic vs FAR plots. Some instances of this are running, but it fails when running on the combined STATMAP file. Might need to think about what we actually want in that case as not all of the background information is now stored. | Global IFAR plot is being made #3078 |
+| pycbc_page_snrratehist | Same situation as `pycbc_page_snrifar` | |
+| pycbc_injection_minifollowup | This is failing complaining that some trigger times are not within data segments ... Possibly the code is trying to followup H1L1 missing injections also in V1?? | Working |
+| pycbc_page_coinc_snrchi | This is supposed to run a bunch of times, I think, to make chisq plots. Seems to be expecting old format input (trigger_id1 doesn't exist) | Working |
+| pycbc_page_injtable | This runs once per injection run and makes a table of injection details. I believe this code is expecting old format input (time1 doesn't exist) | Working #3105 |
 
 To see failures, if you have the current version of the code installed in CIT go to this directory:
 
