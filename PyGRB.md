@@ -26,7 +26,7 @@ We are making a coherent matched-filtering executable, called pycbc_multi_inspir
 | Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
 | Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Tessa/Cam | Starting soon |
 | Rewrite injection code | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search | Needs a volunteer | Not started |
-| Rewrite efficiencies codes | Need to use hdf5 | Cam and Francesco | Not started |
+| Rewrite efficiencies codes | Need to use hdf5 | Cam and Francesco and Michael and Nathan? | Not started |
 
 ## Results webpage
 There are 6 executables used in the PyGRB post-processing:
