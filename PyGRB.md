@@ -45,13 +45,13 @@ Francesco and Gino worked on the first one, Duncan rewrite 2-5; the 6th is the l
 * The work Duncan is about to complete will essentially change the input that all these plotting scripts need to handle (from xml to hdf5 format).  So what it would make sense for Cameron and/or Tessa to do, once Duncan is done, is to rewrite things like lines 85 to 157 of https://github.com/ginoContestabile/pycbc/blob/pygrb_pp_rewrite/bin/pygrb/pycbc_pygrb_plot_coh_coinc.  This is where all the input is read by one of the new plotting scripts (right now those lines are copied and pasted around, as it didn’t make sense to touch them much before the switch to hdf5).  You should redesign those lines so that they can read the new hdf5 files, and so that they call functions and use classes to be placed in pycbc/results/pygrb_plotting_utils.py.  Note that you will have to adjust the class defined in https://github.com/ginoContestabile/pycbc/blob/pygrb_pp_rewrite/pycbc/results/pygrb_plotting_utils.py#L106.
 * Duncan and Francesco/Gino will more or less finish at the same time.  We should then merge their work, so that Cameron and Tessa can kick-start their tasks.  And finally, after that, we can move on to pylal_cbc_cohptf_efficiency.
 
-For the record, there are PyLAL dependencies here and there in PyGRB that we have to kill eventually.  In gwastro/pycbc/master we have:
+There are PyLAL dependencies here and there in PyGRB that we have to kill eventually.  In gwastro/pycbc/master we have:
 * pycbc/results/legacy_grb.py: from pylal import antenna
 * bin/pycbc_fit_sngl_trigs: from pylal import SnglInspiralUtils as sniuls
 * bin/pygrb/pycbc_make_grb_summary_page: from pylal import grbsummary,rate,antenna,git_version
 * bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp
 
-In ginoContestabile/pycbc/pygrb_pp_rewrite/bin/pygrb/* we have:
+In gwastro/pycbc/master/pycbc/bin/pygrb/* we have:
 * from pylal import MultiInspiralUtils
 * from pylal.dq import dqSegmentUtils
 * from pylal.coh_PTF_pyutils import get_bestnr, calculate_contours, readSegFiles, get_det_response
