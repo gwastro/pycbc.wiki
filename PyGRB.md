@@ -9,7 +9,7 @@ PyGRB is a matched-filtering search that looks for CBC signals associated with s
 We are working to fully integrate PyGRB into PyCBC. This will allow us to use optimised PyCBC code to speed up our analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of lalapps_cohPTF and PyLAL. 
 
 ## Development 
-There are two main parts to the development, and they are largely independent.  One is to make a **coherent matched-filtering executable**.   Work in this direction has started and the new executable is called pycbc_multi_inspiral. There three steps involved:
+There are two main parts to the development, and they are largely independent.  One is to make a [**coherent matched-filtering executable**](https://github.com/gwastro/pycbc/wiki/PyGRB#to-do).   Work in this direction has started and the new executable is called pycbc_multi_inspiral. There three steps involved:
 1. develop an executable to calculate the coherent SNR for a single sky point (now finished, by Iain);
 2. make it loop over a sky patch;
 3. and finally to add time slides.
