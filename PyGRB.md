@@ -65,6 +65,6 @@ Some of these will be removed naturally when switching to reading in hdf5 files 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
 | xml to hdf | Switch from hdf to xml in the post-processing. | Duncan | Done | 
-| Postprocessing and webpage work (includes updating the workflow generator). | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#results-webpage) | 
+| Postprocessing and webpage work (includes updating the workflow generator). | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) | 
 | Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Tessa/Cam | Not started. |
 | Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
