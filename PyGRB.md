@@ -16,7 +16,7 @@ There are two main parts to the development, and they are largely independent.  
 
 The second area of development deals with the **postprocessing** and the **output webpages**.  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. 
 
-## To-Do
+## pycbc_multi_inspiral TODOs
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
 | Frame filelist must be a list of GWFs | Cache file functionality to be removed | -- | Not started |
@@ -30,11 +30,8 @@ The second area of development deals with the **postprocessing** and the **outpu
 | Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
 | Rewrite injection code | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) | Andrew/Steve | Not started |
 | xml to hdf | Switch from hdf to xml in the post-processing. | Duncan | Done | 
-| Postprocessing and webpage work (includes updating the workflow generator). | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#results-webpage) | 
-| Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Tessa/Cam | Not started. |
-| Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
 
-## Results webpage
+## Post-processing and Results Webpage
 There are 6 executables used in the PyGRB post-processing:
 1. [pylal_cbc_cohptf_sbv_plotter](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_sbv_plotter)
 1. [pylal_cbc_cohptf_injcombiner](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_injcombiner)
@@ -68,3 +65,10 @@ In ginoContestabile/pycbc/pygrb_pp_rewrite/bin/pygrb/* we have:
 * from pylal.coh_PTF_pyutils import get_bestnr, readSegFiles, get_f_resp, sim_inspiral_get_theta # makePaperPlots
 
 Some of these will be removed naturally when switching to reading in hdf5 files instead of xml ones.
+
+## TODOs
+| Issue | Description | Assigned to | Status |
+|---|---|---|---|
+| Postprocessing and webpage work (includes updating the workflow generator). | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#results-webpage) | 
+| Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Tessa/Cam | Not started. |
+| Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
