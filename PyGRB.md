@@ -74,4 +74,19 @@ Some of these will be removed naturally when switching to reading in hdf5 files 
 
 ## Telecons
 
-[devcall_200921](https://github.com/gwastro/pycbc/wiki/PyGRB/devcall_200921)
+20 Sep 2020
+
+The list of tasks was discussed and prioritized. Task specific comments were added to the descriptions above. Other general remarks are below. 
+
+Steve: Overarching goal is to get a pipeline that runs and produce a webpage maybe for a single sky point with just short slides.
+Francesco: pycbc_multi_inspiral does not support xml.
+
+Patrick: split execs into “do calculations” and “make plots” so that different versions of the code can be compared.
+Francesco: Yes this is the plan.
+Francesco: would be good to work on the efficiency stuff now so that when we have the new executable can make a webpage.
+Andrew: suggest development cycles where you make a fork to implement a specific point and merge often.
+The timeline is April 2021. First milestone: mid November goal: efficiency gone. Second milestone: Tessa to do time slides by end of November. Second milestone by Christmas 2020: get short timeslides with one sky point webpage working.
+
+Action items:
+Create git issues for dev goals and milestones (Andrew)
+Circulate doodle poll for biweekly dev call to pycbc and grb+cbc (Patrick)
