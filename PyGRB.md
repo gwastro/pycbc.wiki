@@ -16,15 +16,16 @@ There are two main parts to the development, and they are largely independent.  
 
 The second area of development deals with the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. 
 
-**(I) First milestone christmas 2020**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simpler use case: short timeslides with one sky point and injections.
+**First milestone christmas 2020**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simpler use case: short timeslides with one sky point and injections.
 
 ## pycbc_multi_inspiral Tasks
+Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| Time slides | Short and long timeslides need to be implemented. Short slides by end of November. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Cam and Tessa (and maybe Duncan) | Not started - except for the event id stuff mentioned above. | 
-| Find a new reweighted SNR | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Cam and Tessa (and Iain) | First attempt pushed to master | 
-| Make work with injections | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
-| Rewrite injection code | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Andrew/Steve | Not started |
+| **Time slides** | Short and long timeslides need to be implemented. Short slides by end of November. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Cam and Tessa (and maybe Duncan) | Not started - except for the event id stuff mentioned above. | 
+| **Find a new reweighted SNR** | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Cam and Tessa (and Iain) | First attempt pushed to master | 
+| **Make work with injections** | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
+| **Rewrite injection code** | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Andrew/Steve | Not started |
 | Search over sky grid | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. Not critical for first milestone. | Tessa | Tessa has adapted local copy for timeslides, needs to be incorporated into pipeline | 
 | Circularly polarised coherent SNR | This requires a new function to replace the current projection matrix function. It needs to find two matricies (left and right polarised), so will then require changes later in the code to apply both of these matrices. Will be less sensitive but not necessary for first milestone. | Cam and Tessa | Not started | 
 | Frame filelist must be a list of GWFs | Cache file functionality to be removed. Can run with cache (so not urgent for first milestone). | -- | Not started |
@@ -63,13 +64,14 @@ In gwastro/pycbc/master/pycbc/bin/pygrb/* we have:
 Some of these will be removed naturally when switching to reading in hdf5 files instead of xml ones.
 
 ### Tasks
+Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| xml to hdf | Switch from hdf to xml in the post-processing. | Duncan | Done | 
-| Add chisq cut | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
-| Rewrite pylal_inj_efficiency | Remove pylal dependency by mid-November. Convert xml to hdf5. Make work with the new output and statistics. | Francesco/Tessa/Cam | Not started. |
-| Make new plotting codes work for new filtering output | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Tessa/Cam | Not started. |
-| Postprocessing and webpage work (includes updating the workflow generator). | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) | 
+| **xml to hdf** | Switch from hdf to xml in the post-processing. | Duncan | Done | 
+| **Add chisq cut** | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
+| **Rewrite pylal_inj_efficiency** | Remove pylal dependency by mid-November. Convert xml to hdf5. Make work with the new output and statistics. | Francesco/Tessa/Cam | Not started. |
+| **Make new plotting codes work for new filtering output** | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Tessa/Cam | Not started. |
+| **Postprocessing and webpage work (includes updating the workflow generator).** | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) | 
 | Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
 
 ## Telecons
