@@ -16,7 +16,7 @@ There are two main parts to the development, and they are largely independent.  
 
 The second area of development deals with the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. 
 
-(I) First milestone christmas 2020: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simpler use case: short timeslides with one sky point and injections.
+**(I) First milestone christmas 2020**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simpler use case: short timeslides with one sky point and injections.
 
 ## pycbc_multi_inspiral Tasks
 | Issue | Description | Assigned to | Status |
@@ -74,7 +74,7 @@ Some of these will be removed naturally when switching to reading in hdf5 files 
 
 ## Telecons
 
-###20 Sep 2020
+**20 Sep 2020**
 
 Tasks were discussed and prioritized. Task specific comments were added to the descriptions above. Other general remarks below. 
 
@@ -92,6 +92,6 @@ Andrew: suggest development cycles with forks to implement a specific task and m
 
 The timeline is April 2021. First milestone: mid November goal: efficiency gone. Second milestone: Tessa to do time slides by end of November. Second milestone by Christmas 2020: get short timeslides with one sky point webpage working.
 
-*Action items:*
+**Action items:**
 * Create git issues for dev goals and milestones (Andrew)
 * Circulate doodle poll for biweekly dev call to pycbc and grb+cbc (Patrick)
