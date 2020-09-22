@@ -74,4 +74,4 @@ Some of these will be removed naturally when switching to reading in hdf5 files 
 
 ## Telecons
 
-[devcall_200921](https://github.com/gwastro/pycbc/wiki/PyGRB/devcall_200921
+[devcall_200921](https://github.com/gwastro/pycbc/wiki/PyGRB/devcall_200921)
