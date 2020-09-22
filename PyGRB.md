@@ -16,6 +16,8 @@ There are two main parts to the development, and they are largely independent.  
 
 The second area of development deals with the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. 
 
+(I) First milestone christmas 2020: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simpler use case: short timeslides with one sky point and injections.
+
 ## pycbc_multi_inspiral Tasks
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
