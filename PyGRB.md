@@ -92,7 +92,7 @@ Francesco: would be good to work on the efficiency stuff now so that when we hav
 
 Andrew: suggest development cycles with forks to implement a specific task and merge often.
 
-The timeline is April 2021. First milestone: mid November goal: efficiency gone. Second milestone: Tessa to do time slides by end of November. Second milestone by Christmas 2020: get short timeslides with one sky point webpage working.
+The timeline is April 2021. Mid November goal: pylal efficiency gone. End of November: time slides. First milestone by Christmas 2020: get short timeslides with one sky point webpage working.
 
 **Action items:**
 * Create git issues for dev goals and milestones (Andrew)
