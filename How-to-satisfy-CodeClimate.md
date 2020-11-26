@@ -64,4 +64,15 @@ for _ in [1]:
         )
 ```
 
-On very rare occassions `black` will not be able to obey the 79-characters-on-a-line-rule. If that is the case after doing this it is fine to overrule CodeClimate.
+On very rare occassions `black` will not be able to obey the 79-characters-on-a-line-rule. If that is the case after doing this it is fine to overrule CodeClimate ... *Or* try using shorter variable names. While in this example the 79-character limit is obeyed, so there's no problem, you could do:
+
+```
+        lalsimchifunc = lalsimulation.SimInspiralTaylorF2ReducedSpinComputeChi
+        lalsimtimefunc = lalsimulation.SimInspiralTaylorF2ReducedSpinChirpTime
+        chi = lalsimchifunc(m1, m2, s1z, s2z)
+        time_length = lalsimtimefunc(
+            f_low, m1 * lal.MSUN_SI, m2 * lal.MSUN_SI, chi, -1
+        )
+```
+
+In this particular example this final block is probably *less* readable than what you got immediately with `black`.
