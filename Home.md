@@ -7,3 +7,5 @@
 [[Making a pull request]]
 
 [[PyCBC-inference]]
+
+[[How-to-satisfy-CodeClimate]]
