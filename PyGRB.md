@@ -76,6 +76,17 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
+** 3 Dec 2020 **
+* Attendance: Francesco, Hideyuki, Jam, Patrick, Philippe, Ryan, Samuel, Tessa
+* *We will host this call at 2 PM GMT until the end of the year*
+* Tessa: I set up repo for end-to-end test runs; contains a very reduced template bank and a few GRBs from O3a.
+* Timeslides and skyloc fine with Tessa and Cam, but not the rest: Tessa will update the tables in this wikipage accordingly.
+* Cameron has started work on `pylal_inj_efficiency`.  Francesco committing to it too.
+* Sam taking over from where Cam and Tessa leave.
+* Next call: continue assigning tasks and outlining work to be done.
+* 2 weeks from now: add a wikipage to your taks(s) and document work done and todo as much as possible.  Point to commits, lines of code, etc.
+* Jam will inquire about picking up the two 2 SNR-related items.
+
 **20 Sep 2020**
  * Tasks were discussed and prioritized. Task specific comments were added to the descriptions above. Other general remarks below. 
  * Steve: Overarching goal is to get a pipeline that runs and produce a webpage maybe for a single sky point with just short slides.
