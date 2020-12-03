@@ -78,7 +78,7 @@ Tasks necessary for the first milestone are in bold.
 
 **3 Dec 2020**
 * Attendance: Francesco, Hideyuki, Jam, Patrick, Philippe, Ryan, Samuel, Tessa
-* *We will host this call at 2 PM GMT until the end of the year*
+* **We will host this call at 2 PM GMT until the end of the year**. Francesco will set up a new poll for the first half of 2021.
 * Tessa: I set up repo for end-to-end test runs; contains a very reduced template bank and a few GRBs from O3a.
 * Timeslides and skyloc fine with Tessa and Cam, but not the rest: Tessa will update the tables in this wikipage accordingly.
 * Cameron has started work on `pylal_inj_efficiency`.  Francesco committing to it too.
