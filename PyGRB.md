@@ -77,23 +77,15 @@ Tasks necessary for the first milestone are in bold.
 ## Telecons
 
 **20 Sep 2020**
+ * Tasks were discussed and prioritized. Task specific comments were added to the descriptions above. Other general remarks below. 
+ * Steve: Overarching goal is to get a pipeline that runs and produce a webpage maybe for a single sky point with just short slides.
+ * Francesco: pycbc_multi_inspiral does not support xml.
+ * Patrick: split execs into “do calculations” and “make plots” so that different versions of the code can be compared.
+ * Francesco: Yes this is the plan.
+ * Francesco: would be good to work on the efficiency stuff now so that when we have the new executable can make a webpage.
+ * Andrew: suggest development cycles with forks to implement a specific task and merge often.
+ * The timeline is April 2021. Mid November goal: pylal efficiency gone. End of November: time slides. First milestone by Christmas 2020: get short timeslides with one sky point webpage working.
 
-Tasks were discussed and prioritized. Task specific comments were added to the descriptions above. Other general remarks below. 
-
-Steve: Overarching goal is to get a pipeline that runs and produce a webpage maybe for a single sky point with just short slides.
-
-Francesco: pycbc_multi_inspiral does not support xml.
-
-Patrick: split execs into “do calculations” and “make plots” so that different versions of the code can be compared.
-
-Francesco: Yes this is the plan.
-
-Francesco: would be good to work on the efficiency stuff now so that when we have the new executable can make a webpage.
-
-Andrew: suggest development cycles with forks to implement a specific task and merge often.
-
-The timeline is April 2021. Mid November goal: pylal efficiency gone. End of November: time slides. First milestone by Christmas 2020: get short timeslides with one sky point webpage working.
-
-**Action items:**
+***Action items:***
 * Create git issues for dev goals and milestones (Andrew)
 * Circulate doodle poll for biweekly dev call to pycbc and grb+cbc (Patrick)
