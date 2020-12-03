@@ -76,7 +76,7 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
-** 3 Dec 2020 **
+**3 Dec 2020**
 * Attendance: Francesco, Hideyuki, Jam, Patrick, Philippe, Ryan, Samuel, Tessa
 * *We will host this call at 2 PM GMT until the end of the year*
 * Tessa: I set up repo for end-to-end test runs; contains a very reduced template bank and a few GRBs from O3a.
