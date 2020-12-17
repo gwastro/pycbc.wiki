@@ -47,19 +47,19 @@ Francesco and Gino worked on the first one, Duncan rewrote 2-5; the 6th is the l
 * The work completed by Duncan changes the input that all these plotting scripts need to handle from xml to hdf5 format.  The next step will be to adequately replace functions from [here](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py#L347) onwards that handle xml files.  Note that these functions are called by the new plotting scripts ([e.g.](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_plot_coh_ifosnr#L103)).  Also note that the class defined [here](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py#L191) will need to be updated.
 * In order to glue work by Duncan and Francesco/Gino, we decided to tackle pylal_cbc_cohptf_efficiency first and then enable hdf5.  Will we need a transition period in which both xml and hdf5 are admitted?
 
-There are PyLAL dependencies in PyGRB that we have to kill eventually.  In gwastro/pycbc/master we have:
-* pycbc/results/legacy_grb.py: from pylal import antenna
-* bin/pycbc_fit_sngl_trigs: from pylal import SnglInspiralUtils as sniuls
-* bin/pygrb/pycbc_make_grb_summary_page: from pylal import grbsummary,rate,antenna,git_version
-* bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp
+There are PyLAL dependencies in PyGRB that we have to kill eventually.  In `gwastro/pycbc/master` we have:
+* `pycbc/results/legacy_grb.py: from pylal import antenna`
+* `bin/pycbc_fit_sngl_trigs: from pylal import SnglInspiralUtils as sniuls`
+* `bin/pygrb/pycbc_make_grb_summary_page: from pylal import grbsummary,rate,antenna,git_version`
+* `bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp`
 
-In gwastro/pycbc/master/pycbc/bin/pygrb/* we have:
-* from pylal import MultiInspiralUtils
-* from pylal.dq import dqSegmentUtils
-* from pylal.coh_PTF_pyutils import get_bestnr, calculate_contours, readSegFiles, get_det_response
-* from pylal import SimInspiralUtils,MultiInspiralUtils,plotutils,git_version
-* from pylal.dq import dqSegmentUtils,dqHTMLUtils
-* from pylal.coh_PTF_pyutils import get_bestnr, readSegFiles, get_f_resp, sim_inspiral_get_theta # makePaperPlots
+In `gwastro/pycbc/master/pycbc/bin/pygrb/*` we have:
+* `from pylal import MultiInspiralUtils`
+* `from pylal.dq import dqSegmentUtils`
+* `from pylal.coh_PTF_pyutils import get_bestnr, calculate_contours, readSegFiles, get_det_response`
+* `from pylal import SimInspiralUtils,MultiInspiralUtils,plotutils,git_version`
+* `from pylal.dq import dqSegmentUtils,dqHTMLUtils`
+* `from pylal.coh_PTF_pyutils import get_bestnr, readSegFiles, get_f_resp, sim_inspiral_get_theta # makePaperPlots`
 
 Some of these will be removed naturally when switching to reading in hdf5 files instead of xml ones.
 
