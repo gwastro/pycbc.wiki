@@ -76,6 +76,18 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
+**17 Dec 2020**
+*
+
+**10 Dec 2020**
+* Please document your task(s), indicating git repo where devel work happens and code(s) that will be changed.
+* Injections work (Andrew/Sam/Steve): had a telecon about this, starting after Christmas break.
+* Iain’s thesis (linked above) formulated a few ideas for new reweighted SNR and he had carried out tests on raven/hawk.  He tried to write a chi-square that focuses on a single det SNR.  This was weighted by the detector SNR.
+* Jam (and Tom) on this task.
+* Jam (with Andrew and Tom’s guidance) also on circular polarized SNR but the reweighted SNR task has higher priority.  This involves implementing the formula from Andrew’s paper and checking the paper-code conventions are consistent.
+* KAGRA colleagues can log on clusters and run (short!) tests on the headnodes, but cannot sumbit to queues.
+
+
 **3 Dec 2020**
 * Attendance: Francesco, Hideyuki, Jam, Patrick, Philippe, Ryan, Samuel, Tessa
 * **We will host this call at 2 PM GMT until the end of the year**. Francesco will set up a new poll for the first half of 2021.
