@@ -17,13 +17,15 @@ There are also potentially better ways to remove loud glitches, for example the 
 
 As explained in the [O3 paper](https://arxiv.org/abs/2008.07494), including relatively insensitive detectors in the analysis leads to an increase of the trials factor due to how the current statistic is organized. Can this be improved, for example by excluding detectors from the trials based on their local sensitivity?
 
+It would also be useful to introduce something similar to the single-detector trigger fits used by the offline search, as the background rate varies quite a lot over the search space.
+
 ### Separate processing of different detectors
 
 The latency of the analysis is currently sensitive to the number of observing detectors, because each MPI worker has to process all detectors. Can we improve this by only processing one detector per MPI worker?
 
 ### Centralized access and conditioning of h(t)
 
-Right now each MPI worker requires access to h(t), and does the same conditioning to it. This has led to a issues when the h(t) availability or timing becomes inconsistent across the cluster nodes. Can we read and prepare h(t) on the root process and broadcast it to the workers, while maintaining the same latency?
+Right now each MPI worker requires access to h(t), and does the same conditioning to it. This has led to issues when the h(t) availability or timing becomes inconsistent across the cluster nodes. Can we read and prepare h(t) on the root process and broadcast it to the workers, while maintaining the same latency?
 
 ### Test the early-warning configuration on real data
 
@@ -32,3 +34,7 @@ This has partially been done using O2 replay data and seems to work well, but it
 ### iDQ integration
 
 Can iDQ be used to improve the robustness of the search against glitches?
+
+### Do not stop the main search after uploading a candidate
+
+In O3, each upload was followed by a few immediate follow-up processes (for example adding plots and comments to GraceDB) which created noticeable spikes in the lag of the analysis. Can these operations be split off to separate threads in a nice way?
