@@ -12,24 +12,24 @@
 |Verify triggers from simulated data| To check triple, double coincs and single trigger| | |
 |Verify triggers from O2 replay | To check triple, double coincs and single trigger| | |
 |Verify stability of multidetector analysis | Check lag, duty factor and memory usage over time | Tito, Khun Sang (?) | Stable over O(hours), lag still often too high | 
-|GraceDB upload| To check the structure of the coinc xml file and check uploads | Bhooshan | Works |
-|Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
-|Phase-time-amp files for all HLV combinations | | Tito | Under test |
+| GraceDB upload | To check the structure of the coinc xml file and check uploads | Bhooshan | Works |
+| Follow-up early trigger [[https://pycbc.slack.com/archives/lvc-low-latency/p1550510201048400]]| Error while assigning p-value to trigger at the beginning of the run | Alex, Bhooshan| |
+| Phase-time-amp files for all HLV combinations | | Tito | Done |
 
 ## To Do Table for O3b
 
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 | P_astro improvement | Calculate relative probabilities of source types based on template chirp mass - optionally also incorporate some redshift/distance measure. Question : whether code belongs in pycbc live or gwcelery (gracedb alert content generator package)? | Veronica V./TD (initial codes by A. Curiel) | Initial commit of area calc module [#2951](https://github.com/gwastro/pycbc/pull/2951), need to calibrate distance/redshift estimate & integrate into PLive |
-| Single-ifo trigger alerts | Estimate single trigger FAR based on fitting existing O3a triggers (relevant region of the bank TBD) plus 'conservative' trials factor.  Followup for such triggers? |  Veronica V., Gareth D., TD, .. | Under Review |
+| Single-ifo trigger alerts | Estimate single trigger FAR based on fitting existing O3a triggers (relevant region of the bank TBD) plus 'conservative' trials factor.  Followup for such triggers? |  Veronica V., Gareth D., TD, .. | Done |
 
 ## Additional things
 | Task | Description | Assigned to | Relevance + Status |
 |---|---|---|---|
 | Automated testing | Add a basic unit test to Travis | Tito | [Done](https://github.com/gwastro/pycbc/pull/2571) |
 | Automated testing | Create a set of scripts to verify the correct behavior of the full search | Tito/Max | [Done](https://github.com/gwastro/pycbc/blob/master/examples/live/run.sh) |
-| Data fetching and processing at main process | Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes | Bhooshan | Not necessary for O3 but good to investigate |
-|Autogating| Applying autogating to strain| Liting Xiao | [Done](https://github.com/gwastro/pycbc/pull/2627) | 
+| Data fetching and processing at main process | Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes | Bhooshan? | Is it feasible? |
+| Autogating | Applying autogating to strain | Liting Xiao | [Done](https://github.com/gwastro/pycbc/pull/2627) | 
 |SG Chisq| Use SG chisq and relevant statistics | Ian | [Done](https://github.com/gwastro/pycbc/pull/2542) |
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | [Done](https://github.com/gwastro/pycbc/pull/2538) |
 | Save lag and duty factor to HDF files | Removes the need to parse log files | | |
