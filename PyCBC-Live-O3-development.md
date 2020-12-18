@@ -27,8 +27,8 @@
 | Task | Description | Assigned to | Relevance + Status |
 |---|---|---|---|
 | Automated testing | Add a basic unit test to Travis | Tito | [Done](https://github.com/gwastro/pycbc/pull/2571) |
-| Automated testing | Create a set of scripts to verify the correct behavior of the full search | | ASAP |
-|Data fetching and processing at main process| Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes| Bhooshan |Not necessary for O3 but good to investigate |
+| Automated testing | Create a set of scripts to verify the correct behavior of the full search | Tito/Max | [Done](https://github.com/gwastro/pycbc/blob/master/examples/live/run.sh) |
+| Data fetching and processing at main process | Data fetching and preprocessing to head node of MPI and then distribute to filtering nodes | Bhooshan | Not necessary for O3 but good to investigate |
 |Autogating| Applying autogating to strain| Liting Xiao | [Done](https://github.com/gwastro/pycbc/pull/2627) | 
 |SG Chisq| Use SG chisq and relevant statistics | Ian | [Done](https://github.com/gwastro/pycbc/pull/2542) |
 |Save more metadata in output | add channel names of strain, status and DQ, status and DQ flags, PyCBC version, values of thresholds, maybe the entire command line to output hdf5 file| Tito | [Done](https://github.com/gwastro/pycbc/pull/2538) |
@@ -39,9 +39,9 @@
 | Run on Python 3 | | Tito | [Done](https://github.com/gwastro/pycbc/pull/2798) |
 |p_astro|PyCBC Live should become compatible with the code for generating p_astro in low latency| | Sometimes in O3|
 |Better handling of single-detector triggers| Signals loud in one detector but not others should generate triggers with an appropriate FAR| | Sometimes in O3 |
-| iDQ integration | Can low-latency iDQ info be used to improve VT? | | Hopefully in O3 |
+| iDQ integration | Can low-latency iDQ info be used to improve VT? | Max? |  |
 | Better state/DQ settings | More flexible per-detector settings and support for Virgo's veto streams | Tito | [Done](https://github.com/gwastro/pycbc/pull/2636) |
-| Report why detectors are not used | When a detector is not used, report the reason in the output file (state vector, bad PSD, late frame files etc) | | Best before O3b |
+| Report why detectors are not used | When a detector is not used, report the reason in the output file (state vector, bad PSD, late frame files etc) | |  |
 
 
 #### Multi IFO Plan Outline #### 
