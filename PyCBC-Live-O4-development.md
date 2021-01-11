@@ -3,9 +3,9 @@ Placeholder page to track ideas and proposals for PyCBC Live features we want in
 ### Develop a more realistic example/test
 
 The current example is very minimal and does not test a variety of things that are used in a production search, namely:
-* The state and DQ channels.
+* The state and DQ channels ([#3261](https://github.com/gwastro/pycbc/issues/3261)).
 * Different combinations of detectors.
-* A coincident statistic that uses the PTA consistency term.
+* A coincident statistic that uses the PTA consistency term ([#3580](https://github.com/gwastro/pycbc/issues/3580)).
 
 ### Improve autogating
 
@@ -35,6 +35,6 @@ This has partially been done using O2 replay data and seems to work well, but it
 
 Can iDQ be used to improve the robustness of the search against glitches?
 
-### Do not stop the main search after uploading a candidate
+### Do not stall the main search when uploading a candidate
 
 In O3, each upload was followed by a few immediate follow-up processes (for example adding plots and comments to GraceDB) which created noticeable spikes in the lag of the analysis. Can these operations be split off to separate threads in a nice way?
