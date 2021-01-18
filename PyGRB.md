@@ -76,8 +76,11 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
+**18 Jan 2021**
+* Updates on `pylal_cbc_choPTF_efficiency` rewrite and injection handling.
+* Sorted out usage of Gaussian prior distribution in setting up injection configuration files.
+
 **17 Dec 2020**
-*
 
 **10 Dec 2020**
 * Please document your task(s), indicating git repo where devel work happens and code(s) that will be changed.
