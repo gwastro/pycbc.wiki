@@ -76,6 +76,11 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
+** 25 Jan 2021 **
+* Attendance: Andrew, Francesco, Jam, Michal, Michael
+* Summary of previous call.
+* Jam made good progress on circular polarization.  His implementation runs without failures.  Will check and understand all output and the submit for review in the coming 1-2 weeks.
+
 **18 Jan 2021**
 * Updates on `pylal_cbc_cohptf_efficiency` rewrite and injection handling.
 * Sorted out usage of Gaussian prior distribution in setting up injection configuration files.
