@@ -76,14 +76,14 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
-** 8 Feb 2021 **
+**8 Feb 2021**
 * Attendance: Andrew, Cam, Francesco, Jam, Ryan, Sam
 * Jam: expect to start making progress on new reweighted SNR starting next week 
 * Sam: rudimentary `ligolw_cbc_jitter_skyloc` runs with hdf5 files I/O.
 * Jam: Circularly polarised coherent SNR function now works.  Discussion follows on trigger timeseries with [standard](https://ldas-jobs.ligo.caltech.edu/~jam.sadiq/pygrb/StdTscattersnr.png) SNR and [left-polarized](https://ldas-jobs.ligo.caltech.edu/~jam.sadiq/pygrb/LTscattersnr.png)
 SNR and how to compare them.  Suggestion is to compare noise distributions and start with face-on injections.  Then increase inclination and compare behaviours.
 
-** 25 Jan 2021 **
+**25 Jan 2021**
 * Attendance: Andrew, Francesco, Jam, Michal, Michael
 * Summary of previous call.
 * Jam made good progress on circular polarization.  His implementation runs without failures.  Will check and understand all output and the submit for review in the coming 1-2 weeks.
