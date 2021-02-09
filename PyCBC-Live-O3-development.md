@@ -75,6 +75,17 @@
 2. By when? (Before first publication on O3 data would be nice!)
 3. Paper with 5 detector network and for BNS and NSBH (q < 5) (may be)
 
+#### Possibility of improving stability for O4
+ * Keep running even if one of the workers fail
+   - Easy fix: Neglect those templates?
+   - Start another booked but unused worker with the same set of templates
+ * Do coinc on more than 1 node: speed, stable (?), easier to process delayed queue
+ * Can we survive the crash of head node in mpi?
+
+#### Add better injection infra
+ * Injections on fly
+ * InjFilterRejLive: Filter strain with and/or without injections
+
 (Don't need answers here yet, but this needs to be on the radar)
 
 Older page for reference: [[PyCBC-Live-O3-development-Old]]
