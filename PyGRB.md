@@ -76,6 +76,13 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
+**15 Feb 2021**
+* Attendance: Francesco, Jam, Ryan, Sam
+* Francesco: progress on simplifying pylal_cohptf_efficiency.  All injection related scatter plots are now produced in a loop rather than serially.  The loop will then be handled at workflow level and the plot production by a stand-alone executable.  Once efficiency curve plots are also handled similarly, we will be able to abandon pylal_cohptf_efficiency, generate PyGRB output pages in PyCBC style, and move on to hdf5.
+* Jam: trying to experiment with new definitions of reweighted SNR.  Help needed in generating injections.  Will iterate with Sam on slack
+* Sam: learning more about hdf5 file creation and manipulation.
+* Ryan: starting summer student on PyGRB.  Expected to work on chi-square cuts in June and July.
+
 **8 Feb 2021**
 * Attendance: Andrew, Cam, Francesco, Jam, Ryan, Sam
 * Jam: expect to start making progress on new reweighted SNR starting next week 
