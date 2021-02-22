@@ -76,6 +76,15 @@ Tasks necessary for the first milestone are in bold.
 
 ## Telecons
 
+**22 Feb 2021**
+* Attendance: Cam, Francesco, Jam, Ryan, Sam
+* Francesco & Cam: old `pylal_cbc_cohptf_efficiency` code split up in 4 independent executables that tackle a specific need (injection plots, statistics vs FAP distributions, html tables, efficiency calculations.  Now we can clean these up idependently, optimize, etc.
+* Sam: manage to reproduce original injection distributions with my tools for a single point and I know have to work on the sky-jittering.
+* Jam: able to use pycbc_create_injections and learning about inclination angles.  Problems with options to then use these in pycbc_multi_inspiral.
+The rest of the call is dedicated to debugging this and it appears a more recent installation of PyCBC is needed.
+
+
+
 **15 Feb 2021**
 * Attendance: Francesco, Jam, Ryan, Sam
 * Francesco: progress on simplifying pylal_cohptf_efficiency.  All injection related scatter plots are now produced in a loop rather than serially.  The loop will then be handled at workflow level and the plot production by a stand-alone executable.  Once efficiency curve plots are also handled similarly, we will be able to abandon pylal_cohptf_efficiency, generate PyGRB output pages in PyCBC style, and move on to hdf5.
