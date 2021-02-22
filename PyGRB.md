@@ -81,6 +81,7 @@ Tasks necessary for the first milestone are in bold.
 * Francesco & Cam: old `pylal_cbc_cohptf_efficiency` code split up in 4 independent executables that tackle a specific need (injection plots, statistics vs FAP distributions, html tables, efficiency calculations.  Now we can clean these up idependently, optimize, etc.
 * Sam: manage to reproduce original injection distributions with my tools for a single point and I know have to work on the sky-jittering.
 * Jam: able to use pycbc_create_injections and learning about inclination angles.  Problems with options to then use these in pycbc_multi_inspiral.
+
 The rest of the call is dedicated to debugging this and it appears a more recent installation of PyCBC is needed.
 
 
