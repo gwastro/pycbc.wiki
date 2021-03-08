@@ -75,6 +75,12 @@ Tasks necessary for the first milestone are in bold.
 | Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
 
 ## Telecons
+**08 Mar 2021**
+* Attendance: 
+
+**01 Mar 2021**
+* Attendance: Cam, Francesco, Jam, Michael, Sam
+* Discussed use of injections in `pycbc_multi_inspiral` and `dc-errs` in `pycbc_pygrb_efficiency`
 
 **22 Feb 2021**
 * Attendance: Cam, Francesco, Jam, Ryan, Sam
