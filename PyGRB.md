@@ -69,14 +69,18 @@ Tasks necessary for the first milestone are in bold.
 |---|---|---|---|
 | **xml to hdf** | Switch from hdf to xml in the post-processing. | Duncan | Done | 
 | **Add chisq cut** | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
-| **Rewrite pylal_inj_efficiency** | Remove pylal dependency by mid-November. Convert xml to hdf5. Make work with the new output and statistics. | Francesco and Cam | WIP [here](https://github.com/millsjc/pycbc/blob/pylal-be-gone/bin/pygrb/pylal_cbc_cohptf_efficiency); tests on previously generated xml files may be carried out by adding to the [dedicated workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) |
+| **Rewrite pylal_inj_efficiency** | Remove pylal dependency by mid-November. Convert xml to hdf5. Make work with the new output and statistics. | Francesco and Cam | WIP [here](https://github.com/millsjc/pycbc/blob/pylal-be-gone/); tests on previously generated xml files may be carried out by adding to the [dedicated workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow); [first semi-complete page](https://ligo.gravity.cf.ac.uk/~francesco.pannarale/LVC/new_pygrb_webpage_1/)) |
 | **Make new plotting codes work for new filtering output** | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Cam/Sam | To be started once `pylal_inj_efficiency` is rewritten. |
 | **Postprocessing and webpage work (includes updating the workflow generator).** | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) | 
 | Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
 
 ## Telecons
 **08 Mar 2021**
-* Attendance: 
+* Attendance: Andrew, Francesco, Jam, Michael, Ryan, Sam
+* Action item (Francesco): create an issue on gwastro/pycbc for the new PyGRB webpage.
+* Can start including missed injection/loudest offsource event follow-up [work by Michael](https://ligo.gravity.cf.ac.uk/~michael.patel/offsource_test/4._loudest_offsource/) in the webpages/
+* Jam hits an error on CIT running `/home/jam.sadiq/pygrbtest/pycbc/IainCodes/ExperimentswithInjections/runscript_pycbcMultiInspiral.sh`. Discussed how to proceed. 
+* Sam will have to check the reference frame spins of injections are defined in; if it is the one aligned with the total angular momentum, we should be fine and no extra layer of coding will be needed.
 
 **01 Mar 2021**
 * Attendance: Cam, Francesco, Jam, Michael, Sam
