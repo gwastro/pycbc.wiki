@@ -9,6 +9,7 @@ All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2 (those are the t
 * XX:XX - Pegasus5 and PyCBC workflows in v2.X.X. (Ian)
 * XX:XX - PE developments(?) (Sumit)
 * XX:XX - Search talk and general development areas(?) (???)
+* XX:XX - What can PyCBC do for LISA and ET/CE (two separate talks?) (???)
 
 ## DAY 1 15:00 - 16:30 UTC
 
