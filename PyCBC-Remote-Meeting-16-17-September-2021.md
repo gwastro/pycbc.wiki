@@ -17,3 +17,8 @@ Sparkler talks for short author works. Duration will depend on number of interes
 ## DAY 2 13:00 - 16:30 UTC
 
 Hackathon and group discussions. We'll use Zoom's Breakout Room functionality for this (make sure you have an up-to-date Zoom client!), which allows you to freely join and move about breakout rooms.
+
+Possible Group Discussion Topics (Please propose more!) 
+ * Future detector development
+     * 3G oriented developments (ET/CE/NEMO)
+     * low frequency / space-based (LISA/TAIJI/TIANQIN/DECIGO)
