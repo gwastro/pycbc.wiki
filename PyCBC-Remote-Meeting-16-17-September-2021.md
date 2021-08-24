@@ -22,6 +22,7 @@ Possible Group Discussion Topics (Please propose more!)
  * Future detector development
      * 3G oriented developments (ET/CE/NEMO)
      * low frequency / space-based (LISA/TAIJI/TIANQIN/DECIGO)
+ * Integration of PyCBC with Astropy
 
 Hackathon Topics (please add your own items of interest!) 
  * PE optimizations
