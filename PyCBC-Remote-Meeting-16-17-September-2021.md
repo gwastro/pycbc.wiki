@@ -7,7 +7,7 @@ All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2 (those are the t
 * 13:00 - Introductions
 * 13:15 - Retiring python2 and v2.0.0 release plans (Alex?)
 * XX:XX - Pegasus5 and PyCBC workflows in v2.X.X. (Ian)
-* XX:XX - PE developments(?) (Collin?)
+* XX:XX - PE developments(?) (Sumit or Alex?)
 * XX:XX - Search talk and general development areas(?) (???)
 
 ## DAY 1 15:00 - 16:30 UTC
