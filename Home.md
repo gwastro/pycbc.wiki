@@ -2,6 +2,8 @@
 
 [[Telecons]]
 
+[[Meetings]]
+
 [[PyCBC-code-development-projects]]
 
 [[Making a pull request]]
