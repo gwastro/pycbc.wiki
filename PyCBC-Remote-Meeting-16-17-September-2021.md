@@ -2,18 +2,22 @@ The broader PyCBC community is holding a virtual meeting on the 16th and 17th Se
 
 All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2 (those are the two timezones that Alex and I work in, please add others here so I don't get it wrong!)
 
+ADD SOME INTRO TALKS HERE
+
 ## DAY 1 13:00 - 14:30 UTC
 
-* 13:00 - Introductions
-* 13:15 - Retiring python2, v2.0.0 release plans, high-level roadmap (Alex)
-* XX:XX - Pegasus5 and PyCBC workflows in v2.X.X. (Ian)
-* XX:XX - PE developments(?) (Sumit)
-* XX:XX - Search talk and general development areas(?) (???)
-* XX:XX - What can PyCBC do for LISA and ET/CE (two separate talks?) (???)
+* 13:00 (15 minutes) - Introductions
+* 13:15 (10 minutes) - Retiring python2, v2.0.0 release plans, high-level roadmap (Alex)
+* 13:25 (25 minutes) - Pegasus5 and PyCBC workflows in v2.X.X. (Ian)
+* 13:50 (20 minutes) - PE developments (Sumit)
+* 14:10 (10 minutes) - Challenges of including LISA into PyCBC (Connor W)
+* 14:20 (10 minutes) - How can we make PyCBC more accessible to new users?
 
 ## DAY 1 15:00 - 16:30 UTC
 
 Sparkler talks for short author works. Duration will depend on number of interested parties. If we get few requests these can be longer talks, if there's lots we can do shorter APS, or even sparkler-style talks, with a longer recorded talk available (if desired) to give more details to anyone interested??
+
+Deadline Friday 10th to email Alex+Ian with interest.
 
 ## DAY 2 13:00 - 16:30 UTC
 
