@@ -4,7 +4,7 @@ All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2 (those are the t
 
 ADD SOME INTRO TALKS HERE
 
-## DAY 1 13:00 - 14:30 UTC
+## DAY 1 12:00 - 13:30 UTC
 
 * 13:00 (15 minutes) - Introductions
 * 13:15 (10 minutes) - Retiring python2, v2.0.0 release plans, high-level roadmap
@@ -13,13 +13,13 @@ ADD SOME INTRO TALKS HERE
 * 14:10 (10 minutes) - Challenges of including LISA into PyCBC
 * 14:20 (10 minutes) - How can we make PyCBC more accessible to new users?
 
-## DAY 1 15:00 - 16:30 UTC
+## DAY 1 14:00 - 15:30 UTC
 
 Sparkler talks for short author works. Duration will depend on number of interested parties. If we get few requests these can be longer talks, if there's lots we can do shorter APS, or even sparkler-style talks, with a longer recorded talk available (if desired) to give more details to anyone interested??
 
 Deadline Friday 10th to email Alex+Ian with interest.
 
-## DAY 2 13:00 - 16:30 UTC
+## DAY 2 12:00 - 15:30 UTC
 
 Hackathon and group discussions. We'll use Zoom's Breakout Room functionality for this (make sure you have an up-to-date Zoom client!), which allows you to freely join and move about breakout rooms.
 
