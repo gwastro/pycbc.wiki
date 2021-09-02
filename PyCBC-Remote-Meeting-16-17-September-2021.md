@@ -1,6 +1,6 @@
 The broader PyCBC community is holding a virtual meeting on the 16th and 17th September 2021. This will consist of two afternoon sessions on those two days. The first day will focus on updates about infrastructure changes and developments, with chance for people to highlight short-author work using PyCBC through sparkler talks. The second day will be a chance for people to work together, and participate in a "hackathon" to remove python2 backwards-compatibility from much of the PyCBC code base (and in doing so learn a little about how everything all fits together).
 
-All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2 (those are the two timezones that Alex and I work in, please add others here so I don't get it wrong!)
+All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2, PST is UTC-7 (those are the two timezones that Alex and I work in, please add others here so I don't get it wrong!)
 
 ADD SOME INTRO TALKS HERE
 
