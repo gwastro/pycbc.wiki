@@ -7,10 +7,10 @@ ADD SOME INTRO TALKS HERE
 ## DAY 1 13:00 - 14:30 UTC
 
 * 13:00 (15 minutes) - Introductions
-* 13:15 (10 minutes) - Retiring python2, v2.0.0 release plans, high-level roadmap (Alex)
-* 13:25 (25 minutes) - Pegasus5 and PyCBC workflows in v2.X.X. (Ian)
-* 13:50 (20 minutes) - PE developments (Sumit)
-* 14:10 (10 minutes) - Challenges of including LISA into PyCBC (Connor W)
+* 13:15 (10 minutes) - Retiring python2, v2.0.0 release plans, high-level roadmap
+* 13:25 (25 minutes) - Pegasus5 and PyCBC workflows in v2.X.X.
+* 13:50 (20 minutes) - PE developments
+* 14:10 (10 minutes) - Challenges of including LISA into PyCBC
 * 14:20 (10 minutes) - How can we make PyCBC more accessible to new users?
 
 ## DAY 1 15:00 - 16:30 UTC
