@@ -7,12 +7,12 @@ ADD SOME INTRO TALKS HERE
 ## DAY 1 12:00 - 13:35 UTC
 
 * 12:00 (15 minutes) - Introductions
-* 12:15 (10 minutes) - Retiring python2, v2.0.0 release plans, high-level roadmap
-* 12:25 (20 minutes) - Pegasus5 and PyCBC workflows in v2.X.X.
-* 12:45 (10 minutes) - Using PyCBC to solve the problems of 3G observatories
-* 12:55 (20 minutes) - PE developments
-* 13:15 (10 minutes) - Challenges of including LISA into PyCBC
-* 13:25 (10 minutes) - How can we make PyCBC more accessible to new users?
+* 12:15 (10 minutes) - Retiring python2, v2.0.0 release plans, high-level roadmap (Alex Nitz)
+* 12:25 (20 minutes) - Pegasus5 and PyCBC workflows in v2.X.X. (Ian Harry)
+* 12:45 (10 minutes) - Using PyCBC to solve the problems of 3G observatories (Duncan Brown)
+* 12:55 (20 minutes) - PE developments (Sumit Kumar)
+* 13:15 (10 minutes) - Challenges of including LISA into PyCBC (Connor Weaving and Laura Nuttall)
+* 13:25 (10 minutes) - How can we make PyCBC more accessible to new users? (Archana Pai)
 
 ## DAY 1 14:00 - 15:30 UTC
 
