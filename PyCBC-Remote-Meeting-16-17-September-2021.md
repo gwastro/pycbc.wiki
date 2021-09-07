@@ -2,7 +2,19 @@ The broader PyCBC community is holding a virtual meeting on the 16th and 17th Se
 
 All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2, PST is UTC-7 (those are the two timezones that Alex and I work in, please add others here so I don't get it wrong!)
 
-ADD SOME INTRO TALKS HERE
+## Background Materials ##
+### General ###
+Many of these are from the several [workshops held by the GWOSC](https://www.gw-openscience.org/workshops/).
+
+* [Accessing open data / calibration](https://www.gw-openscience.org/static/workshop2/video/3_Agata_Trovato.mp4) : Argata Trovato
+* [LIGO Strain and data quality](https://www.gw-openscience.org/static/workshop1/webFiles/odw-2018-mciver.mp4) : Jess McIver
+* [Searches for Compact Binaries](https://www.gw-openscience.org/s/workshop2/video/6_Ian_Harry.mp4): Ian Harry
+
+### PyCBC Specific ###
+These follow materials in the [PyCBC Tutorials repository](https://github.com/gwastro/PyCBC-Tutorials).
+
+* [Basic of PyCBC](https://icerm.brown.edu/video_archive/?play=2406): Alex Nitz
+* [Parameter Estimation with PyCBC](https://icerm.brown.edu/video_archive/?play=2407): Collin Capano
 
 ## DAY 1 12:00 - 13:35 UTC
 
