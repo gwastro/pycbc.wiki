@@ -10,7 +10,7 @@ Many of these are from the several [workshops held by the GWOSC](https://www.gw-
 * [LIGO Strain and data quality](https://www.gw-openscience.org/static/workshop1/webFiles/odw-2018-mciver.mp4) : Jess McIver
 * [Searches for Compact Binaries](https://www.gw-openscience.org/s/workshop2/video/6_Ian_Harry.mp4): Ian Harry
 
-### PyCBC Specific ###
+### PyCBC specific ###
 These follow materials in the [PyCBC Tutorials repository](https://github.com/gwastro/PyCBC-Tutorials).
 
 * [Basic of PyCBC](https://icerm.brown.edu/video_archive/?play=2406): Alex Nitz
