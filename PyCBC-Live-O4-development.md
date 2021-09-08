@@ -18,6 +18,8 @@ As explained in the [O3 paper](https://arxiv.org/abs/2008.07494), including rela
 
 It would also be useful to introduce something similar to the single-detector trigger fits used by the offline search, as the background rate varies quite a lot over the search space.
 
+Finally, the p_value combination method described in the [O3 paper](https://arxiv.org/abs/2008.07494) might be more correctly done as a single combination of all p_values, instead of doing it iteratively for each detector. We should understand if this makes any difference.
+
 ### Separate processing of different detectors
 
 The latency of the analysis is currently sensitive to the number of observing detectors, because each MPI worker has to process all detectors. Can we improve this by only processing one detector per MPI worker?
