@@ -44,3 +44,4 @@ Possible Group Discussion Topics (Please propose more!)
 
 Hackathon Topics (please add your own items of interest!) 
  * PE optimizations
+ * [PyCBC Live O4 development ideas](/gwastro/pycbc/wiki/PyCBC-Live-O4-development)
