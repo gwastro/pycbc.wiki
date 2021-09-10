@@ -26,11 +26,20 @@ These follow materials in the [PyCBC Tutorials repository](https://github.com/gw
 * 13:15 (10 minutes) - Challenges of including LISA into PyCBC (Connor Weaving and Laura Nuttall)
 * 13:25 (10 minutes) - How can we make PyCBC more accessible to new users? (Archana Pai)
 
-## DAY 1 14:00 - 15:30 UTC
+## DAY 1 14:00 - 15:45 UTC
 
 Sparkler talks for short author works. Duration will depend on number of interested parties. If we get few requests these can be longer talks, if there's lots we can do shorter APS, or even sparkler-style talks, with a longer recorded talk available (if desired) to give more details to anyone interested??
 
-Deadline Friday 10th to email Alex+Ian with interest.
+* 14:00 (15 minutes) - PyGRB: Developing a targeted search for GRBs with PyCBC (Andrew Williamson)
+* 14:15 (10 minutes) - "Hierarchical all-sky search for compact binary mergers" (Kanchan Soni)
+* 14:25 (10 minutes) - "Machine-Learning powered statistic in all sky searches" (Shreejit Jadav)
+* 14:35 (10 minutes) - "Deep learning coincident gravitational-wave search algorithms" (Marlin Schäfer)
+* 14:45 (10 minutes) - "A hierarchical approach to matched filtering using a reduced basis" (Rahul Dhurkunde)
+* 14:55 (10 minutes) - "Targeting IMBH signals with PyCBC" (Koustav Chandra)
+* 15:05 (10 minutes) - "Using Omicron to improve PyCBC search’s sensitivity" (Marion Pillas)
+* 15:15 (10 minutes) - "Including the effects of non-stationary in PE with PyCBC" (Oliver Edy)
+* 15:25 (10 minutes) - "Detection and sky localization of CBCs using Particle Swarm Optimization" (Souradeep Pal)
+* 15:35 (10 minutes) - "Source classification for PyCBC" (Verónica Villa Ortega)
 
 ## DAY 2 12:00 - 15:30 UTC
 
