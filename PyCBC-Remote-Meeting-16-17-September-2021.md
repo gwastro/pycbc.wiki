@@ -52,5 +52,6 @@ Possible Group Discussion Topics (Please propose more!)
  * Integration of PyCBC with Astropy
 
 Hackathon Topics (please add your own items of interest!) 
+ * Removing python2 support from PyCBC
  * PE optimizations
  * [PyCBC Live O4 development ideas](/gwastro/pycbc/wiki/PyCBC-Live-O4-development)
