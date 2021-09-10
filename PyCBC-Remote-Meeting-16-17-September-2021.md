@@ -28,7 +28,7 @@ These follow materials in the [PyCBC Tutorials repository](https://github.com/gw
 
 ## DAY 1 14:00 - 15:45 UTC
 
-Sparkler talks for short author works. Duration will depend on number of interested parties. If we get few requests these can be longer talks, if there's lots we can do shorter APS, or even sparkler-style talks, with a longer recorded talk available (if desired) to give more details to anyone interested??
+Sparkler talks for short author works. These will be APS style talks (8 minutes + 2 for questions). Breakout rooms on the second day can be used for more in-depth discussion on any questions raised during these talks.
 
 * 14:00 (15 minutes) - PyGRB: Developing a targeted search for GRBs with PyCBC (Andrew Williamson)
 * 14:15 (10 minutes) - "Hierarchical all-sky search for compact binary mergers" (Kanchan Soni)
