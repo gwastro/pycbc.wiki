@@ -75,6 +75,16 @@ Tasks necessary for the first milestone are in bold.
 | Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
 
 ## Telecons
+**13 September 2021**
+* Attendance: Andrew, Francesco, Max, Jam
+* Andrew: Injection code has an open PR. With Sam will look at getting that merged. Then integrating the EM-bright cut is next on list.
+* ACTION: Finish off injection PR.
+* Jam: Talking with Steve. Issue with the matrix definition, apparent inconsistency needs to be investigated a bit more. Will talk to Tom about the tuning of detection statistic.
+* Max: Can start by looking at workflow generation to check everything still runs end-to-end. Also can test the pycbc_multi_inspiral executable to see how that runs and look at the output. This can feed into the post processing development tasks.
+* ACTION: Andrew to send Max example scripts and config files for these tests.
+* Francesco: Post processing tasks can move on once the code output in hdf5 format can be used.
+* ACTION: Andrew to email usual contributors to check for other updates and send poll on the best time to have meetings this term.
+
 **08 Mar 2021**
 * Attendance: Andrew, Francesco, Jam, Michael, Ryan, Sam
 * Action item (Francesco): create an issue on gwastro/pycbc for the new PyGRB webpage.
