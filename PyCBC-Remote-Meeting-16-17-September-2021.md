@@ -2,6 +2,15 @@ The broader PyCBC community is holding a virtual meeting on the 16th and 17th Se
 
 All times are given in **UTC**. UK time is UTC+1, CEST is UTC+2, PST is UTC-7 (those are the two timezones that Alex and I work in, please add others here so I don't get it wrong!)
 
+## Zoom links
+
+The quick Zoom links are:
+
+ * For the Thursday session: https://port-ac-uk.zoom.us/j/82859606868?pwd=Y1EzLzQ1OStXVUd3cmtycXdGR3I5Zz09
+ * For the Friday session: https://port-ac-uk.zoom.us/j/84717015741?pwd=M2xqbEEwdUN3Q2duc0xNejJ5cE9VUT09
+
+Full Zoom connection details are given at the bottom if joining by (for e.g.) phone.
+
 ## Background Materials ##
 ### General ###
 Many of these are from the several [workshops held by the GWOSC](https://www.gw-openscience.org/workshops/).
@@ -57,3 +66,59 @@ Hackathon or Discussion Topics (please add your own items of interest!)
      * low frequency / space-based (LISA/TAIJI/TIANQIN/DECIGO)
  * Integration of PyCBC with Astropy
  * use of tensorflow / pytorch to help accelerate some critical codepaths?
+
+## Full Zoom details
+
+```
+Ian Harry is inviting you to a scheduled Zoom meeting.
+
+Topic: PyCBC Remote meeting
+Time: Sep 16, 2021 01:00 PM London
+
+Join Zoom Meeting
+https://port-ac-uk.zoom.us/j/82859606868?pwd=Y1EzLzQ1OStXVUd3cmtycXdGR3I5Zz09
+
+Meeting ID: 828 5960 6868
+Passcode: Zql4Z9Ky
+One tap mobile
++442080806591,,82859606868# United Kingdom
++442080806592,,82859606868# United Kingdom
+
+Dial by your location
++44 208 080 6591 United Kingdom
++44 208 080 6592 United Kingdom
++44 330 088 5830 United Kingdom
++44 131 460 1196 United Kingdom
++44 203 481 5237 United Kingdom
++44 203 481 5240 United Kingdom
++44 203 901 7895 United Kingdom
+Meeting ID: 828 5960 6868
+Find your local number: https://port-ac-uk.zoom.us/u/kcgb80liJ
+```
+
+```
+Ian Harry is inviting you to a scheduled Zoom meeting.
+
+Topic: PyCBC Remote Meeting
+Time: Sep 17, 2021 01:00 PM London
+
+Join Zoom Meeting
+https://port-ac-uk.zoom.us/j/84717015741?pwd=M2xqbEEwdUN3Q2duc0xNejJ5cE9VUT09
+
+Meeting ID: 847 1701 5741
+Passcode: 0y5z50rX
+One tap mobile
++443300885830,,84717015741# United Kingdom
++441314601196,,84717015741# United Kingdom
+
+Dial by your location
++44 330 088 5830 United Kingdom
++44 131 460 1196 United Kingdom
++44 203 481 5237 United Kingdom
++44 203 481 5240 United Kingdom
++44 203 901 7895 United Kingdom
++44 208 080 6591 United Kingdom
++44 208 080 6592 United Kingdom
+Meeting ID: 847 1701 5741
+Find your local number: https://port-ac-uk.zoom.us/u/kcAut945FK
+```
