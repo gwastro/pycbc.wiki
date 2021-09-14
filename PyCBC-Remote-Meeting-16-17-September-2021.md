@@ -39,7 +39,7 @@ Sparkler talks for short author works. These will be APS style talks (8 minutes 
 * 14:30 (10 minutes) - "A hierarchical approach to matched filtering using a reduced basis" (Rahul Dhurkunde)
 * 14:40 (10 minutes) - "Targeting IMBH signals with PyCBC" (Koustav Chandra)
 * 14:50 (10 minutes) - "Using Omicron to improve PyCBC search’s sensitivity" (Marion Pillas)
-* 15:00 (10 minutes) - "TEOBResumS: a faithful and efficient waveform model for GWs from generic compact binaries".
+* 15:00 (10 minutes) - "TEOBResumS: a faithful and efficient waveform model for GWs from generic compact binaries". (Rosella Gamba)
 * 15:10 (10 minutes) - "Including the effects of non-stationary in PE with PyCBC" (Oliver Edy)
 * 15:20 (10 minutes) - "Detection and sky localization of CBCs using Particle Swarm Optimization" (Souradeep Pal)
 * 15:30 (10 minutes) - "Source classification for PyCBC" (Verónica Villa Ortega)
