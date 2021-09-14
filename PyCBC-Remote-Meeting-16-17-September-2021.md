@@ -23,8 +23,8 @@ These follow materials in the [PyCBC Tutorials repository](https://github.com/gw
 * 12:20 (15 minutes) - Pegasus5 and PyCBC workflows in v2.X.X. (Ian Harry)
 * 12:35 (10 minutes) - Using PyCBC to solve the problems of 3G observatories (Duncan Brown)
 * 12:45 (10 minutes) - PE developments (Sumit Kumar)
-* 12:55 (15 minutes) - PyGRB: Developing a targeted search for GRBs with PyCBC (Andrew Williamson)
-* 13:10 (10 minutes) - Challenges of including LISA into PyCBC (Connor Weaving and Laura Nuttall)
+* 12:55 (10 minutes) - Challenges of including LISA into PyCBC (Connor Weaving and Laura Nuttall)
+* 13:05 (15 minutes) - PyGRB: Developing a targeted search for GRBs with PyCBC (Andrew Williamson)
 * 13:20 (10 minutes) - How can we make PyCBC more accessible to new users? (Archana Pai)
 
 
