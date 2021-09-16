@@ -57,13 +57,18 @@ Sparkler talks for short author works. These will be APS style talks (8 minutes 
 
 Hackathon and group discussions. We'll use Zoom's Breakout Room functionality for this (make sure you have an up-to-date Zoom client!), which allows you to freely join and move about breakout rooms.
 
-Hackathon or Discussion Topics (please add your own items of interest!) 
+Possible Discussion Topics
+ * How to encourage involvement and delegate work to help make PyCBC more accessible
+     * Can we come up with some concrete steps? 
+     * What are the most critical gaps? 
+ * LISA / Space-based GW analysis
+ * Preparing for 3G detectors ET / CE 
+
+Possible Hackathon Topics
  * Removing python2 support from PyCBC
  * PE optimizations
+ * Making workflow modifications
  * [PyCBC Live O4 development ideas](/gwastro/pycbc/wiki/PyCBC-Live-O4-development)
- * Future detector development
-     * 3G oriented developments (ET/CE/NEMO)
-     * low frequency / space-based (LISA/TAIJI/TIANQIN/DECIGO)
  * Integration of PyCBC with Astropy
  * use of tensorflow / pytorch to help accelerate some critical codepaths?
 
