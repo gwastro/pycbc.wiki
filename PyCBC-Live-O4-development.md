@@ -52,7 +52,7 @@ MPI has lots of little quirks and annoyances that make it somewhat inconvenient 
 
 T. Dent, ...
 
-Also want to improve the 'semi-analytic' approximations for signal / noise distributions - draft technical description here [this Overleaf link](https://www.overleaf.com/read/cvmcjnjgpvcg) 
+Also want to improve the 'semi-analytic' approximations for signal / noise distributions - a draft technical description is being worked on at [this Overleaf link](https://www.overleaf.com/read/cvmcjnjgpvcg) 
 
 ### Low latency approximate PE
 
