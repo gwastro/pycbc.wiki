@@ -50,7 +50,9 @@ MPI has lots of little quirks and annoyances that make it somewhat inconvenient 
 
 ### Bring p_astro calculation into PyCBC Live
 
-Also want to improve the 'semi-analytic' approximations for signal / noise distributions
+T. Dent, ...
+
+Also want to improve the 'semi-analytic' approximations for signal / noise distributions - draft technical description here [this Overleaf link](https://www.overleaf.com/read/cvmcjnjgpvcg) 
 
 ### Low latency approximate PE
 
