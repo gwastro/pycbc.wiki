@@ -57,3 +57,11 @@ Also want to improve the 'semi-analytic' approximations for signal / noise distr
 ### Low latency approximate PE
 
 Based on the highest SNR (max likelihood) mass and spin point, use a coordinate scheme where the metric is flat or nearly flat to create an expected parameter error region to get parameter uncertainties for source classification, EM predictions etc
+
+
+### Add injection infrastructure
+
+We should be able to run an instance with the injection without storing a large set of frame files. There are various ways in which this can be done:
+1. Running 2 separate instances: with and without injections
+2. Run a separate set of processes with injection and used the correct (without injection) background on the fly.
+3.
