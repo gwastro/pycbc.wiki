@@ -65,7 +65,13 @@ Possible Discussion Topics
  * Preparing for 3G detectors ET / CE 
 
 Possible Hackathon Topics
- * Removing python2 support from PyCBC
+ * Removing python2 support from PyCBC. This is a big topic, so I'll try and provide some helpful links for how this should work.
+   * https://docs.python.org/3/whatsnew/index.html -> It's good to know what is new in python3 vs python2. PyCBC offers support for python3.7+, so we should be using all the cool features in python3.7, but we cannot use new stuff in python3.8 and python3.9 (unless there is an alternative code path for what to do in python3.7).
+   * https://adamj.eu/tech/2019/03/13/dropping-python-2-support/ -> Gives some of the big-picture things that should be being removed from code.
+   * https://gist.github.com/jrief/0e6b97be132452a511eae81d54ca01ae -> Gives a longer, but no so clear if you don't know what it means, list of things to remove from module code.
+   * https://python3statement.org/practicalities/ -> Gives some considerations of the best practice when using python3, and how you can get bitten. (Some things in here are still common practice, e.g. `python setup.py install` is still widely used, but is discouraged!)
+   * https://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html -> More discussion of differences between python2 and python3 and things to watch out for when porting code.
+   * A note from Ian: The difference between `str` in python2 (which is `bytes` in python3) and `str` in python3 (which is `unicode` in python2) caused a number of issues, in particular in HDF. If there are cases where `.encode()` or `.decode()` are being used it can probably now be removed. HDF's own string types and dtypes (https://docs.h5py.org/en/stable/strings.html) should be used where possible.
  * PE optimizations
  * Making workflow modifications
  * [PyCBC Live O4 development ideas](/gwastro/pycbc/wiki/PyCBC-Live-O4-development)
