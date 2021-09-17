@@ -36,6 +36,8 @@ This has partially been done using O2 replay data and seems to work well, but it
 
 Can iDQ be used to improve the robustness of the search against glitches?
 
+Max
+
 ### Do not stall the main search when uploading a candidate
 
 In O3, each upload was followed by a few immediate follow-up processes (for example adding plots and comments to GraceDB) which created noticeable spikes in the lag of the analysis. Can these operations be split off to separate threads in a nice way?
