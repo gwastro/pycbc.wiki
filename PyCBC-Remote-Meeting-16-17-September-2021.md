@@ -72,6 +72,11 @@ Possible Hackathon Topics
    * https://python3statement.org/practicalities/ -> Gives some considerations of the best practice when using python3, and how you can get bitten. (Some things in here are still common practice, e.g. `python setup.py install` is still widely used, but is discouraged!)
    * https://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html -> More discussion of differences between python2 and python3 and things to watch out for when porting code.
    * A note from Ian: The difference between `str` in python2 (which is `bytes` in python3) and `str` in python3 (which is `unicode` in python2) caused a number of issues, in particular in HDF. If there are cases where `.encode()` or `.decode()` are being used it can probably now be removed. HDF's own string types and dtypes (https://docs.h5py.org/en/stable/strings.html) should be used where possible.
+ * Documentation improvements
+   * All of PyCBC's documentation lives in the main PyCBC repository and is automatically generated into webpages. This all lives here: https://github.com/gwastro/pycbc/tree/master/docs. Function/class documentation is taking from the docstring associated with the function/class.
+   * This is build using `sphinx` and `numpydoc` formatting. In short "what numpy uses".
+   * For an overview of this see https://numpydoc.readthedocs.io/en/latest/format.html and the example https://numpydoc.readthedocs.io/en/latest/example.html
+   * As with many things though, using the existing code as an example is normally a good starting point!
  * PE optimizations
  * Making workflow modifications
  * [PyCBC Live O4 development ideas](/gwastro/pycbc/wiki/PyCBC-Live-O4-development)
