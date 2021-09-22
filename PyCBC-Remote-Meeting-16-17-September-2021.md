@@ -28,7 +28,7 @@ These follow materials in the [PyCBC Tutorials repository](https://github.com/gw
 ## DAY 1 12:00 - 13:30 UTC
 
 * 12:00 (15 minutes) - Introductions
-* 12:15 (5 minutes) - Retiring python2, v2.0.0 release plans, high-level roadmap (Alex Nitz)
+* 12:15 (5 minutes) - [Retiring python2, v2.0.0 release plans, high-level roadmap](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0965b616-5dd2-4da7-ad4d-ada50116b25f) (Alex Nitz)
 * 12:20 (15 minutes) - Pegasus5 and PyCBC workflows in v2.X.X. (Ian Harry)
 * 12:35 (10 minutes) - Using PyCBC to solve the problems of 3G observatories (Duncan Brown)
 * 12:45 (10 minutes) - PE developments (Sumit Kumar)
