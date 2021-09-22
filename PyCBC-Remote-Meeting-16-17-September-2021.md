@@ -42,16 +42,16 @@ These follow materials in the [PyCBC Tutorials repository](https://github.com/gw
 Sparkler talks for short author works. These will be APS style talks (8 minutes + 2 for questions). Breakout rooms on the second day can be used for more in-depth discussion on any questions raised during these talks.
 
 
-* 14:00 (10 minutes) - "Hierarchical all-sky search for compact binary mergers" (Kanchan Soni)
-* 14:10 (10 minutes) - "Machine-Learning powered statistic in all sky searches" (Shreejit Jadav)
-* 14:20 (10 minutes) - "Deep learning coincident gravitational-wave search algorithms" (Marlin Schäfer)
-* 14:30 (10 minutes) - "A hierarchical approach to matched filtering using a reduced basis" (Rahul Dhurkunde)
-* 14:40 (10 minutes) - "Targeting IMBH signals with PyCBC" (Koustav Chandra)
-* 14:50 (10 minutes) - "Using Omicron to improve PyCBC search’s sensitivity" (Marion Pillas)
-* 15:00 (10 minutes) - "TEOBResumS: a faithful and efficient waveform model for GWs from generic compact binaries". (Rosella Gamba)
-* 15:10 (10 minutes) - "Including the effects of non-stationary in PE with PyCBC" (Oliver Edy)
-* 15:20 (10 minutes) - "Detection and sky localization of CBCs using Particle Swarm Optimization" (Souradeep Pal)
-* 15:30 (10 minutes) - "Source classification for PyCBC" (Verónica Villa Ortega)
+* 14:00 (10 minutes) - [Hierarchical all-sky search for compact binary mergers](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f3f95346-e960-451d-9141-adab00f9b326) (Kanchan Soni)
+* 14:10 (10 minutes) - [Machine-Learning powered statistic in all sky searches](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5783c57a-b4d5-45a0-8be3-ada50116bccd) (Shreejit Jadav)
+* 14:20 (10 minutes) - [Deep learning coincident gravitational-wave search algorithms](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0c8f613b-e51c-477e-a1e1-adab00f9e685) (Marlin Schäfer)
+* 14:30 (10 minutes) - [A hierarchical approach to matched filtering using a reduced basis](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d23dc498-d4e7-492e-8155-adab00f9826b) (Rahul Dhurkunde)
+* 14:40 (10 minutes) - [Targeting IMBH signals with PyCBC](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=563359f8-f97c-4eb2-a41e-adab00f9c748) (Koustav Chandra)
+* 14:50 (10 minutes) - [Using Omicron to improve PyCBC search’s sensitivity](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b57e004a-f6a3-41a8-bbf6-adab00f9d63f) (Marion Pillas)
+* 15:00 (10 minutes) - [TEOBResumS: a faithful and efficient waveform model for GWs from generic compact binaries](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=02eb3f2b-d134-4e59-b0f5-adab00f9a55d) (Rosella Gamba)
+* 15:10 (10 minutes) - [Including the effects of non-stationary in PE with PyCBC](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=11f2254a-b895-4fac-89ba-adab00f9f7b0) (Oliver Edy)
+* 15:20 (10 minutes) - [Detection and sky localization of CBCs using Particle Swarm Optimization](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a04f41eb-fd60-4afb-83b5-adab00f993e5) (Souradeep Pal)
+* 15:30 (10 minutes) - [Source classification for PyCBC](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9d9b0cee-f7e9-4deb-ad4c-adab0101c917) (Verónica Villa Ortega)
 
 ## DAY 2 12:00 - 15:30 UTC
 
