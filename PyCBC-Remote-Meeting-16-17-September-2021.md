@@ -29,12 +29,12 @@ These follow materials in the [PyCBC Tutorials repository](https://github.com/gw
 
 * 12:00 (15 minutes) - Introductions
 * 12:15 (5 minutes) - [Retiring python2, v2.0.0 release plans, high-level roadmap](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0965b616-5dd2-4da7-ad4d-ada50116b25f) (Alex Nitz)
-* 12:20 (15 minutes) - Pegasus5 and PyCBC workflows in v2.X.X. (Ian Harry)
-* 12:35 (10 minutes) - Using PyCBC to solve the problems of 3G observatories (Duncan Brown)
-* 12:45 (10 minutes) - PE developments (Sumit Kumar)
-* 12:55 (10 minutes) - Challenges of including LISA into PyCBC (Connor Weaving and Laura Nuttall)
-* 13:05 (15 minutes) - [PyGRB: A Targeted, Coherent CBC Search in PyCBC](https://dcc.ligo.org/LIGO-G2102052/public) (Andrew Williamson)
-* 13:20 (10 minutes) - How can we make PyCBC more accessible to new users? (Archana Pai)
+* 12:20 (15 minutes) - [Pegasus5 and PyCBC workflows in v2.X.X.](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1a49dd25-92b8-4a73-a65b-adab00f8cb83) (Ian Harry)
+* 12:35 (10 minutes) - [Using PyCBC to solve the problems of 3G observatories](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=816094cc-f2c9-4533-9581-adab00f95eef) (Duncan Brown)
+* 12:45 (10 minutes) - [PE developments](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2801e2d0-8deb-41b2-8d93-adab00f93568) (Sumit Kumar)
+* 12:55 (10 minutes) - [Challenges of including LISA into PyCBC](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=47a36401-fd7c-4888-9cae-adab00f9508e) (Connor Weaving and Laura Nuttall)
+* 13:05 (15 minutes) - [PyGRB: A Targeted, Coherent CBC Search in PyCBC](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dca343d0-002a-463a-bf77-adab00f924db) (Andrew Williamson)
+* 13:20 (10 minutes) - [How can we make PyCBC more accessible to new users?](https://port.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d3caf1d3-3300-4e22-b79e-adab00f94373) (Archana Pai)
 
 
 ## DAY 1 14:00 - 15:40 UTC
