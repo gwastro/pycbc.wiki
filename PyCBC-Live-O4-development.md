@@ -42,7 +42,7 @@ Who is interested? Bhooshan
 
 This has partially been done using O2 replay data and seems to work well, but it has to be looked at more carefully.
 
-Who is interested? Barna
+Who is interested? Barna, Arthur
 
 ### iDQ integration
 
