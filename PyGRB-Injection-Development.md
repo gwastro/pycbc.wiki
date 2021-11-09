@@ -25,12 +25,12 @@ In place already
 EM-bright condition is based upon the remnant mass estimate in [this function.](https://github.com/gwastro/pycbc/blob/master/pycbc/tmpltbank/em_progenitors.py#L301)
 
 Explicitly, we want a function in `conversions.py` that goes from:
-* eta
-* ns_g_mass
-* ns_sequence or name (see [lalsuite module](https://lscsoft.docs.ligo.org/lalsuite/lalsimulation/group___l_a_l_sim_neutron_star_e_o_s__c.html))
-* chi
-* incl
-to remnant mass.
+* `eta`: symmetric mass ratio
+* `ns_g_mass`: Gravitational mass of NS
+* `ns_sequence` [or potentially `name` (see [lalsuite module](https://lscsoft.docs.ligo.org/lalsuite/lalsimulation/group___l_a_l_sim_neutron_star_e_o_s__c.html))]
+* `chi`: BH spin magnitude
+* `incl`: angle between BH spin vector and NS orbital plane
+to remnant mass (in solar masses)
 
 Will we keep anything under `tmpltbank` or move all the EM-bright stuff elsewhere?
 What goes into `conversions.py`, and what goes into a module for Em-bright (or more broadly NS physics) calculations?
