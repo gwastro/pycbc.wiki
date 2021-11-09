@@ -26,7 +26,7 @@ In doing so, we will not only streamline the process but, importantly, can remov
 
 EM-bright condition is based upon the [`remnant mass`](../../pycbc/blob/master/pycbc/tmpltbank/em_progenitors.py#L301) function.
 
-Explicitly, we want a function in `conversions.py` that goes from:
+Explicitly, we want a function in [`conversions.py`](../../pycbc/blob/master/pycbc/conversions.py) that goes from:
 * `eta`: symmetric mass ratio
 * `ns_g_mass`: Gravitational mass of NS
 * `ns_sequence` [or potentially `name` (see [lalsuite module](https://lscsoft.docs.ligo.org/lalsuite/lalsimulation/group___l_a_l_sim_neutron_star_e_o_s__c.html))]
