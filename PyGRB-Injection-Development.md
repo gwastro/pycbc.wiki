@@ -30,10 +30,12 @@ Explicitly, we want a function in `conversions.py` that goes from:
 * `ns_sequence` [or potentially `name` (see [lalsuite module](https://lscsoft.docs.ligo.org/lalsuite/lalsimulation/group___l_a_l_sim_neutron_star_e_o_s__c.html))]
 * `chi`: BH spin magnitude
 * `incl`: angle between BH spin vector and NS orbital plane
-to remnant mass (in solar masses)
 
-Will we keep anything under `tmpltbank` or move all the EM-bright stuff elsewhere?
-What goes into `conversions.py`, and what goes into a module for Em-bright (or more broadly NS physics) calculations?
+to `remnant mass` (in solar masses)
+
+### Questions
+1. Will we keep anything under `tmpltbank` or move all the EM-bright stuff elsewhere?
+1. What goes into `conversions.py`, and what (if anything) goes into a module for EM-bright (or more broadly NS physics) calculations?
 
 ## 3. Sky jitter
 
