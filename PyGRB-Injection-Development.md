@@ -15,7 +15,7 @@ We believe all this should be possible in two steps:
 In doing so, we will not only streamline the process but, importantly, can remove old dependencies on `lalapps` and `pylal` codes, as well as the constraints that come with using `ligolw_xml` tables.
 
 ## 1. Generation
-In place already
+[`pycbc_create_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) exists already and does (almost?) everything we might need it to.
 
 ## 2. EM-bright
 * Currently use `bin/pycbc_dark_vs_bright_injections`
