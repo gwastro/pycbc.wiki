@@ -1,5 +1,5 @@
 # PyGRB Injection Development
-Issue: [#3468](../../issues/3468)
+Issue: [#3468](../../pycbc/issues/3468)
 
 We want to move away from using `lalapps_inspinj` to generate injection sets as `xml` files, with all the complication that entails. Ideally, a single job should be able to produce the injections in a format that can be passed to the filtering code, with perhaps a second stage to apportion them for analysis.
 
