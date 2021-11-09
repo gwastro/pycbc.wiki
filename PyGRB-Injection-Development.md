@@ -13,3 +13,18 @@ We believe all this should be possible in two steps:
 1. [`pycbc_hdf5_splitbank`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank) for step 5
 
 In doing so, we will not only streamline the process but, importantly, can remove old dependencies on `lalapps` and `pylal` codes, as well as the constraints that come with using `ligolw_xml` tables.
+
+## 1. Generation
+In place already
+
+## 2. EM-bright
+* Currently use `bin/pycbc_dark_vs_bright_injections`
+* Functions live in `pycbc/tmpltbank/em_progenitors.py`
+* `2H` EOS data live in `pycbc/tmpltbank/ns_sequences/equil_2H.dat`
+
+## 3. Sky jitter
+
+
+## 4. Align the binary
+Done
+
