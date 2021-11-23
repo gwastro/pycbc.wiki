@@ -1,11 +1,11 @@
 # PyGRB Development: Time Slides & Sky Grids
 
-`PyGRB` targets the time and sky positions of GRBs (and FRBs, etc.) but in order to perform this analysis we need two key features to be added: _time slides_ and _sky grids_. There may be overlap in the code development for both, hence combining the two in this page. There is a relevant issue [#3467](../pycbc/issues/3467).
+`PyGRB` targets the time and sky positions of GRBs (and FRBs, etc.) but in order to perform this analysis we need two key features to be added: _time slides_ and _sky grids_. There may be overlap in the code development for both, hence combining the two in this page. There is a relevant issue [#3467](../issues/3467).
 
 ## Time Slides
 Time slides are used to build up an extended estimate of the background rate of noise triggers. They work by taking background data (data in the off-source) from different IFOs and combining them after applying unphysical time shifts. Under the assumption that the noise in the IFOs are independent and representative of the on-source, the distribution of triggers in the combined shifted data will approximate that in the un-shifted off-source and provide a legitimate way of estimating on-soure significance. See Section III in [Williamson et al. (2014)](https://arxiv.org/abs/1410.6042).
 
-This technique is applied in the existing all-sky, all-time `PyCBC` search. Much of the code used to process slides can be found in the [`pycbc.events`](https://pycbc.org/pycbc/latest/html/pycbc.events.html) module ([source on GitHub](../../pycbc/blob/master/pycbc/events.py)).
+This technique is applied in the existing all-sky, all-time `PyCBC` search. Much of the code used to process slides can be found in the [`pycbc.events`](https://pycbc.org/pycbc/latest/html/pycbc.events.html) module ([source on GitHub](../../pycbc/blob/master/pycbc/events)).
 
 We can adapt this approach for our use. Since we have an on-source trial we will need to ensure that this time, and any additional buffer time we define, isn't slid into a time slide background trial, which would unblind the analysis.
 
