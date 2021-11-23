@@ -1,6 +1,6 @@
 # PyGRB Development: Time Slides & Sky Grids
 
-`PyGRB` targets the time and sky positions of GRBs (and FRBs, etc.) but in order to perform this analysis we need two key features to be added: _time slides_ and _sky grids_.
+`PyGRB` targets the time and sky positions of GRBs (and FRBs, etc.) but in order to perform this analysis we need two key features to be added: _time slides_ and _sky grids_. There may be overlap in the code development for both, hence combining the two in this page. There is a relevant issue [#3467](../pycbc/issues/3467).
 
 ## Time Slides
 Time slides are used to build up an extended estimate of the background rate of noise triggers. They work by taking background data (data in the off-source) from different IFOs and combining them after applying unphysical time shifts. Under the assumption that the noise in the IFOs are independent and representative of the on-source, the distribution of triggers in the combined shifted data will approximate that in the un-shifted off-source and provide a legitimate way of estimating on-soure significance. See Section III in [Williamson et al. (2014)](https://arxiv.org/abs/1410.6042).
