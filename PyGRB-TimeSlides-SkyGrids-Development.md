@@ -15,6 +15,13 @@ Long slides involved taking completely separate data segments from each IFO, rea
 
 We may be able to achieve sufficient background without resorting to long slides in our new code, but it might still be desirable to add them as a feature since, for example, we might have so little science data for a GRB that short slides cannot generate enough trials.
 
+### Thoughts on existing code
+pycbc_multi_inspiral is the executable, currently it does only zero lag triggers. How do we call into timeslide code from here? Look at coinc code (pycbc_inspiral) to see how it's done there.
+
+events/coinc.py has trigger handling related to coinc search. We want an equivalent coherent.py.
+
+events/eventmgr.py already has a class for coherent events (EventManagerCoherent) which we will likely need to modify.
+
 ## Sky Grids
 The code will need to search over a list of points on the sky covering the GRB error box. We will also need to be able to generate grids.
 
