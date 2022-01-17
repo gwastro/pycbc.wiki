@@ -75,6 +75,14 @@ Tasks necessary for the first milestone are in bold.
 | Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
 
 ## Telecons
+**17 January 2022**
+* Attendance: Andrew, Francesco, Erin, Hannah, Sam, Viviana, Steve
+* Call will move to 1 hour earlier from next week (2pm UTC)
+* Erin, Max, Andrew met to discuss time slides work, will be testing/developing together on branch this coming week
+* Francesco, Hannah, Viviana, Andrew to meet to plan work on outstanding post-processing tasks\
+* Sam and Steve have discussed EM-bright injections work and Sam has started coding
+* We might have HEALPix sky grids coming in during O4 (TBC), so we may want to make use of that for injection placement as well as grids for filtering
+
 **13 September 2021**
 * Attendance: Andrew, Francesco, Max, Jam
 * Andrew: Injection code has an open PR. With Sam will look at getting that merged. Then integrating the EM-bright cut is next on list.
