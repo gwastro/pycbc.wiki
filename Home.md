@@ -6,7 +6,7 @@
 
 [[PyCBC-code-development-projects]]
 
-[PyGRB Development](../PyGRB)
+[PyGRB Development](PyGRB)
 
 [[Making a pull request]]
 
