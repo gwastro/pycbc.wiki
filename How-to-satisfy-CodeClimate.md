@@ -6,13 +6,13 @@ I let python itself explain why this is important in their words: https://www.py
 
 ## ARRRGGHHH!! How do I satisfy this stupid thing?
 
-This is perhaps the biggest question/problem with this. Some requested changes are clear (e.g. don't use single-character variable names, use something self-descriptive ... Or use two new-lines here). But indents and multi-line wrapping can be confusing.
+This is perhaps the biggest question/problem with this. Some requested changes are clear (e.g. don't use single-character variable names, use something self-descriptive… Or use two new-lines here). But indents and multi-line wrapping can be confusing.
 
 We do have a standard for this. Where it is unclear what to do, follow these rules: https://black.readthedocs.io/en/stable/
 
 Luckily this can be done automatically. Let's say you have a nasty block like this:
 
-```
+```python
        chi = lalsimulation.SimInspiralTaylorF2ReducedSpinComputeChi(
                           m1,m2,s1z,s2z)
        time_length = lalsimulation.SimInspiralTaylorF2ReducedSpinChirpTime(
@@ -35,7 +35,7 @@ Now you have a python3 virtualenv with `black` installed in `virtualenvs/pycbc_p
 
 Now let's fix that code. So to do this I create a tiny python file containing the problematic code. It doesn't have to work, but must not have syntax errors. So I create a `test.py` in an empty directory containing:
 
-```
+```python
 for _ in [1]:
     for _ in [1]:
        chi = lalsimulation.SimInspiralTaylorF2ReducedSpinComputeChi(
@@ -53,7 +53,7 @@ cat test.py
 
 Then I see what this should look like:
 
-```
+```python
 for _ in [1]:
     for _ in [1]:
         chi = lalsimulation.SimInspiralTaylorF2ReducedSpinComputeChi(
@@ -64,9 +64,9 @@ for _ in [1]:
         )
 ```
 
-On very rare occassions `black` will not be able to obey the 79-characters-on-a-line-rule. If that is the case after doing this it is fine to overrule CodeClimate ... *Or* try using shorter variable names. While in this example the 79-character limit is obeyed, so there's no problem, you could do:
+On very rare occasions `black` will not be able to obey the 79-characters-on-a-line-rule. If that is the case after doing this it is fine to overrule CodeClimate… *Or* try using shorter variable names. While in this example the 79-character limit is obeyed, so there's no problem, you could do:
 
-```
+```python
         lalsimchifunc = lalsimulation.SimInspiralTaylorF2ReducedSpinComputeChi
         lalsimtimefunc = lalsimulation.SimInspiralTaylorF2ReducedSpinChirpTime
         chi = lalsimchifunc(m1, m2, s1z, s2z)
