@@ -32,6 +32,8 @@ The latency of the analysis is currently sensitive to the number of observing de
 
 Who is interested? Tito
 
+This is being experimented on Tito's branch https://github.com/titodalcanton/pycbc/tree/live_parallelize_detectors.
+
 ### Centralized access and conditioning of h(t)
 
 Right now each MPI worker requires access to h(t), and does the same conditioning to it. This has led to issues when the h(t) availability or timing becomes inconsistent across the cluster nodes. Can we read and prepare h(t) on the root process and broadcast it to the workers, while maintaining the same latency?
