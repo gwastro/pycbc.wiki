@@ -15,6 +15,8 @@ Long slides involved taking completely separate data segments from each IFO, rea
 
 We may be able to achieve sufficient background without resorting to long slides in our new code, but it might still be desirable to add them as a feature since, for example, we might have so little science data for a GRB that short slides cannot generate enough trials.
 
+Development ongoing in [this branch](https://github.com/a-r-williamson/pycbc/tree/tessa_timeslides)
+
 ### Thoughts on existing code
 pycbc_multi_inspiral is the executable, currently it does only zero lag triggers. How do we call into timeslide code from here? Look at coinc code (pycbc_inspiral) to see how it's done there.
 
@@ -28,5 +30,3 @@ The code will need to search over a list of points on the sky covering the GRB e
 At each different point on the sky there will be a different time offset between the IFOs and there will also be different antenna factors for each IFO. It might be possible to make use of time sliding routines to handle the timing shifts here? See Section V in [Williamson et al. (2014)](https://arxiv.org/abs/1410.6042).
 
 Tessa Carver's commit [here](https://github.com/tcarver1234/pycbc/commit/98475066e1f8671f06bc4e9a7fc804c6bfe7fe6b) might be useful.
-
-Development ongoing in [this branch](https://github.com/a-r-williamson/pycbc/tree/tessa_timeslides)
