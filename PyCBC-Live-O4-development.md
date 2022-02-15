@@ -69,7 +69,7 @@ Who is interested?
 MPI has a number of little quirks and annoyances that make it somewhat inconvenient to use on the CIT cluster. Here is a (probably incomplete) list:
 
 * Intel's MPI implementation appears to impose a barrier at each gather operation. OpenMPI does not.
-* However, OpenMPI does not work at CIT because it does not like computers with multiple IP addresses on the same network interface.
+* However, OpenMPI does not work at CIT because it does not like computers with multiple IP addresses on the same bonded network interface (see https://github.com/open-mpi/ompi/issues/5818 for discussion on that).
 * There does not seem to be a way to do fault-tolerant gather operations: if a node dies, the whole analysis hangs and has to be manually killed. Not sure if this is just an mpi4py limitation, or a more general MPI issue.
 * The analysis also hangs at startup if one of the nodes is dead, and has to be manually killed.
 
