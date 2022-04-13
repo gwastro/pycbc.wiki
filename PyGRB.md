@@ -42,17 +42,22 @@ At the same time, a [post-processing-only workflow generator](https://github.com
 The remaining PyLAL dependencies in PyGRB material on `gwastro/pycbc/master` are:
 * `pycbc/results/legacy_grb.py: from pylal import antenna`
 * `bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp`
+Both files are destined to be removed from PyCBC.
+
+A list of todos and desiderata is maintained in issue #3660.
+
+Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan, 
 
 ### Tasks
 Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| **xml to hdf** | Switch from xml to pdf in the post-processing. | Duncan | Done | 
+| **xml to hdf** | Switch from xml to hdf in the trigger combination and clustering. | Duncan | Done | 
 | **Add chisq cut** | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
-| **Rewrite pylal_inj_efficiency** | Remove pylal dependency by mid-November. Convert xml to hdf5. Make work with the new output and statistics. | Francesco and Cam | WIP [here](https://github.com/millsjc/pycbc/tree/pylal-be-gone); [first semi-complete page](https://ligo.gravity.cf.ac.uk/~francesco.pannarale/LVC/new_pygrb_webpage_1/); related [issue](https://github.com/gwastro/pycbc/issues/3660). |
-| **Make new plotting codes work for new filtering output** | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Cam/Sam | To be started once `pylal_inj_efficiency` is rewritten. |
-| **Postprocessing and webpage work (includes updating the workflow generator).** | Switch to PyCBC style webpage and webpage generation, abandon PyLAL. | Francesco, Cam (previous contributions from Gino), Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) | 
-| Tools developed outside the workflow | Need to include these consistently in the workflow (e.g., Andrew's new plots, Michael's missed injection follow up, etc.) | Cam, Francesco, Michael, and Nathan? | Not started |
+| **Abandon PyLAL** | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | Done |
+| **Make new plotting codes work for new filtering output** | Conversion of xml handling to hdf5 handling. Additionally, the new output has different statistics; the coherent chi2 tests are gone for example. | Francesco/Hannah/Viviana/Shamita | WIP |
+| **Postprocessing and webpage production** | Switch to PyCBC style webpage and webpage generation (done), while maintaining a dedicated  [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow). | Francesco, Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) |
+| **Automatic follow up of loudest triggers and missed injections| | Michael | Done |
 
 ## Telecons
 **17 January 2022**
