@@ -56,7 +56,7 @@ Tasks necessary for the first milestone are in bold.
 | **Add chisq cut** | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
 | **Abandon PyLAL** | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | Done |
 | **Make new plotting codes work for new filtering output** | Conversion of xml handling to hdf5 handling. Additionally, the new output has different statistics; the coherent chi2 tests are gone for example. | Francesco/Hannah/Viviana/Shamita | WIP |
-| **Postprocessing and webpage production** | Switch to PyCBC style webpage and webpage generation (done), while maintaining a dedicated  [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow). | Francesco, Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) |
+| **Postprocessing and webpage production** | Switch to PyCBC style webpage and webpage generation (done), while maintaining a dedicated  [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow). | Francesco, Michael, Nathan | Regularly updated with every new bit of development. |
 | **Automatic follow up of loudest triggers and missed injections** | | Michael | Done |
 
 ## Telecons
