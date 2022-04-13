@@ -57,7 +57,7 @@ Tasks necessary for the first milestone are in bold.
 | **Abandon PyLAL** | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | Done |
 | **Make new plotting codes work for new filtering output** | Conversion of xml handling to hdf5 handling. Additionally, the new output has different statistics; the coherent chi2 tests are gone for example. | Francesco/Hannah/Viviana/Shamita | WIP |
 | **Postprocessing and webpage production** | Switch to PyCBC style webpage and webpage generation (done), while maintaining a dedicated  [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow). | Francesco, Michael, Nathan | [WIP](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) |
-| **Automatic follow up of loudest triggers and missed injections| | Michael | Done |
+| **Automatic follow up of loudest triggers and missed injections** | | Michael | Done |
 
 ## Telecons
 **17 January 2022**
