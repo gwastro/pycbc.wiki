@@ -14,7 +14,7 @@ There are two main parts to the development, and they are largely independent.  
 2. make it loop over a sky patch;
 3. and finally to add time slides.
 
-The second area of development deals with the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we are migrating to PyCBC style output webpages. 
+The second area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we are migrating to PyCBC style output webpages. 
 
 **First milestone end of January 2021**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simpler use case: short timeslides with one sky point and injections.
 
@@ -33,41 +33,21 @@ Tasks necessary for the first milestone are in bold.
 | Add other chisq tests | At the moment we only use the power chisq test. pycbc_multi_inspiral is (in theory) able to calculate the other chisq values if given the correct options (untested).  At the moment, however, the workflow generation script does not give it these values. Steve: New pycbc chi-sq calc would no longer be a bottle neck, but would be good to check that pygrb has no potential speed up by using these cheaper cuts. | Jacob | Issues fixed with chisq tests. Attempting to use BestNR as a metric for if the bank and auto chisq test give useful information. |  
 
 ## Post-processing and Results Webpage
-There are 6 executables used in the PyGRB post-processing:
-1. [pylal_cbc_cohptf_sbv_plotter](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_sbv_plotter)
-1. [pylal_cbc_cohptf_injcombiner](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_injcombiner)
-1. [pylal_cbc_cohptf_injfinder](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_injfinder)
-1. [pylal_cbc_cohptf_trig_cluster](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_trig_cluster)
-1. [pylal_cbc_cohptf_trig_combiner](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_trig_combiner)
-1. [pylal_cbc_cohptf_efficiency](https://github.com/gwastro/pycbc-pylal/blob/master/bin/pylal_cbc_cohptf_efficiency)
+The work undertaken so far was focused on abandoning all PyLAL dependencies and on having one executable per plot/table-production task, rather than a couple of scripts producing several outputs.
 
-Francesco and Gino worked on the first one, Duncan rewrote 2-5; the 6th is the last one pending (Cameron and Francesco picked up this task and work is in progress [here](https://github.com/millsjc/pycbc/blob/pylal-be-gone/bin/pygrb/pylal_cbc_cohptf_efficiency)).  The goal is to abandon PyLAL, moving everything to PyCBC (this includes using hdf5 files rather than xml files).
+For the time being, all new post-processing exectuables are placed in [pycbc/bin/pygrb](https://github.com/gwastro/pycbc/tree/master/bin/pygrb) and all utility functions in [pycbc/results/pygrb_postprocessing_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_postprocessing_utils.py), or [pycbc/results/pygrb_plotting_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py), while [pycbc/results/legacy_grb.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/legacy_grb.py) is destined to disappear.
 
-* pylal_cbc_cohptf_sbv_plotter produces several plots and the results webpage.  Many lines of code were repeated multiple times.  The first step was to write an [executable](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_plot_snr_timeseries) to handle SNR timeseries plots and a [function](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py#L604) to handle scatter plots: the repeated lines of code were then replaced by appropriate calls to the latter function, while `pycbc_pygrb_plot_snr_timeseries` can be called at workflow level directly.  Indeed a [post-processing-only workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) is being written progressively: this calls each executable and then collects all the plots in a pycbc style webpage ([e.g.](https://ligo.gravity.cf.ac.uk/~francesco.pannarale/LVC/new_pygrb_webpage_3/)).  Once all the plotting executables are rewritten, this post-processing workflow generator can be pasted at the end of the online/offline GRB workflow generators.  For now, the exectuables are placed in [pycbc/bin/pygrb](https://github.com/gwastro/pycbc/tree/master/bin/pygrb) and all utils in [pycbc/results/pygrb_plotting_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py).  **Note that some development work took place in Cam's [repo](https://github.com/millsjc/pycbc/tree/summary_page/bin/pygrb) but has not been pushed to master.**
+At the same time, a [post-processing-only workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) is being written progressively: this calls each executable and then collects all the plots in a pycbc style webpage ([e.g.](http://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_2/)).  Once all the plotting executables are rewritten, this post-processing workflow generator can be pasted at the end of the online/offline GRB workflow generators. 
 
-* The work completed by Duncan changes the input that all these plotting scripts need to handle from xml to hdf5 format.  In order to glue work by Duncan and Francesco/Gino, we decided to tackle pylal_cbc_cohptf_efficiency first and then enable hdf5 everywhere. The next step is therefore to adequately replace functions from [here](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py#L347) onwards that handle xml files.  Note that these functions are called by the new plotting scripts ([e.g.](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_plot_coh_ifosnr#L103)).  Also note that the class defined [here](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py#L191) will need to be updated. Will we need a transition period in which both xml and hdf5 are admitted?
-
-There are PyLAL dependencies in PyGRB that we have to kill eventually.  In `gwastro/pycbc/master` we have:
+The remaining PyLAL dependencies in PyGRB material on `gwastro/pycbc/master` are:
 * `pycbc/results/legacy_grb.py: from pylal import antenna`
-* `bin/pycbc_fit_sngl_trigs: from pylal import SnglInspiralUtils as sniuls`
-* `bin/pygrb/pycbc_make_grb_summary_page: from pylal import grbsummary,rate,antenna,git_version`
 * `bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp`
-
-In `gwastro/pycbc/master/pycbc/bin/pygrb/*` we have:
-* `from pylal import MultiInspiralUtils`
-* `from pylal.dq import dqSegmentUtils`
-* `from pylal.coh_PTF_pyutils import get_bestnr, calculate_contours, readSegFiles, get_det_response`
-* `from pylal import SimInspiralUtils,MultiInspiralUtils,plotutils,git_version`
-* `from pylal.dq import dqSegmentUtils,dqHTMLUtils`
-* `from pylal.coh_PTF_pyutils import get_bestnr, readSegFiles, get_f_resp, sim_inspiral_get_theta # makePaperPlots`
-
-Some of these will be removed naturally when switching to reading in hdf5 files instead of xml ones.
 
 ### Tasks
 Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| **xml to hdf** | Switch from hdf to xml in the post-processing. | Duncan | Done | 
+| **xml to hdf** | Switch from xml to pdf in the post-processing. | Duncan | Done | 
 | **Add chisq cut** | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
 | **Rewrite pylal_inj_efficiency** | Remove pylal dependency by mid-November. Convert xml to hdf5. Make work with the new output and statistics. | Francesco and Cam | WIP [here](https://github.com/millsjc/pycbc/tree/pylal-be-gone); [first semi-complete page](https://ligo.gravity.cf.ac.uk/~francesco.pannarale/LVC/new_pygrb_webpage_1/); related [issue](https://github.com/gwastro/pycbc/issues/3660). |
 | **Make new plotting codes work for new filtering output** | This is partly just converting xml to hdf5, but also the new output has different statistics. The coherent chi2 tests are gone for example. | Francesco/Cam/Sam | To be started once `pylal_inj_efficiency` is rewritten. |
