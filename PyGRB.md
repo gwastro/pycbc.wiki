@@ -44,7 +44,7 @@ The remaining PyLAL dependencies in PyGRB material on `gwastro/pycbc/master` are
 * `bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp`
 Both files are destined to be removed from PyCBC.
 
-A list of todos and desiderata is maintained in issue [#3660](#3660).
+A list of todos and desiderata is maintained in issue [#3660](https://github.com/gwastro/pycbc/issues/3660).
 
 Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan, 
 
