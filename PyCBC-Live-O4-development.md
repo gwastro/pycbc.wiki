@@ -79,9 +79,11 @@ Who is interested? Tito
 
 ### Bring p_astro calculation into PyCBC Live
 
-Also want to improve the 'semi-analytic' approximations for signal / noise distributions - a draft technical description is being worked on at [this Overleaf link](https://www.overleaf.com/read/cvmcjnjgpvcg) 
+Also want to improve the 'semi-analytic' approximations for signal / noise distributions - a draft technical description is being worked on at [this Overleaf link](https://www.overleaf.com/read/cvmcjnjgpvcg)
 
 Who is interested? T. Dent, A. Lundgren, …
+
+Draft PR for live pastro code at https://github.com/gwastro/pycbc/pull/4039 (opened May '22)
 
 ### Low latency approximate PE
 
