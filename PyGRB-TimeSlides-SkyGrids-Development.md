@@ -17,6 +17,10 @@ We may be able to achieve sufficient background without resorting to long slides
 
 Development ongoing in [this branch](https://github.com/a-r-williamson/pycbc/tree/tessa_timeslides)
 
+First pull request: [#4059](https://github.com/gwastro/pycbc/pull/4059)
+
+Preliminary work has started for short slides in [pycbc_multi_inspiral_slides](https://github.com/tcarver1234/pycbc/blob/timeslides/bin/pycbc_multi_inspiral_slides). [#3467](https://github.com/gwastro/pycbc/issues/3467) work should be largely overlapping with skygrid [wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid)
+
 ### Thoughts on existing code
 pycbc_multi_inspiral is the executable, currently it does only zero lag triggers. How do we call into timeslide code from here? Look at coinc code (pycbc_inspiral) to see how it's done there.
 
