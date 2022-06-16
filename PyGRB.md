@@ -3,26 +3,37 @@
 **Note**: this page is _publicly viewable_ so should not be used to record sensitive or confidential information.
 
 ## Context
-PyGRB is a matched-filtering search that looks for CBC signals associated with short duration gamma-ray bursts (GRBs). Currently the workflow uses a mixture of PyCBC and lalapps_cohPTF executables, as well as parts of PyLAL during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
+PyGRB is a matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `pycbc-pylal` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
 
 ## Objective
-We are working to fully integrate PyGRB into PyCBC by **Early 2022**. This will allow us to use optimised PyCBC code to speed up our analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of lalapps_cohPTF and PyLAL, all in time for the next LVK observing runs.
+We are working to fully integrate PyGRB into PyCBC by **Mid 2022**. This will allow us to use optimised PyCBC code to speed up our analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of lalapps_cohPTF and PyLAL, all in time for the next LVK observing runs.
 
 ## Development 
-There are two main parts to the development, and they are largely independent.  One is to make a [**coherent matched-filtering executable**](https://github.com/gwastro/pycbc/wiki/PyGRB#pycbc_multi_inspiral-tasks).   Work in this direction has started and the new executable is called pycbc_multi_inspiral. There three steps involved:
-1. develop an executable to calculate the coherent SNR for a single sky point (now finished, by Iain);
-2. make it loop over a sky patch;
-3. and finally to add time slides.
+There are three main parts to the development
 
+### The filtering engine
+Make a [**coherent matched-filtering executable**](https://github.com/gwastro/pycbc/wiki/PyGRB#pycbc_multi_inspiral-tasks). This is called `pycbc_multi_inspiral`.
+- [x] develop an executable to calculate the coherent SNR for a single sky point at and around the time of an event (e.g. a GRB)
+- [x] allow for face-on / face-away projection of signals (appropriate for beamed GRBs)
+- [ ] add time slides
+- [ ] loop over a sky patch
+
+### Post-processing
 The second area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we are migrating to PyCBC style output webpages. 
 
-**First milestone end of January 2021**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simpler use case: short timeslides with one sky point and injections.
+### The workflow
+In order to run a PyGRB pipeline we need code that generates an analysis workflow: `pycbc_make_offline_grb_workflow`. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, making plots, etc.)
+- [ ] Update the existing workflow generator to work with new executables (filtering and post-processing)
+- [ ] Design a lightweight / stripped-down workflow for medium latency analysis
+
+
+**First milestone**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simple use case: short timeslides with one sky point and injections.
 
 ## pycbc_multi_inspiral Tasks
 Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| [**Time slides**](PyGRB-TimeSlides-SkyGrids-Development) | Short and long timeslides need to be implemented. Short slides by end of November. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Erin, Max, Andrew | [Wiki](PyGRB-TimeSlides-SkyGrids-Development). Preliminary work has started for short slides in [pycbc_multi_inspiral_slides](https://github.com/tcarver1234/pycbc/blob/timeslides/bin/pycbc_multi_inspiral_slides). [#3467](https://github.com/gwastro/pycbc/issues/3467) work should be largely overlapping with skygrid [wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid)| 
+| [**Time slides**](PyGRB-TimeSlides-SkyGrids-Development) | Short (and maybe long) timeslides need to be implemented. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Erin, Max, Andrew | [Wiki](PyGRB-TimeSlides-SkyGrids-Development). PR: [#4059](https://github.com/gwastro/pycbc/pull/4059)| 
 | **Find a new reweighted SNR** | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Jam/(Tom) | First attempt pushed to master. [#3466](https://github.com/gwastro/pycbc/issues/3466)| 
 | **Make work with injections** | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
 | **Rewrite injection code** | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Andrew/Steve/Sam | Starting after Christmas break 2020. [#3468](https://github.com/gwastro/pycbc/issues/3468) [Wiki](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development)|
