@@ -33,12 +33,14 @@ Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and [PR](https://
 ### Post-processing
 This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we are migrating to PyCBC style output webpages. 
 
-### The workflow
+### The workflow generator(s)
 In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.)
 - [ ] Update the existing workflow generator to work with new executables (filtering and post-processing)
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
 Relevant [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061).
+
+See also [this link](https://git.ligo.org/jacob.buchanan/pycbc-config/-/tree/PyGRB-O4-tests/O4/pygrb/dev) for examples and instructions on the latest offline workflow generator.
 
 **First milestone**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simple use case: short timeslides with one sky point and injections.
 
