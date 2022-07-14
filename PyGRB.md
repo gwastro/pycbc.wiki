@@ -2,6 +2,8 @@
 
 **Note**: this page is _publicly viewable_ so should not be used to record sensitive or confidential information.
 
+A [project board] is associated to this work.
+
 ## Context
 PyGRB is a matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `pycbc-pylal` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
 
@@ -15,11 +17,13 @@ There are five main parts to the development
 Make a [**coherent matched-filtering executable**](https://github.com/gwastro/pycbc/wiki/PyGRB#pycbc_multi_inspiral-tasks). This is called `pycbc_multi_inspiral`.
 - [x] develop an executable to calculate the coherent SNR for a single sky point at and around the time of an event (e.g. a GRB)
 - [x] allow for face-on / face-away projection of signals (appropriate for beamed GRBs)
-- [ ] add time slides
+- [ ] add time slides (see [PR](https://github.com/gwastro/pycbc/pull/4059)
 - [ ] loop over a sky patch
 
 ### Injections
-- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/master/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+`[pycbc_dark_vs_bright_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections)` combination.
+- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/master/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and hdf files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+`[pycbc_dark_vs_bright_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections)` combination along with xml files.
+
+Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and [PR](https://github.com/gwastro/pycbc/pull/3937).
 
 ### Ranking statistic
 - [ ] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.
@@ -34,6 +38,7 @@ In order to run a PyGRB pipeline we need code that generates an analysis workflo
 - [ ] Update the existing workflow generator to work with new executables (filtering and post-processing)
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
+Relevant [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061).
 
 **First milestone**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simple use case: short timeslides with one sky point and injections.
 
