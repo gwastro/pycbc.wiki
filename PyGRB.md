@@ -17,7 +17,7 @@ There are five main parts to the development
 Make a [**coherent matched-filtering executable**](https://github.com/gwastro/pycbc/wiki/PyGRB#pycbc_multi_inspiral-tasks). This is called `pycbc_multi_inspiral`.
 - [x] develop an executable to calculate the coherent SNR for a single sky point at and around the time of an event (e.g. a GRB)
 - [x] allow for face-on / face-away projection of signals (appropriate for beamed GRBs)
-- [ ] add time slides (see [PR](https://github.com/gwastro/pycbc/pull/4059)
+- [ ] add time slides (see [PR](https://github.com/gwastro/pycbc/pull/4059))
 - [ ] loop over a sky patch
 
 ### Injections
