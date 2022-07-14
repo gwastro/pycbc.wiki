@@ -6,10 +6,10 @@
 PyGRB is a matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `pycbc-pylal` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
 
 ## Objective
-We are working to fully integrate PyGRB into PyCBC by **Mid 2022**. This will allow us to use optimised PyCBC code to speed up our analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of lalapps_cohPTF and PyLAL, all in time for the next LVK observing runs.
+We are working to fully integrate PyGRB into PyCBC by **end of 2022**. This will allow us to use optimised PyCBC code to speed up the analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of `lalapps_cohPTF` and PyLAL, all in time for the next LVK observing runs.
 
 ## Development 
-There are three main parts to the development
+There are five main parts to the development
 
 ### The filtering engine
 Make a [**coherent matched-filtering executable**](https://github.com/gwastro/pycbc/wiki/PyGRB#pycbc_multi_inspiral-tasks). This is called `pycbc_multi_inspiral`.
@@ -18,11 +18,19 @@ Make a [**coherent matched-filtering executable**](https://github.com/gwastro/py
 - [ ] add time slides
 - [ ] loop over a sky patch
 
+### Injections
+- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/master/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+`[pycbc_dark_vs_bright_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections)` combination.
+
+### Ranking statistic
+- [ ] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.
+- [ ] Implement the ranking statistic based on machine learning proposed in [this thesis](https://dcc.ligo.org/LIGO-P2100285).
+- [ ] Test one against the other to perform an informed decision on wether to improve BestNR or pick up the machine-learning ranking statistic as the new standard.
+
 ### Post-processing
 The second area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we are migrating to PyCBC style output webpages. 
 
 ### The workflow
-In order to run a PyGRB pipeline we need code that generates an analysis workflow: `pycbc_make_offline_grb_workflow`. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, making plots, etc.)
+In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.)
 - [ ] Update the existing workflow generator to work with new executables (filtering and post-processing)
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
