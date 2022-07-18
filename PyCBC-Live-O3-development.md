@@ -21,7 +21,7 @@
 | Issue | description | Assigned to | Status |
 |---|---|---|---|
 | P_astro improvement | Calculate relative probabilities of source types based on template chirp mass - optionally also incorporate some redshift/distance measure. Question : whether code belongs in pycbc live or gwcelery (gracedb alert content generator package)? | Veronica V./TD (initial codes by A. Curiel) | Initial commit of area calc module [#2951](https://github.com/gwastro/pycbc/pull/2951), need to calibrate distance/redshift estimate & integrate into PLive |
-| Single-ifo trigger alerts | Estimate single trigger FAR based on fitting existing O3a triggers (relevant region of the bank TBD) plus 'conservative' trials factor.  Followup for such triggers? |  Veronica V., Gareth D., TD, .. | Done |
+| Single-ifo trigger alerts | Estimate single trigger FAR based on fitting existing O3a triggers (relevant region of the bank TBD) plus 'conservative' trials factor.  Followup for such triggers? |  Veronica V., Gareth D., TD, .. | [Done (link)](https://wiki.ligo.org/CBC/Searches/PyCBC/PyCBCLiveSingleTriggerUploads) |
 
 ## Additional things
 | Task | Description | Assigned to | Relevance + Status |
