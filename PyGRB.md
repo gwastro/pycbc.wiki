@@ -2,7 +2,7 @@
 
 **Note**: this page is _publicly viewable_ so should not be used to record sensitive or confidential information.
 
-A [project board] is associated to this work.
+A [project board](https://github.com/orgs/gwastro/projects/1) is associated to this work.
 
 ## Context
 PyGRB is a matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `pycbc-pylal` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
