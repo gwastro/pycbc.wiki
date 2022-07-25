@@ -38,6 +38,19 @@ In order to run a PyGRB pipeline we need code that generates an analysis workflo
 - [ ] Update the existing workflow generator to work with new executables (filtering and post-processing)
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
+Currently (as of July 2022), the new workflow generator can run the updated code up until post-processing. The following things will need to be handled in the future:
+* Input for `pycbc_create_injections`
+    * `pycbc_create_injections` takes a config file as input rather than command line arguments. This may require a base config file that is given parameters by the workflow generator such as sky position, min/max distances. These were previously able to be handled by command line arguments. 
+    * This script also takes EITHER a number of injections OR start/end/step/window time options. If the number of injections is given, the time (`tc`) parameter must be specified within the given config file.
+* Time slides with post-processing
+    *  Once short time slides are implemented into `pycbc_multi_inspiral`, some work will need to be done for the trig combiner/cluster jobs to properly handle the time slides.
+* Sky grid handling
+    * Similar to time slides, once sky grid is enabled, the workflow generator may require updating.
+* Post-processing
+    * The post-processing codes will need to be implemented into the workflow as they are finished.
+* Tune options
+    * The values and options given to the current test workflow are not necessarily optimized for performance or results. 
+
 Relevant [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061).
 
 See also [this link](https://git.ligo.org/jacob.buchanan/pycbc-config/-/tree/PyGRB-O4-tests/O4/pygrb/dev) for examples and instructions on the latest offline workflow generator.
