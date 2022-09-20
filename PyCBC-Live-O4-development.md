@@ -83,7 +83,7 @@ Also want to improve the 'semi-analytic' approximations for signal / noise distr
 
 Who is interested? T. Dent, A. Lundgren, …
 
-Draft PR for live pastro code at https://github.com/gwastro/pycbc/pull/4039 (opened May '22)
+First PR for live pastro code at https://github.com/gwastro/pycbc/pull/4039 (opened May '22, merged Aug '22).  Testing on replay/MDC data underway
 
 ### Low latency approximate PE
 
