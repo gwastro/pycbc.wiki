@@ -28,6 +28,10 @@ events/coinc.py has trigger handling related to coinc search. We want an equival
 
 events/eventmgr.py already has a class for coherent events (EventManagerCoherent) which we will likely need to modify.
 
+From the pull request, there was an [example/ test implementation for multi_inspiral](https://github.com/a-r-williamson/pycbc/tree/tessa_timeslides/examples/multi_inspiral). Doing run.sh calls multi_inspiral. This test faces segmentation faults at around lines 148-152 (roughly). 
+
+Current goals include making sure that we do not un-blind ourselves during closed/ open box analysis. To do so, we must know what calls multi_inspiral and where it is used. EventManagerCoherent has a [write_to_hdf](https://github.com/ETVincent/pycbc/blob/c1cf2545b5dabbe52833abb65e230a70b0d4dbf0/pycbc/events/eventmgr.py#L416) function. This could split the triggers into those in the onsource and those outside of it. It possibly would require a flag on the onsource events, such as that from a dictionary/key pair. 
+
 ## Sky Grids
 The code will need to search over a list of points on the sky covering the GRB error box. We will also need to be able to generate grids.
 
