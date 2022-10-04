@@ -32,7 +32,7 @@ events/eventmgr.py already has a class for coherent events (EventManagerCoherent
 
 From the pull request, there was an [example/ test implementation for multi_inspiral](https://github.com/a-r-williamson/pycbc/tree/tessa_timeslides/examples/multi_inspiral). Doing run.sh calls multi_inspiral. This test faces segmentation faults at around lines 148-152 (roughly). 
 
-One issue was ensuring that you wrap your timeslide around so that the segments are the same length. This was the ["wrap around solution"](https://github.com/gwastro/pycbc/pull/4059/commits/891e97823fd63998f6852e19eff1d1b1ea332d20) and its subsequent fix within the pull request. 
+One issue was ensuring that you wrap your timeslide around so that the segments are the same length. This was the ["wrap around solution"](https://github.com/gwastro/pycbc/pull/4059/commits/891e97823fd63998f6852e19eff1d1b1ea332d20) and its subsequent fix within the pull request. This _should _be complete.
 
 Current goals include making sure that we do not un-blind ourselves during closed/ open box analysis. To do so, we must know what calls multi_inspiral and where it is used. EventManagerCoherent has a [write_to_hdf](https://github.com/ETVincent/pycbc/blob/c1cf2545b5dabbe52833abb65e230a70b0d4dbf0/pycbc/events/eventmgr.py#L416) function. This could split the triggers into those in the onsource and those outside of it. It possibly would require a flag on the onsource events, such as that from a dictionary/key pair. 
 
@@ -41,4 +41,4 @@ The code will need to search over a list of points on the sky covering the GRB e
 
 At each different point on the sky there will be a different time offset between the IFOs and there will also be different antenna factors for each IFO. It might be possible to make use of time sliding routines to handle the timing shifts here? See Section V in [Williamson et al. (2014)](https://arxiv.org/abs/1410.6042).
 
-Tessa Carver's commit [here](https://github.com/tcarver1234/pycbc/commit/98475066e1f8671f06bc4e9a7fc804c6bfe7fe6b) might be useful.
+Tessa Carver's commit [here](https://github.com/tcarver1234/pycbc/commit/98475066e1f8671f06bc4e9a7fc804c6bfe7fe6b) might be useful. Other than Tessa's commit, no work has been done towards this task since then. 
