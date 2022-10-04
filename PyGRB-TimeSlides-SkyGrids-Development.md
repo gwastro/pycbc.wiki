@@ -11,6 +11,8 @@ We can adapt this approach for our use. Since we have an on-source trial we will
 
 The old code performed _long_ and _short_ slides. Short slides are defined as those that are less than a segment duration. Data segments from each IFO are read into memory to collect the un-slid triggers, and while already in memory these data streams could be cheaply shifted with respect to one another to collect time slides. The old code could reach p-values down to around 10<sup>-4</sup> with this approach, but needed more slides to typically achieve p < 10<sup>-5</sup>.
 
+[c implementation](https://git.ligo.org/lscsoft/lalsuite/-/blob/master/lalapps/src/ring/coh_PTF_inspiral.c)
+
 Long slides involved taking completely separate data segments from each IFO, reading them into memory and sliding. This therefore involved aroughly linear additional computational cost per long slide since everything including data i/o was done afresh.
 
 We may be able to achieve sufficient background without resorting to long slides in our new code, but it might still be desirable to add them as a feature since, for example, we might have so little science data for a GRB that short slides cannot generate enough trials.
@@ -29,6 +31,8 @@ events/coinc.py has trigger handling related to coinc search. We want an equival
 events/eventmgr.py already has a class for coherent events (EventManagerCoherent) which we will likely need to modify.
 
 From the pull request, there was an [example/ test implementation for multi_inspiral](https://github.com/a-r-williamson/pycbc/tree/tessa_timeslides/examples/multi_inspiral). Doing run.sh calls multi_inspiral. This test faces segmentation faults at around lines 148-152 (roughly). 
+
+One issue was ensuring that you wrap your timeslide around so that the segments are the same length. This was the ["wrap around solution"](https://github.com/gwastro/pycbc/pull/4059/commits/891e97823fd63998f6852e19eff1d1b1ea332d20) and its subsequent fix within the pull request. 
 
 Current goals include making sure that we do not un-blind ourselves during closed/ open box analysis. To do so, we must know what calls multi_inspiral and where it is used. EventManagerCoherent has a [write_to_hdf](https://github.com/ETVincent/pycbc/blob/c1cf2545b5dabbe52833abb65e230a70b0d4dbf0/pycbc/events/eventmgr.py#L416) function. This could split the triggers into those in the onsource and those outside of it. It possibly would require a flag on the onsource events, such as that from a dictionary/key pair. 
 
