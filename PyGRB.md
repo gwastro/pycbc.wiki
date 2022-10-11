@@ -31,14 +31,14 @@ Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and first relevan
 - [ ] Test one against the other to perform an informed decision on wether to improve BestNR or pick up the machine-learning ranking statistic as the new standard.
 
 ### Post-processing
-- [x] This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. _As of October 2022 this work is complete_
+- [x] This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. --- _As of October 2022 this work is complete._
 
 ### The workflow generator(s)
-In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.)
-- [ ] Update the existing workflow generator to work with new executables to perform
-* [ ] filtering
-* [ ] injections
-* [ ] post-processing
+In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
+- [ ] Update the existing workflow generator to work with new executables to perform:
+- [ ] filtering (relevant [PR](https://github.com/gwastro/pycbc/pull/4061))
+- [ ] injections
+- [ ] post-processing (relevant, dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/d0db6048e3b7a9c194b411bbea858ed6f1f90340/bin/pygrb/pycbc_pygrb_pp_workflow))
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
 Currently (as of July 2022), the new workflow generator can run the updated code up until post-processing. The following things will need to be handled in the future:
