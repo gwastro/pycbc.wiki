@@ -41,4 +41,4 @@ The code will need to search over a list of points on the sky covering the GRB e
 
 At each different point on the sky there will be a different time offset between the IFOs and there will also be different antenna factors for each IFO. It might be possible to make use of time sliding routines to handle the timing shifts here? See Section V in [Williamson et al. (2014)](https://arxiv.org/abs/1410.6042).
 
-Tessa Carver's commit [here](https://github.com/tcarver1234/pycbc/commit/98475066e1f8671f06bc4e9a7fc804c6bfe7fe6b) might be useful. Other than Tessa's commit, no work has been done towards this task since then. 
+Tessa Carver's commit [here](https://github.com/tcarver1234/pycbc/commit/98475066e1f8671f06bc4e9a7fc804c6bfe7fe6b) might be useful. Other than Tessa's commit, no work has been done towards this task since then, but there is a wiki page from Tessa [here](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid)
