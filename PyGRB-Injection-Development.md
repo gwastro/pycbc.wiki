@@ -5,9 +5,9 @@ We want to move away from using `lalapps_inspinj` to generate injection sets as 
 
 Currently, the process is as follows:
 1. [`lalapps_inspinj`](https://lscsoft.docs.ligo.org/lalsuite/lalapps/inspinj_8c.html) creates a set of injections whose parameters are drawn from desired distributions, placed at a single sky point
-1. [`pycbc_dark_vs_bright_injections`](../../pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) sifts through these to select only those that meet an "EM-bright" criterion
+1. Completed - [`pycbc_dark_vs_bright_injections`](../../pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) sifts through these to select only those that meet an "EM-bright" criterion
 1. [`ligolw_cbc_jitter_skyloc`](../../pycbc/blob/master/bin/ligolw_cbc_jitter_skyloc) spreads the injections out on the sky to cover the GRB positional uncertainty region by drawing new sky positions from some localisation distribution
-1. [`ligolw_cbc_align_total_spin`](../../pycbc/blob/master/bin/ligolw_cbc_align_total_spin) takes the inclination `iota` of the binary (defined as the angle between line-of-sight and orbital angular momentum axis) and translates this so that `theta_jn` (the angle between line-of-sight and **total** angular momentum axis) takes the old value of `iota`
+1. Completed - [`ligolw_cbc_align_total_spin`](../../pycbc/blob/master/bin/ligolw_cbc_align_total_spin) takes the inclination `iota` of the binary (defined as the angle between line-of-sight and orbital angular momentum axis) and translates this so that `theta_jn` (the angle between line-of-sight and **total** angular momentum axis) takes the old value of `iota`
 1. [`pycbc_split_inspinj`](../../pycbc/blob/master/bin/pycbc_split_inspinj) takes the resulting injection files and divides the injections up into chunks for analysis to parallelise the computation
 
 We believe all this should be possible in two steps:
