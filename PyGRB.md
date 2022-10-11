@@ -21,7 +21,7 @@ Make a [**coherent matched-filtering executable**](https://github.com/gwastro/py
 - [ ] loop over a sky patch
 
 ### Injections
-- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and hdf files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections)` combination along with xml files.
+- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and hdf files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) combination along with xml files.
 
 Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and first relevant [PR](https://github.com/gwastro/pycbc/pull/3937).
 
@@ -35,13 +35,15 @@ Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and first relevan
 
 ### The workflow generator(s)
 In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
-- [ ] Update the existing workflow generator to work with new executables to perform:
+
+Update the existing workflow generator to work with new executables to perform:
 - [ ] filtering (relevant [PR](https://github.com/gwastro/pycbc/pull/4061))
 - [ ] injections
 - [ ] post-processing (relevant, dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/d0db6048e3b7a9c194b411bbea858ed6f1f90340/bin/pygrb/pycbc_pygrb_pp_workflow))
+
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
-Currently (as of July 2022), the new workflow generator can run the updated code up until post-processing. The following things will need to be handled in the future:
+Currently (as of October 2022), the new prototype workflow generator can run the updated code up, without injections, for a single sky point, with no timeslides, and with no post-processing. The following things will need to be handled in the future:
 * Input for `pycbc_create_injections`
     * `pycbc_create_injections` takes a config file as input rather than command line arguments. This may require a base config file that is given parameters by the workflow generator such as sky position, min/max distances. These were previously able to be handled by command line arguments. 
     * This script also takes EITHER a number of injections OR start/end/step/window time options. If the number of injections is given, the time (`tc`) parameter must be specified within the given config file.
@@ -50,7 +52,7 @@ Currently (as of July 2022), the new workflow generator can run the updated code
 * Sky grid handling
     * Similar to time slides, once sky grid is enabled, the workflow generator may require updating.
 * Post-processing
-    * The post-processing codes will need to be implemented into the workflow as they are finished.
+    * The dedicated post-processing workflow generator will need to be ported into the main workflow generator.
 * Tune options
     * The values and options given to the current test workflow are not necessarily optimized for performance or results. 
 
@@ -66,9 +68,9 @@ Tasks necessary for the first milestone are in bold.
 |---|---|---|---|
 | [**Time slides**](PyGRB-TimeSlides-SkyGrids-Development) | Short (and maybe long) timeslides need to be implemented. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Erin, Hannah, Apratim | [Wiki](PyGRB-TimeSlides-SkyGrids-Development). PR: [#4059](https://github.com/gwastro/pycbc/pull/4059)| 
 | **Find a new reweighted SNR** | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Jam/(Tom) | First attempt pushed to master. [#3466](https://github.com/gwastro/pycbc/issues/3466)| 
-| **Make work with injections** | At the moment injection runs are too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
-| **Rewrite injection code** | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Sam/Prasia/Steve | Missing jittering stage. [#3468](https://github.com/gwastro/pycbc/issues/3468) [Wiki](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development)|
-| Search over sky grid | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. Not critical for first milestone. | Tessa | functions which accept grid of objects have been written, need to be implemented in main script [wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid)| 
+| **Make work with injections** | Injections were originally too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | Done |
+| [**Rewrite injection code**](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Sam/Prasia/Steve | Missing jittering stage. [#3468](https://github.com/gwastro/pycbc/issues/3468) [Wiki](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development)|
+| [Search over sky grid](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid) | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. Not critical for first milestone. | -- | functions which accept grid of objects have been written, need to be implemented in main script [wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid)| 
 | Circularly polarised coherent SNR | This requires a new function to replace the current projection matrix function. It needs to find two matricies (left and right polarised), so will then require changes later in the code to apply both of these matrices. Will be less sensitive but not necessary for first milestone. | Jam/(Tom)/Andrew | [Pull request 3599](https://github.com/gwastro/pycbc/pull/3599) | 
 | Frame filelist must be a list of GWFs | Cache file functionality to be removed. Can run with cache (so not urgent for first milestone). | -- | Not started |
 | Remove precessing stuff from event manager | If we are sure we do not want precessing stuff, then there is no point event manager storing these values, so we should remove them. Steve: yes remove as never used and unlikely to be used (new ideas about how to do a precessing search would requrie a re-write). | -- | Not started. |
