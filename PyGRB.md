@@ -5,7 +5,7 @@
 A [project board](https://github.com/orgs/gwastro/projects/1) is associated to this work.
 
 ## Context
-PyGRB is a matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `pycbc-pylal` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
+PyGRB is a coherent matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `pycbc-pylal` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
 
 ## Objective
 We are working to fully integrate PyGRB into PyCBC by **end of 2022**. This will allow us to use optimised PyCBC code to speed up the analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of `lalapps_cohPTF` and PyLAL, all in time for the next LVK observing runs.
@@ -21,9 +21,9 @@ Make a [**coherent matched-filtering executable**](https://github.com/gwastro/py
 - [ ] loop over a sky patch
 
 ### Injections
-- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/master/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and hdf files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+`[pycbc_dark_vs_bright_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections)` combination along with xml files.
+- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and hdf files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections)` combination along with xml files.
 
-Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and [PR](https://github.com/gwastro/pycbc/pull/3937).
+Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and first relevant [PR](https://github.com/gwastro/pycbc/pull/3937).
 
 ### Ranking statistic
 - [ ] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.
@@ -31,11 +31,14 @@ Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and [PR](https://
 - [ ] Test one against the other to perform an informed decision on wether to improve BestNR or pick up the machine-learning ranking statistic as the new standard.
 
 ### Post-processing
-This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we are migrating to PyCBC style output webpages. 
+- [x] This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. _As of October 2022 this work is complete_
 
 ### The workflow generator(s)
 In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.)
-- [ ] Update the existing workflow generator to work with new executables (filtering and post-processing)
+- [ ] Update the existing workflow generator to work with new executables to perform
+* [ ] filtering
+* [ ] injections
+* [ ] post-processing
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
 Currently (as of July 2022), the new workflow generator can run the updated code up until post-processing. The following things will need to be handled in the future:
