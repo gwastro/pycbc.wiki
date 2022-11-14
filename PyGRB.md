@@ -21,7 +21,8 @@ Make a [**coherent matched-filtering executable**](https://github.com/gwastro/py
 - [ ] loop over a sky patch
 
 ### Injections
-- [ ] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and hdf files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) combination along with xml files.
+- [x] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and HDF files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) combination along with xml files.
+- [ ] Implement "jittering" of the injections in the new framework.
 
 Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and first relevant [PR](https://github.com/gwastro/pycbc/pull/3937).
 
