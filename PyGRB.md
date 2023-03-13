@@ -28,7 +28,7 @@ https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc
   - [ ] Enable distributing injections over Fermi sky-localisation with pycbc_create_injections ([PR open](https://github.com/gwastro/pycbc/pull/4209), assigned to: Prasia)
   - [ ] Perform effective distance calculations, including folding phase error and amplitude error in distance draws. (Ongoing, assigned to: Sam)
 
-Relevant (outdated!) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development).
+Relevant (**outdated!**) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development).
 
 ### Ranking statistic
 - [ ] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.
@@ -55,7 +55,7 @@ Outdated: [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https:/
 Configuration files for testing **must** be maintained [here](https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev).  Francesco will add instructions once the offline workflow generator PR is merged.
 
 
-## pycbc_multi_inspiral Tasks (** Outdated! **)
+## pycbc_multi_inspiral Tasks (**Outdated!**)
 Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
