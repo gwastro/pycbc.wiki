@@ -21,9 +21,12 @@ Make a [**coherent matched-filtering executable**](https://github.com/gwastro/py
 - [ ] loop over a sky patch
 
 ### Injections
-- [x] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and HDF files to directly produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) combination along with xml files.
-- [ ] Enable distributing injections over Fermi sky-localisation ([PR open(https://github.com/gwastro/pycbc/pull/4209), assigned to: Praise)
-- [ ] Implement "jittering" of the injections in the new framework. (Ongoing, assigned to: Sam)
+- [x] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and HDF files to directly produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+`pycbc_dark_vs_bright_injections` combination along with xml files.
+https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc
+- [x] Added [ligolw_cbc_align_total_spin](https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_align_total_spin) functionalities to PyCBC.
+- [ ] Add [ligolw_cbc_jitter_skyloc](https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc) functionalities to PyCBC
+  - [ ] Enable distributing injections over Fermi sky-localisation with pycbc_create_injections ([PR open](https://github.com/gwastro/pycbc/pull/4209), assigned to: Prasia)
+  - [ ] Perform and store effective distance calculations. (Ongoing, assigned to: Sam)
 
 Relevant [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development).
 
