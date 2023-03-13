@@ -5,26 +5,27 @@
 A [project board](https://github.com/orgs/gwastro/projects/1) is associated to this work.
 
 ## Context
-PyGRB is a coherent matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `pycbc-pylal` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
+PyGRB is a coherent matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `PyLAL` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain Dorrington's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
 
 ## Objective
-We are working to fully integrate PyGRB into PyCBC by **end of 2022**. This will allow us to use optimised PyCBC code to speed up the analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of `lalapps_cohPTF` and PyLAL, all in time for the next LVK observing runs.
+We are working to fully integrate PyGRB into PyCBC. This will allow us to use optimised PyCBC code to speed up the analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of `lalapps_cohPTF` and `PyLAL`.
 
 ## Development 
 There are five main parts to the development
 
 ### The filtering engine
 Make a [**coherent matched-filtering executable**](https://github.com/gwastro/pycbc/wiki/PyGRB#pycbc_multi_inspiral-tasks). This is called `pycbc_multi_inspiral`.
-- [x] develop an executable to calculate the coherent SNR for a single sky point at and around the time of an event (e.g. a GRB)
+- [x] develop an executable to calculate the coherent SNR for a single sky point at and around the time of an event (e.g., a GRB)
 - [x] allow for face-on / face-away projection of signals (appropriate for beamed GRBs)
-- [ ] add time slides (see [PR](https://github.com/gwastro/pycbc/pull/4059))
+- [x] add time slides (see [PR1](https://github.com/gwastro/pycbc/pull/4177) and [PR2](https://github.com/gwastro/pycbc/pull/4258))
 - [ ] loop over a sky patch
 
 ### Injections
-- [x] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and HDF files to produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) combination along with xml files.
-- [ ] Implement "jittering" of the injections in the new framework.
+- [x] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and HDF files to directly produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+[`pycbc_dark_vs_bright_injections`](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_dark_vs_bright_injections) combination along with xml files.
+- [ ] Enable distributing injections over Fermi sky-localisation ([PR open(https://github.com/gwastro/pycbc/pull/4209), assigned to: Praise)
+- [ ] Implement "jittering" of the injections in the new framework. (Ongoing, assigned to: Sam)
 
-Relevant [issue](https://github.com/gwastro/pycbc/issues/3468) and first relevant [PR](https://github.com/gwastro/pycbc/pull/3937).
+Relevant [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development).
 
 ### Ranking statistic
 - [ ] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.
