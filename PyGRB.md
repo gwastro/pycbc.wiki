@@ -45,7 +45,7 @@ Update the existing workflow generator to work with new executables to perform:
 * injections
 * filtering
 * post-processing and production of results webpage (relevant, dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/d0db6048e3b7a9c194b411bbea858ed6f1f90340/bin/pygrb/pycbc_pygrb_pp_workflow))
-- [ ] [This PR]() is dedicated to all points above.  Not included yet:
+- [ ] [This PR](https://github.com/gwastro/pycbc/pull/4288) is dedicated to all points above.  It does not include:
   * Sky grid handling.
   * The values and options given to the current test workflow are not necessarily optimized for performance or results. 
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
