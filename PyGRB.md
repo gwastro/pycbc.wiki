@@ -36,38 +36,26 @@ Relevant (outdated!) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Inje
 - [ ] Test one against the other to perform an informed decision on wether to improve BestNR or pick up the machine-learning ranking statistic as the new standard.
 
 ### Post-processing
-- [x] This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. --- _As of October 2022 this work is complete._
+- [x] This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. --- _As of October 2022 this work is complete._ It will need to be updated as the structure of the output files of `pycbc_multi_inspiral` is modified and finalized. 
 
 ### The workflow generator(s)
 In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
 
 Update the existing workflow generator to work with new executables to perform:
-- [ ] filtering (relevant [PR](https://github.com/gwastro/pycbc/pull/4061))
-- [ ] injections
-- [ ] post-processing (relevant, dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/d0db6048e3b7a9c194b411bbea858ed6f1f90340/bin/pygrb/pycbc_pygrb_pp_workflow))
-
+* injections
+* filtering
+* post-processing and production of results webpage (relevant, dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/d0db6048e3b7a9c194b411bbea858ed6f1f90340/bin/pygrb/pycbc_pygrb_pp_workflow))
+- [ ] [This PR]() is dedicated to all points above.  Not included yet:
+  * Sky grid handling.
+  * The values and options given to the current test workflow are not necessarily optimized for performance or results. 
 - [ ] Design a lightweight / stripped-down workflow for medium latency analysis
 
-Currently (as of October 2022), the new prototype workflow generator can run the updated code up, without injections, for a single sky point, with no timeslides, and with no post-processing. The following things will need to be handled in the future:
-* Input for `pycbc_create_injections`
-    * `pycbc_create_injections` takes a config file as input rather than command line arguments. This may require a base config file that is given parameters by the workflow generator such as sky position, min/max distances. These were previously able to be handled by command line arguments. 
-    * This script also takes EITHER a number of injections OR start/end/step/window time options. If the number of injections is given, the time (`tc`) parameter must be specified within the given config file.
-* Time slides with post-processing
-    *  Once short time slides are implemented into `pycbc_multi_inspiral`, some work will need to be done for the trig combiner/cluster jobs to properly handle the time slides.
-* Sky grid handling
-    * Similar to time slides, once sky grid is enabled, the workflow generator may require updating.
-* Post-processing
-    * The dedicated post-processing workflow generator will need to be ported into the main workflow generator.
-* Tune options
-    * The values and options given to the current test workflow are not necessarily optimized for performance or results. 
+Outdated: [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061).
 
-Relevant [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061).
+Configuration files for testing **must** be maintained [here](https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev).  Francesco will add instructions once the offline workflow generator PR is merged.
 
-See also [this link](https://git.ligo.org/jacob.buchanan/pycbc-config/-/tree/PyGRB-O4-tests/O4/pygrb/dev) for examples and instructions on the latest offline workflow generator.
 
-**First milestone**: Integrate new post processing with pycbc_multi_inspiral to produce a webpage for a simple use case: short timeslides with one sky point and injections.
-
-## pycbc_multi_inspiral Tasks
+## pycbc_multi_inspiral Tasks (** Outdated! **)
 Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
