@@ -18,14 +18,14 @@ Make a [**coherent matched-filtering executable**](https://github.com/gwastro/py
 - [x] develop an executable to calculate the coherent SNR for a single sky point at and around the time of an event (e.g., a GRB)
 - [x] allow for face-on / face-away projection of signals (appropriate for beamed GRBs)
 - [x] add time slides (see [PR1](https://github.com/gwastro/pycbc/pull/4177) and [PR2](https://github.com/gwastro/pycbc/pull/4258))
-- [ ] loop over a sky patch
+- [ ] loop over a sky patch (see [PR](https://github.com/gwastro/pycbc/pull/4380))
 
 ### Injections
 - [x] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and HDF files to directly produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+`pycbc_dark_vs_bright_injections` combination along with xml files.
 https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc
 - [x] Added [ligolw_cbc_align_total_spin](https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_align_total_spin) functionalities to PyCBC.
 - [ ] Add [ligolw_cbc_jitter_skyloc](https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc) functionalities to PyCBC
-  - [ ] Enable distributing injections over Fermi sky-localisation with pycbc_create_injections ([PR open](https://github.com/gwastro/pycbc/pull/4209), assigned to: Prasia)
+  - [x] Enable distributing injections over Fermi sky-localisation with pycbc_create_injections ([PR open](https://github.com/gwastro/pycbc/pull/4209), assigned to: Prasia)
   - [ ] Perform effective distance calculations, including folding phase error and amplitude error in distance draws. (Ongoing, assigned to: Sam)
 
 Relevant (**outdated!**) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development).
