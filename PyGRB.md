@@ -65,16 +65,15 @@ Configuration files for testing **must** be maintained [here](https://git.ligo.o
 
 
 ## pycbc_multi_inspiral Tasks (**Update where possible!**)
-Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| [**Time slides**](PyGRB-TimeSlides-SkyGrids-Development) | Short (and maybe long) timeslides need to be implemented. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Erin, Hannah, Apratim | ✅ | 
-| **Find a new reweighted SNR** | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Jam/(Tom) | First attempt pushed to master. [#3466](https://github.com/gwastro/pycbc/issues/3466)| 
-| **Make work with injections** | Injections were originally too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | ✅ |
-| [**Rewrite injection code**](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Sam/Prasia/Steve | Missing jittering stage. [#3468] |
-| [Search over sky grid](https://github.com/gwastro/pycbc/wiki/PyGRB-TimeSlides-SkyGrids-Development) | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. Not critical for first milestone. | Stephanie |  ✅ [old wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid) [#4380]| 
-| Circularly polarised coherent SNR | This requires a new function to replace the old projection matrix function. It needs to find two matricies (left and right polarised), so it then requires changes later in the code to apply both of these matrices. Will be less sensitive but not necessary for first milestone. | Jam/(Tom)/Andrew | ✅ [#3599] | 
-| Frame filelist must be a list of GWFs | Cache file functionality to be removed. Can run with cache (so not urgent for first milestone). | -- | Not started |
+| [Time slides](PyGRB-TimeSlides-SkyGrids-Development) | Short (and maybe long) timeslides need to be implemented. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Erin, Hannah, Apratim | ✅ | 
+| Find a new reweighted SNR | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Jam/(Tom) | First attempt pushed to master. [#3466](https://github.com/gwastro/pycbc/issues/3466)| 
+| Make work with injections | Injections were originally too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | ✅ |
+| [Rewrite injection code](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Sam/Prasia/Steve | Missing jittering stage. [#3468] |
+| [Search over sky grid](https://github.com/gwastro/pycbc/wiki/PyGRB-TimeSlides-SkyGrids-Development) | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. | Stephanie |  ✅ [old wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid) [#4380]| 
+| Circularly polarised coherent SNR | This requires a new function to replace the old projection matrix function. It needs to find two matricies (left and right polarised), so it then requires changes later in the code to apply both of these matrices. | Jam/(Tom)/Andrew | ✅ [#3599] | 
+| Frame filelist must be a list of GWFs | Cache file functionality to be removed. Can run with cache. | -- | Not started |
 | Remove precessing stuff from event manager | If we are sure we do not want precessing stuff, then there is no point event manager storing these values, so we should remove them. Steve: yes remove as never used and unlikely to be used (new ideas about how to do a precessing search would requrie a re-write). | -- | Not started. |
 | Add other chisq tests | At the moment we only use the power chisq test. pycbc_multi_inspiral is (in theory) able to calculate the other chisq values if given the correct options (untested).  At the moment, however, the workflow generation script does not give it these values. Steve: New pycbc chi-sq calc would no longer be a bottle neck, but would be good to check that pygrb has no potential speed up by using these cheaper cuts. | Jacob | Issues fixed with chisq tests. Attempting to use BestNR as a metric for if the bank and auto chisq test give useful information. |  
 
@@ -91,15 +90,14 @@ For the time being, all new post-processing executables are placed in [pycbc/bin
 Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan, Viviana, Shamita.
 
 ### Tasks
-Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| **xml to hdf** | Switch from xml to hdf in the trigger combination and clustering. | Duncan, with fixes from Erin and Francesco | ✅ | 
-| **Add chisq cut** | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
-| **Abandon PyLAL** | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | ✅  |
-| **Make new plotting codes work for new filtering output** | Conversion of xml handling to hdf5 handling. Additionally, the new output has different statistics; the coherent chi2 tests are gone for example. | Francesco, Hannah, Viviana, Shamita | Done [#4034] |
-| **Postprocessing and webpage production** | Switch to PyCBC style webpage and webpage generation | Francesco, Michael, Nathan | ✅ (but regular updates will happen as new results capabilities are introduced) |
-| **Automatic follow up of loudest triggers and missed injections** | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419] |
+| xml to hdf | Switch from xml to hdf in the trigger combination and clustering. | Duncan, with fixes from Erin and Francesco | ✅ | 
+| Add chisq cut | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. | -- | Not started |
+| Abandon PyLAL | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | ✅  |
+| Make new plotting codes work for new filtering output | Conversion of xml handling to hdf5 handling. Additionally, the new output has different statistics; the coherent chi2 tests are gone for example. | Francesco, Hannah, Viviana, Shamita | Done [#4034] |
+| Postprocessing and webpage production | Switch to PyCBC style webpage and webpage generation | Francesco, Michael, Nathan | ✅ (but regular updates will happen as new results capabilities are introduced) |
+| Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419] |
 
 ## Telecons
 **17 January 2022**
@@ -195,7 +193,3 @@ SNR and how to compare them.  Suggestion is to compare noise distributions and s
  * Francesco: would be good to work on the efficiency stuff now so that when we have the new executable can make a webpage.
  * Andrew: suggest development cycles with forks to implement a specific task and merge often.
  * The timeline is April 2021. Mid November goal: pylal efficiency gone. End of November: time slides. First milestone by Christmas 2020: get short timeslides with one sky point webpage working.
-
-***Action items:***
-* Create git issues for dev goals and milestones (Andrew)
-* Circulate doodle poll for biweekly dev call to pycbc and grb+cbc (Patrick)
