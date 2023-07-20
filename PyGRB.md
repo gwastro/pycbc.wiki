@@ -40,7 +40,7 @@ This area of development addresses the [**postprocessing** and the **output webp
 * hdf5 files, rather than xml ones, and
 * PyCBC style output webpages.
 
-_As of October 2022 this work is in good shape ([preview](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_3/), but see [this link]((https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage)) for details._ 
+_As of October 2022 this work is in good shape ([preview](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_3/)), but see [this link](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) for details._ 
 
 ### The workflow generator(s)
 In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
