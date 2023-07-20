@@ -1,14 +1,14 @@
-# PyCBC multi-ifo coherent followup
+# PyCBC multi-interferometer coherent followup
 
-**Note**: this page is _publicly viewable_ so should not be used to record sensitive or confidential information.
+**Note**: this page is _publicly viewable_ and should not be used to record sensitive or confidential information.
 
 A [project board](https://github.com/orgs/gwastro/projects/1) is associated to this work.
 
 ## Context
-PyGRB is a coherent matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers like gamma-ray bursts (GRBs). As of 2021 (i.e. O3 LVK analyses and before), the workflow used a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `PyLAL` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain Dorrington's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
+PyGRB is a coherent matched-filtering search that looks for compact binary coalescence (CBC) signals associated with external triggers, such as gamma-ray bursts (GRBs). The O1, O2, and O3 LVK analyses used a workflow that was a mixture of `PyCBC` and `lalapps_coh_PTF` code, as well as parts of `PyLAL` during the post-processing.  A flowchart of the PyGRB workflow can be seen [here](https://github.com/gwastro/pycbc/files/5261117/pyGRB_workflow.pdf) (from p.85 of [Iain Dorrington's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf)).
 
 ## Objective
-We are working to fully integrate PyGRB into PyCBC. This will allow us to use optimised PyCBC code to speed up the analysis, pick up any new feature introduced in PyCBC, and to drop the maintenance of `lalapps_cohPTF` and `PyLAL`.
+The final goal is the full integration of PyGRB within PyCBC. This will allow us to use optimised PyCBC code to speed up the analysis, to pick up any new feature introduced in PyCBC, and to drop the maintenance of `lalapps_cohPTF` and `PyLAL`.
 
 ## Development 
 There are five main parts to the development
@@ -18,7 +18,7 @@ Make a [**coherent matched-filtering executable**](https://github.com/gwastro/py
 - [x] develop an executable to calculate the coherent SNR for a single sky point at and around the time of an event (e.g., a GRB)
 - [x] allow for face-on / face-away projection of signals (appropriate for beamed GRBs)
 - [x] add time slides (see [PR1](https://github.com/gwastro/pycbc/pull/4177) and [PR2](https://github.com/gwastro/pycbc/pull/4258))
-- [ ] loop over a sky patch (see [PR](https://github.com/gwastro/pycbc/pull/4380))
+- [x] loop over a sky patch (see https://github.com/gwastro/pycbc/pull/4380)
 
 ### Injections
 - [x] Migrate ["EM-bright material"](https://github.com/gwastro/pycbc/blob/07715891b47c77bb126803e94ca7acc1abaad91a/pycbc/tmpltbank/em_progenitors.py) so that we can use `pycbc_create_injections` and HDF files to directly produce EM-bright injection sets to use in our runs, and hence drop the `lalapps_insp_inj`+`pycbc_dark_vs_bright_injections` combination along with xml files.
