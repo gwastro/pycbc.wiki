@@ -43,20 +43,24 @@ This area of development addresses the [**postprocessing** and the **output webp
 _As of October 2022 this work is in good shape ([preview](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_3/)), but see [this link](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) for details._ 
 
 ### The workflow generator(s)
-In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
+In order to run the PyGRB pipeline one needs code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
 
-Update the existing workflow generator to work with new executables to perform:
+The existing offline workflow generator is being progressively updated to work with the new executables to perform:
 * injections
 * filtering
-* post-processing and production of results webpage (relevant, dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/d0db6048e3b7a9c194b411bbea858ed6f1f90340/bin/pygrb/pycbc_pygrb_pp_workflow))
-- [ ] [This PR](https://github.com/gwastro/pycbc/pull/4288) is dedicated to all points above.  It does not include:
-  * Sky grid handling.
-  * The values and options given to the current test workflow are not necessarily optimized for performance or results. 
-- [ ] Design a lightweight / stripped-down workflow for medium latency analysis
+* post-processing and production of results webpage
 
-Outdated: [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061).
+A dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow)) for the post-processing only has been written but will be phased out.
+ 
+[This PR](https://github.com/gwastro/pycbc/pull/4288) is dedicated to the points above and allows for a workflow to be generated, with timeslides and partial generation of the results webpage for a single sky-point. An example of the output is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_dev_test/).
 
-Configuration files for testing **must** be maintained [here](https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev).  Francesco will add instructions once the offline workflow generator PR is merged.
+Links to an early [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061) can also be relevant.
+
+The end products of this activity are
+- [ ] A complete workflow generator for offline analyses
+- [ ] A complete workflow generator for medium latency analysis
+
+Configuration files for testing **must** be maintained [here](https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev), where installation and run scripts for LDG clusters are available.
 
 
 ## pycbc_multi_inspiral Tasks (**Outdated!**)
