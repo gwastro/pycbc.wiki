@@ -64,7 +64,7 @@ The end products of this activity are
 Configuration files for testing **must** be maintained [here](https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev), where installation and run scripts for LDG clusters are available.
 
 
-## pycbc_multi_inspiral Tasks (**Outdated!**)
+## pycbc_multi_inspiral Tasks (**Update where possible!**)
 Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
@@ -94,12 +94,12 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 Tasks necessary for the first milestone are in bold. 
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
-| **xml to hdf** | Switch from xml to hdf in the trigger combination and clustering. | Duncan | Done | 
+| **xml to hdf** | Switch from xml to hdf in the trigger combination and clustering. | Duncan, with fixes from Erin and Francesco | ✅ | 
 | **Add chisq cut** | At the moment the power chisq is calculated and saved but no cut is made. This should be added to the post-processing so that we can make the cuts plots on the webpage. Possibly sanity check on order of magnitude that there is no speed/memory save by making this cut in the pycbc_multi_inspiral. But post-processing with h5py should be fine. Easy to lift from post-processing to run time, so for the sake of first milestone stick with post-processing.| -- | Not started |
-| **Abandon PyLAL** | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | Done |
+| **Abandon PyLAL** | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | ✅  |
 | **Make new plotting codes work for new filtering output** | Conversion of xml handling to hdf5 handling. Additionally, the new output has different statistics; the coherent chi2 tests are gone for example. | Francesco, Hannah, Viviana, Shamita | Done [#4034] |
-| **Postprocessing and webpage production** | Switch to PyCBC style webpage and webpage generation (done), while maintaining a dedicated  [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow). | Francesco, Michael, Nathan | Regularly updated with every new bit of development. |
-| **Automatic follow up of loudest triggers and missed injections** | | Michael | Done |
+| **Postprocessing and webpage production** | Switch to PyCBC style webpage and webpage generation | Francesco, Michael, Nathan | ✅ (but regular updates will happen as new results capabilities are introduced) |
+| **Automatic follow up of loudest triggers and missed injections** | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419] |
 
 ## Telecons
 **17 January 2022**
