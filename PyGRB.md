@@ -52,9 +52,10 @@ The existing offline workflow generator is being progressively updated to work w
 
 A dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow)) for the post-processing only has been written but will be phased out.
  
-[This PR](https://github.com/gwastro/pycbc/pull/4288) is dedicated to the points above and allows for a workflow to be generated, with timeslides and partial generation of the results webpage for a single sky-point. An example of the output is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_dev_test/).
+[#4288] is dedicated to the points above and allows for a workflow to be generated, with timeslides and partial generation of the results webpage for a single sky-point. An example of the output is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_dev_test/).
 
-Links to an early [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061) can also be relevant.
+Issue [#4430] is dedicated to open points pertaining to the workflow generator(s).
+Links to an early [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061) are also worth listing.
 
 The end products of this activity are
 - [ ] A complete workflow generator for offline analyses
@@ -71,30 +72,21 @@ Tasks necessary for the first milestone are in bold.
 | **Find a new reweighted SNR** | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Jam/(Tom) | First attempt pushed to master. [#3466](https://github.com/gwastro/pycbc/issues/3466)| 
 | **Make work with injections** | Injections were originally too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | ✅ |
 | [**Rewrite injection code**](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Sam/Prasia/Steve | Missing jittering stage. [#3468] |
-| [**Search over sky grid**](https://github.com/gwastro/pycbc/wiki/PyGRB-TimeSlides-SkyGrids-Development) | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. Not critical for first milestone. | Stephanie |  ✅ [old wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid) [#4380]| 
-| Circularly polarised coherent SNR | This requires a new function to replace the old projection matrix function. It needs to find two matricies (left and right polarised), so it then requires changes later in the code to apply both of these matrices. Will be less sensitive but not necessary for first milestone. | Jam/(Tom)/Andrew | Done. [#3599] | 
+| [Search over sky grid](https://github.com/gwastro/pycbc/wiki/PyGRB-TimeSlides-SkyGrids-Development) | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. Not critical for first milestone. | Stephanie |  ✅ [old wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid) [#4380]| 
+| Circularly polarised coherent SNR | This requires a new function to replace the old projection matrix function. It needs to find two matricies (left and right polarised), so it then requires changes later in the code to apply both of these matrices. Will be less sensitive but not necessary for first milestone. | Jam/(Tom)/Andrew | ✅ [#3599] | 
 | Frame filelist must be a list of GWFs | Cache file functionality to be removed. Can run with cache (so not urgent for first milestone). | -- | Not started |
 | Remove precessing stuff from event manager | If we are sure we do not want precessing stuff, then there is no point event manager storing these values, so we should remove them. Steve: yes remove as never used and unlikely to be used (new ideas about how to do a precessing search would requrie a re-write). | -- | Not started. |
 | Add other chisq tests | At the moment we only use the power chisq test. pycbc_multi_inspiral is (in theory) able to calculate the other chisq values if given the correct options (untested).  At the moment, however, the workflow generation script does not give it these values. Steve: New pycbc chi-sq calc would no longer be a bottle neck, but would be good to check that pygrb has no potential speed up by using these cheaper cuts. | Jacob | Issues fixed with chisq tests. Attempting to use BestNR as a metric for if the bank and auto chisq test give useful information. |  
 
 ## Post-processing and Results Webpage
-
-- [ ] `pycbc_pygrb_efficiency` is still reliant on xml tables and the output of the old cohPTF code. This requires updates to several functions of `pygrb_postprocessing_utils` including converting from xml to hdf5 files, handling timeslides as written in `pycbc_multi_inspiral`, and implementing a different (but not necessarily final) detection statistic to replace BestNR. (Ongoing, assigned to Jacob)
-
-
 The work undertaken focused on abandoning all PyLAL dependencies, on having one executable per plot/table-production task rather than a couple of scripts producing several outputs, and on using hdf5 as input instead of xml.
 
-For the time being, all new post-processing exectuables are placed in [pycbc/bin/pygrb](https://github.com/gwastro/pycbc/tree/master/bin/pygrb) and all utility functions in [pycbc/results/pygrb_postprocessing_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_postprocessing_utils.py), or [pycbc/results/pygrb_plotting_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py), while [pycbc/results/legacy_grb.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/legacy_grb.py) is destined to disappear.
+For the time being, all new post-processing executables are placed in [pycbc/bin/pygrb](https://github.com/gwastro/pycbc/tree/master/bin/pygrb) and all utility functions in [pycbc/results/pygrb_postprocessing_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_postprocessing_utils.py), or [pycbc/results/pygrb_plotting_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py), while [pycbc/results/legacy_grb.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/legacy_grb.py) is destined to disappear (see [#4288]).
 
-At the same time, a [post-processing-only workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) is being written progressively: this calls each executable and then collects all the plots in a pycbc style webpage ([e.g.](http://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_2/)).  Once all the plotting executables are rewritten, this post-processing workflow generator can be pasted at the end of the online/offline GRB workflow generators. 
+- [x] All PyLAL dependencies in PyGRB have been removed.
 
-The remaining PyLAL dependencies in PyGRB material on `gwastro/pycbc/master` are:
-* `pycbc/results/legacy_grb.py: from pylal import antenna`
-* `bin/pygrb/pycbc_make_offline_grb_workflow: from pylal import pygrb_cohptf_pp`
-
-Both files are destined to be removed from PyCBC.
-
-A list of todos and desiderata is maintained in issue [#3660](https://github.com/gwastro/pycbc/issues/3660).
+* A list of todos and desiderata is maintained in issue [#3660].
+* An issue dedicated to the items remaining for the full transition from xml to hdf5 is [#4419]
 
 Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan, Viviana, Shamita.
 
