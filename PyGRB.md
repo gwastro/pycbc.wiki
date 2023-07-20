@@ -97,7 +97,7 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 | Abandon PyLAL | Rewrite of PyLAL plotting scripts and removal of all PyLAL dependencies. | Francesco, Gino, Cam | ✅  |
 | Make new plotting codes work for new filtering output | Conversion of xml handling to hdf5 handling. Additionally, the new output has different statistics; the coherent chi2 tests are gone for example. | Francesco, Hannah, Viviana, Shamita | Done [#4034](https://github.com/gwastro/pycbc/pull/4034) |
 | Postprocessing and webpage production | Switch to PyCBC style webpage and webpage generation | Francesco, Michael, Nathan | ✅ (but regular updates will happen as new results capabilities are introduced) |
-| Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419](https://github.com/gwastro/pycbc/issue/4419) |
+| Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419](https://github.com/gwastro/pycbc/issues/4419) |
 
 ## Telecons
 **17 January 2022**
