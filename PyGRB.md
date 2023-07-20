@@ -37,8 +37,9 @@ An (**outdated!**) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Inject
 
 ### Post-processing
 This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten to use
-- [ ] hdf5 files, rather than xml ones, and
-- [ ] PyCBC style output webpages.
+* hdf5 files, rather than xml ones, and
+* PyCBC style output webpages.
+
 _As of October 2022 this work is in good shape ([preview](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_3/), but see [this link]((https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage)) for details._ 
 
 ### The workflow generator(s)
