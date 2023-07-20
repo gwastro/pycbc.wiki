@@ -28,7 +28,7 @@ https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc
   - [x] Enable distributing injections over Fermi sky-localisation with pycbc_create_injections ([PR merged](https://github.com/gwastro/pycbc/pull/4209))
   - [ ] Perform effective distance calculations, including folding phase error and amplitude error in distance draws. (Ongoing, assigned to: Prasia and Sam)
 
-Relevant (**outdated!**) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development).
+An (**outdated!**) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) to coordinate this work is available.
 
 ### Ranking statistic
 - [ ] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.
@@ -36,8 +36,10 @@ Relevant (**outdated!**) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-
 - [ ] Test one against the other to perform an informed decision on wether to improve BestNR or pick up the machine-learning ranking statistic as the new standard.
 
 ### Post-processing
-- [x] This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten so that it uses hdf5 files, rather than xml ones; further, we will migrate to PyCBC style output webpages. --- _As of October 2022 this work is complete (except for efficiency code)._ It will need to be updated as the structure of the output files of `pycbc_multi_inspiral` is modified and finalized.
-- [ ] `pycbc_pygrb_efficiency` is still reliant on xml tables and the output of the old cohPTF code. This requires updates to several functions of `pygrb_postprocessing_utils` including converting from xml to hdf5 files, handling timeslides as written in `pycbc_multi_inspiral`, and implementing a different (but not necessarily final) detection statistic to replace BestNR. (Ongoing, assigned to Jacob)
+This area of development addresses the [**postprocessing** and the **output webpages**](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage).  The former is very memory consuming and will be rewritten to use
+- [ ] hdf5 files, rather than xml ones, and
+- [ ] PyCBC style output webpages.
+_As of October 2022 this work is in good shape ([preview](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_3/), but see [this link]((https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage)) for details._ 
 
 ### The workflow generator(s)
 In order to run a PyGRB pipeline we need code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
@@ -71,6 +73,10 @@ Tasks necessary for the first milestone are in bold.
 | Add other chisq tests | At the moment we only use the power chisq test. pycbc_multi_inspiral is (in theory) able to calculate the other chisq values if given the correct options (untested).  At the moment, however, the workflow generation script does not give it these values. Steve: New pycbc chi-sq calc would no longer be a bottle neck, but would be good to check that pygrb has no potential speed up by using these cheaper cuts. | Jacob | Issues fixed with chisq tests. Attempting to use BestNR as a metric for if the bank and auto chisq test give useful information. |  
 
 ## Post-processing and Results Webpage
+
+- [ ] `pycbc_pygrb_efficiency` is still reliant on xml tables and the output of the old cohPTF code. This requires updates to several functions of `pygrb_postprocessing_utils` including converting from xml to hdf5 files, handling timeslides as written in `pycbc_multi_inspiral`, and implementing a different (but not necessarily final) detection statistic to replace BestNR. (Ongoing, assigned to Jacob)
+
+
 The work undertaken focused on abandoning all PyLAL dependencies, on having one executable per plot/table-production task rather than a couple of scripts producing several outputs, and on using hdf5 as input instead of xml.
 
 For the time being, all new post-processing exectuables are placed in [pycbc/bin/pygrb](https://github.com/gwastro/pycbc/tree/master/bin/pygrb) and all utility functions in [pycbc/results/pygrb_postprocessing_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_postprocessing_utils.py), or [pycbc/results/pygrb_plotting_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py), while [pycbc/results/legacy_grb.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/legacy_grb.py) is destined to disappear.
