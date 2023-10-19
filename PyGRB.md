@@ -103,12 +103,12 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ** 19 October 2023 **
 * Attendance: Francesco, Tito, Erin, Marco, Hannah, Prasia, Sebastian
-* Tito discussed new skygrid code progress. Now it is possible to do a uniform circular skigrid. [issue](https://github.com/gwastro/pycbc/pull/4485)
+* Tito discussed new skygrid code progress. Now it is possible to do a uniform circular skigrid. See [issue](https://github.com/gwastro/pycbc/pull/4485)
 * Prasia working on phase and amplitude errors for the injected distance computation.
 * Marco working on page tables. Reported problems with construct_trials and load_segment_dict in /pycbc/results/pygrb_postprocessing_utils.py
-* Sebastian showed new coh_PTF vs multi_inspiral performance comparison results.
+* Sebastian showed new coh_PTF vs multi_inspiral performance comparison results. See [issue](https://github.com/orgs/gwastro/projects/1/views/3?pane=issue&itemId=33181943) and [fork](https://github.com/pannarale/pycbc/tree/time_delay_optimization) containing the optimized code 
 
-* Erin and Jacob are done with xml to hdf transition on the postprocessing side. Currently waiting for PR approvals to start running full workflow tests.
+* Erin and Jacob are done with xml to hdf transition on the postprocessing side. Currently waiting for PR approvals to start running full workflow tests. See [issue](https://github.com/orgs/gwastro/projects/1?pane=issue&itemId=32056399)
 
 **17 January 2022**
 * Attendance: Andrew, Francesco, Erin, Hannah, Sam, Viviana, Steve
