@@ -100,6 +100,16 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 | Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419](https://github.com/gwastro/pycbc/issues/4419) |
 
 ## Telecons
+
+** 19 October 2023 **
+* Attendance: Francesco, Tito, Erin, Marco, Hannah, Prasia, Sebastian
+* Tito discussed new skygrid code progress. Now it is possible to do a uniform circular skigrid. [issue](https://github.com/gwastro/pycbc/pull/4485)
+* Prasia working on phase and amplitude errors for the injected distance computation.
+* Marco working on page tables. Reported problems with construct_trials and load_segment_dict in /pycbc/results/pygrb_postprocessing_utils.py
+* Sebastian showed new coh_PTF vs multi_inspiral performance comparison results.
+
+* Erin and Jacob are done with xml to hdf transition on the postprocessing side. Currently waiting for PR approvals to start running full workflow tests.
+
 **17 January 2022**
 * Attendance: Andrew, Francesco, Erin, Hannah, Sam, Viviana, Steve
 * Call will move to 1 hour earlier from next week (2pm UTC)
