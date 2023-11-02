@@ -110,7 +110,8 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
   * Next step: put together the workflow generation with Erin's and Jacob's changes to the postprocessing side.
   * Suggested other developers to check the following config files, ahead of the round of test worflow runs coming soon:
     https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev
-*Discussion on what to do with the Bank Veto xml files, and how not including them in the analysis would affect several compute statistics of PyGRB vs PyCBC all sky.
+
+* Discussion on what to do with the Bank Veto xml files, and how not including them in the analysis would affect several compute statistics of PyGRB vs PyCBC all sky.
 
 * Sebastian:
   * Done with the dev comments PR
