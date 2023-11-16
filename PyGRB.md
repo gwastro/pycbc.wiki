@@ -113,7 +113,7 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 * Prasia:
   * Was checking injection distances and now has to test the whole workflow. 
 * Erin:
-  * Was comparing O3 and O4 configuration files to see how to make it production-ready. 
+  * Was comparing O3 and O4 configuration files to see how to make it production-ready, location: https://git.ligo.org/erin.vincent/pygrb-o4/-/tree/workflow_dev 
 
 **02 November 2023**
 * Attendance: Francesco, Erin, Prasia, Hannah, Sebastian
