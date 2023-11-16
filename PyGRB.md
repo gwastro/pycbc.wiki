@@ -101,6 +101,20 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ## Telecons
 
+**16 November 2023**
+* Attendance: Marco, Erin, Prasia, Sebastian
+* Sebastian: 
+  * Waiting for Francesco to approve pull requests for comments and sanity checks within multi_inspiral.
+  * Jacob's PR is waiting still.
+  * Testing multi_inspiral timing in different template bank sizes vs short slides, incrementing block and segment duration. Created 2D plot of results. Will post plot in Github issue. 
+* Marco: 
+  * Had question about chi_squared. In multi_inspiral, there is both power_chisq, autochisq, and bank_chisq but bank returns nothing, to which Sebastian replied that vetoes have not been applied yet. Marco cannot reweight SNR when they are NONE. The only thing he can work with is power_chisq. 
+  * Had question about veto files being in XML instead of HDF. Was told to temporarily ignore vetoes until a conclusion is reached about if we will be using them or not. 
+* Prasia:
+  * Was checking injection distances and now has to test the whole workflow. 
+* Erin:
+  * Was comparing O3 and O4 configuration files to see how to make it production-ready. 
+
 **02 November 2023**
 * Attendance: Francesco, Erin, Prasia, Hannah, Sebastian
 * Prasia: 
