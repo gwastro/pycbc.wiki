@@ -100,6 +100,16 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 | Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419](https://github.com/gwastro/pycbc/issues/4419) |
 
 ## Telecons
+**23 November 2023**
+* Attendance:Prasia, Marco, Francesco, Sebastian
+
+* Francesco: will soon look int Tito's and Jacob's PR.
+* Prasia: working on a script that computes injected distances from hdf files.
+    * Sam's notebook living in: `home/samuel.higginbotham/Injection_testing/pycbc_test_env/pycbc/jitter_skyloc/eff_distance_testing.ipynb` was discussed to help futher injected distance developments
+
+* Marco: Almost done with the new tables. Still having som issues with avoiding Vetoes. The script is in his [fork](https://github.com/MarcoCusinato/pycbc/tree/page_tables)
+* Sebastian: started to implement the onsource/offsource analysis in pycbc_multi_inspiral. Rerunning the timing scripts one last time to match Dorrington's runs on the Cardiff cluster. 
+
 
 **16 November 2023**
 * Attendance: Marco, Erin, Prasia, Sebastian
