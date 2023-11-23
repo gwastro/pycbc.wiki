@@ -103,12 +103,12 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 **23 November 2023**
 * Attendance:Prasia, Marco, Francesco, Sebastian
 
-* Francesco: will soon look int Tito's and Jacob's PR.
+* Francesco: will soon look into Tito's and Jacob's PRs.
 * Prasia: working on a script that computes injected distances from hdf files.
     * Sam's notebook living in: `home/samuel.higginbotham/Injection_testing/pycbc_test_env/pycbc/jitter_skyloc/eff_distance_testing.ipynb` was discussed to help futher injected distance developments
 
 * Marco: Almost done with the new tables. Still having som issues with avoiding Vetoes. The script is in his [fork](https://github.com/MarcoCusinato/pycbc/tree/page_tables)
-* Sebastian: started to implement the onsource/offsource analysis in pycbc_multi_inspiral. Rerunning the timing scripts one last time to match Dorrington's runs on the Cardiff cluster. 
+* Sebastian: started to implement the onsource/offsource analysis in pycbc_multi_inspiral. Rerunning the timing scripts one last time to match Dorrington's runs on the Cardiff cluster `/home/iain.dorrington/170817_pmi`. 
 
 
 **16 November 2023**
