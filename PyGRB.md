@@ -109,7 +109,7 @@ Marco:
 * Started running the workflow
 
 Sebastian:
-* [PR](https://github.com/gwastro/pycbc/pull/4513) still waiting for Tito's approval.
+* [PR](https://github.com/gwastro/pycbc/pull/4513) still waiting for approval.
 * Currently Running performance tests matching dorrington's config on the cardiff cluster.
 
 Erin:
