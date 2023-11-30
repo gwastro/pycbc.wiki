@@ -104,19 +104,19 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 Attendance: Erin, Hannah, Marco, Sebastian.
 
 Marco:
-* Tables are ready. His (fork)[https://github.com/MarcoCusinato/pycbc/tree/page_tables]
+* Tables are ready. His [fork](https://github.com/MarcoCusinato/pycbc/tree/page_tables)
 * Waiting for Sebastian's `pycbc_multi_inspiral` dev comments PR to be approved.
 * Started running the workflow
 
 Sebastian:
-* (PR)[https://github.com/gwastro/pycbc/pull/4513] still waiting for Tito's approval.
+* [PR](https://github.com/gwastro/pycbc/pull/4513) still waiting for Tito's approval.
 * Currently Running performance tests matching dorrington's config on the cardiff cluster.
 
 Erin:
-* Back from holiday. Will continue to look into the dev workflow generation (config files)[https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev].
+* Back from holiday. Will continue to look into the dev workflow generation [config files](https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev).
 
 Jacob:
-* Two PRs are ready for a re-review: (PR1)[https://github.com/gwastro/pycbc/pull/4542], (PR2)[https://github.com/gwastro/pycbc/pull/4550]
+* Two PRs are ready for a re-review: [PR1](https://github.com/gwastro/pycbc/pull/4542), [PR2](https://github.com/gwastro/pycbc/pull/4550)
  
 
 ** 23 November 2023**
