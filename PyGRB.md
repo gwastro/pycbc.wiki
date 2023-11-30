@@ -100,7 +100,26 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 | Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419](https://github.com/gwastro/pycbc/issues/4419) |
 
 ## Telecons
-**23 November 2023**
+** 30 November 2023 **
+Attendance: Erin, Hannah, Marco, Sebastian.
+
+Marco:
+* Tables are ready. His (fork)[https://github.com/MarcoCusinato/pycbc/tree/page_tables]
+* Waiting for Sebastian's `pycbc_multi_inspiral` dev comments PR to be approved.
+* Started running the workflow
+
+Sebastian:
+* (PR)[https://github.com/gwastro/pycbc/pull/4513] still waiting for Tito's approval.
+* Currently Running performance tests matching dorrington's config on the cardiff cluster.
+
+Erin:
+* Back from holiday. Will continue to look into the dev workflow generation (config files)[https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev].
+
+Jacob:
+* Two PRs are ready for a re-review: (PR1)[https://github.com/gwastro/pycbc/pull/4542], (PR2)[https://github.com/gwastro/pycbc/pull/4550]
+ 
+
+** 23 November 2023**
 * Attendance:Prasia, Marco, Francesco, Sebastian
 
 * Francesco: will soon look into Tito's and Jacob's PRs.
