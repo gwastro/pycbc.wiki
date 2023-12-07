@@ -100,6 +100,22 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 | Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419](https://github.com/gwastro/pycbc/issues/4419) |
 
 ## Telecons
+** 7 December 2023 **
+Attendance: Francesco, Prasia, Sebastian.
+Francesco:
+* Reviewed one of Jacob's PRs.
+* Started looking into Tito&Stephanie's PR for the skygrid implementation.
+
+Sebastian:
+* Discussed new performance plots. Found multi_inspiral(lalframe) to spend a lot of time reading 5000+ second .gwf files.
+* Prasia suggested to look at how pycbc_inspiral splits large .gwf files using cache to avoid this bottleneck. 
+
+Prasia:
+* Done with the script for computing injected distances from hdf files. 
+* Will open [issue]() contaning her fork.
+* The issue will follow the discussion of whether we should put her code in a new separate script or whether it should inside pycbc's existing injection code.
+
+
 ** 30 November 2023 **
 Attendance: Erin, Hannah, Marco, Sebastian.
 
