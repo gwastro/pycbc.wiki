@@ -101,7 +101,9 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ## Telecons
 ** 7 December 2023 **
+
 Attendance: Francesco, Prasia, Sebastian.
+
 Francesco:
 * Reviewed one of Jacob's PRs.
 * Started looking into Tito&Stephanie's PR for the skygrid implementation.
