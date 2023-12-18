@@ -114,7 +114,7 @@ Sebastian:
 
 Prasia:
 * Done with the script for computing injected distances from hdf files. 
-* Will open [issue]() contaning her fork.
+* Will open [issue](https://github.com/gwastro/pycbc/issues/4591) contaning her fork. 
 * The issue will follow the discussion of whether we should put her code in a new separate script or whether it should inside pycbc's existing injection code.
 
 
