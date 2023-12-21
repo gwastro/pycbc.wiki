@@ -100,6 +100,29 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 | Automatic follow up of loudest triggers and missed injections | | Francesco, Michael | Done in xml, but needs to work with hdf5 output [#4419](https://github.com/gwastro/pycbc/issues/4419) |
 
 ## Telecons
+
+** 21 December 2023 **
+Attendance: Jacob, Tito, Sebastian
+
+Jacob: presented his approved/in progress PRs 
+* Expanded `pycbc_multi_inspiral`&`pygrb_postprocessing_utils` to enable loading complete information on the postprocessing side.
+   * PR(4427)[https://github.com/gwastro/pycbc/pull/4427] extended timeslides information.
+   * PR(4542)[https://github.com/gwastro/pycbc/pull/4542] similar work with segments.
+* Bugfixes on the injection code, see PR(4502)[https://github.com/gwastro/pycbc/pull/4443]
+* Currently working on `pycbc_pygrb_efficiency` PR (4562)[https://github.com/gwastro/pycbc/pull/4562]. Planning to finish it in the next few weeks.
+
+Sebastian: presented some slides with all the performance results for `pycbc_multi_inspiral` vs `lalapps_coh_PTF_inspiral`
+* This results will be posted soon in the issue (4434)[https://github.com/gwastro/pycbc/issues/4434]
+* Development friendly comments (PR)[https://github.com/gwastro/pycbc/pull/4513] has been approved.
+* Discussed a typical error caused at the `pycbc.strain.py` level when choosing the wrong input paramenters. Tito suggested doing this at the workflow generation level via comments on the config files and/or opening a PR to try making this error more explicit rather than introducing `assert` statements on `pycbc_multi_inspiral`. see (issue)[https://github.com/gwastro/pycbc/issues/4554]
+* Shared some insights on possible bottlenecks when reading large frame files.
+
+Tito:
+* Approved Sebastian's PR.
+* Commented about how much template information should Jacob's PR consider, based on what's currently being done by the all-sky searches.
+* Asked Sebastian to share performance test scripts, in order to confirm possible bottleneck while reading frame files.
+* Gave maintainer rights to Jacob and Sebastian since PR conflicts can not be easily resolved without them.
+
 ** 7 December 2023 **
 
 Attendance: Francesco, Prasia, Sebastian.
