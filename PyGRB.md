@@ -114,6 +114,7 @@ Attendance: Jacob, Tito, Francesco, Marco, Erin, Prasia
 Participants prefer the first option, but this must be discussed with the wider PyCBC crowd.
 
 **21 December 2023**
+
 Attendance: Jacob, Tito, Sebastian
 
 Jacob: presented slides with his approved/in-progress PRs 
