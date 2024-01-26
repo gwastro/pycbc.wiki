@@ -101,7 +101,18 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ## Telecons
 
-** 21 December 2023 **
+**25 January 2023**
+Attendance: Jacob, Tito, Francesco, Marco, Erin, Prasia
+*Jacob illustrates the PRs he is working on and the solution to use template ids to overcome one of the points raised in the review of his PR for `pycbc_pygrb_efficiency` (see [#4419](https://github.com/gwastro/pycbc/issues/4419)).  Plans to update the PR with this solution by next week.
+*Marco illustrates his fork for `pycbc_pygrb_page_tables` (see [#4419](https://github.com/gwastro/pycbc/issues/4419)).  Suggestion to avoid duplicating functions and rely on, e.g., ranking.py for methods to compute the new SNR.  Will clean up the fork and open a PR once Jacob's is through (there is some dependency).
+*Erin's work on `pycbc_pygrb_plot_stats_distribution` (see [#4419](https://github.com/gwastro/pycbc/issues/4419)) is not affected by the development above.
+*Francesco approves PR on Rachel's sky-grid code and Tito picks up issue [#4610](https://github.com/gwastro/pycbc/issues/4610) to improve it.
+*Prasia needs to ping #pycbc-code to decide where to place code to jitter injection distances.  Options are
+1. a method in the injection class; this could then be generalized/improved and all PyCBC would benefit from it;
+2. a standalone executable that the PyGRB workflows would use.
+Participants prefer the first option, but this must be discussed with the wider PyCBC crowd.
+
+**21 December 2023**
 Attendance: Jacob, Tito, Sebastian
 
 Jacob: presented slides with his approved/in-progress PRs 
@@ -123,7 +134,7 @@ Tito:
 * Asked Sebastian to share performance test scripts, in order to confirm possible bottleneck while reading frame files.
 * Gave maintainer rights to Jacob and Sebastian since PR conflicts can not be easily resolved without them.
 
-** 7 December 2023 **
+**7 December 2023**
 
 Attendance: Francesco, Prasia, Sebastian.
 
@@ -141,7 +152,7 @@ Prasia:
 * The issue will follow the discussion of whether we should put her code in a new separate script or whether it should inside pycbc's existing injection code.
 
 
-** 30 November 2023 **
+**30 November 2023**
 Attendance: Erin, Hannah, Marco, Sebastian.
 
 Marco:
@@ -160,7 +171,7 @@ Jacob:
 * Two PRs are ready for a re-review: [PR1](https://github.com/gwastro/pycbc/pull/4542), [PR2](https://github.com/gwastro/pycbc/pull/4550)
  
 
-** 23 November 2023**
+**23 November 2023**
 * Attendance:Prasia, Marco, Francesco, Sebastian
 
 * Francesco: will soon look into Tito's and Jacob's PRs.
