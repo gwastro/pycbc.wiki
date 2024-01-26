@@ -108,10 +108,10 @@ Attendance: Jacob, Tito, Francesco, Marco, Erin, Prasia
 * Marco illustrates his fork for `pycbc_pygrb_page_tables` (see [#4419](https://github.com/gwastro/pycbc/issues/4419)).  Suggestion to avoid duplicating functions and rely on, e.g., ranking.py for methods to compute the new SNR.  Will clean up the fork and open a PR once Jacob's is through (there is some dependency).
 * Erin's work on `pycbc_pygrb_plot_stats_distribution` (see [#4419](https://github.com/gwastro/pycbc/issues/4419)) is not affected by the development above.
 * Francesco approves PR on Rachel's sky-grid code and Tito picks up issue [#4610](https://github.com/gwastro/pycbc/issues/4610) to improve it.
-* Prasia needs to ping #pycbc-code to decide where to place code to jitter injection distances.  Options are
+* Prasia needs to ping #pycbc-code to decide where to place code to jitter injection distances.  Options are (participants prefer option 1, but this must be discussed with the wider PyCBC crowd):
   1. a method in the injection class; this could then be generalized/improved and all PyCBC would benefit from it;
   2. a standalone executable that the PyGRB workflows would use.
-Participants prefer the first option, but this must be discussed with the wider PyCBC crowd.
+
 
 **21 December 2023**
 
