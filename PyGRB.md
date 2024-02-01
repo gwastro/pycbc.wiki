@@ -101,6 +101,14 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ## Telecons
 
+**01 February 2024**
+Attendance: Jacob, Francesco, Marco, Sebastian
+
+* Jacob: PR's ready for review. see [#4502](https://github.com/gwastro/pycbc/pull/4502)), [#4550](https://github.com/gwastro/pycbc/pull/4550)), [#4562](https://github.com/gwastro/pycbc/pull/4562))  
+* Francesco: will start reviewing Jacob's PRs
+* Marco: Waiting for Jacob's changes to be merged. 
+* Sebastian: Almost done with the PyGRB_performance's [wikipage](https://github.com/sebastiangomezlopez/PyGRB_performance/wiki/PyGRB-mf-engine-performance-tests).
+
 **25 January 2023**
 
 Attendance: Jacob, Tito, Francesco, Marco, Erin, Prasia
