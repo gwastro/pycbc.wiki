@@ -102,6 +102,7 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 ## Telecons
 
 **01 February 2024**
+
 Attendance: Jacob, Francesco, Marco, Sebastian
 
 * Jacob: PR's ready for review. see [#4502](https://github.com/gwastro/pycbc/pull/4502)), [#4550](https://github.com/gwastro/pycbc/pull/4550)), [#4562](https://github.com/gwastro/pycbc/pull/4562))  
