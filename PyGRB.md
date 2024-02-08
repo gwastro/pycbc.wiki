@@ -101,6 +101,21 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ## Telecons
 
+**08 February 2024**
+
+Attendance: Jacob, Sebastian, Prasia, Erin
+
+* Prasia: Asking if her code should be a class in PyCBC or if it should be a seperate python file. Was told that normally we try to include it in existing scripts, ex. PyCBC_utils.
+* Jacob
+    * Waiting for PRs to go through.
+    * Will try to get efficiency code into workflow soon.
+    * Has run workflow during coding and has gotten it to run except for the postprocessing that is still in progress. 
+* Sebastian
+    * Was asked to give presentation on status of PyGRB. Comments on the PRs that we worked on would be appreciated.
+    * Made wikipage for PyGRB performance. 
+    * Working on seperating onsource and offsource. 
+* Erin: Will be working on running workflow.
+
 **01 February 2024**
 
 Attendance: Jacob, Francesco, Marco, Sebastian
