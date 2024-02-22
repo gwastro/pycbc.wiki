@@ -101,6 +101,24 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ## Telecons
 
+**22 February 2024**
+Attendance: Erin, Francesco, Jacob, Marco, Prasia, Sebastian
+* Erin
+    * Running the standard GW170817 workflow, but has noticed that it is quite slow.
+    * Suggested integrating code lines to increase disk space allocation into the standard GitLab workflow executable.
+* Francesco
+    * Agreed with Erin's comment and suggested opening a merge request
+* Jacob
+    * Running a workflow to check if the past PRs give consistent results.
+    * Noticed that the injection file produced by the workflow is empty and suggested investigating its causes
+* Marco
+    * Finishing merging his work on page tables with pycbc master
+    * Opened draft PR [#4649](https://github.com/gwastro/pycbc/pull/4649)
+* Prasia
+    * Working on `compute_injected_distance` following [Tito's comment ](https://github.com/gwastro/pycbc/issues/4591#issuecomment-1953916513)
+* Sebastian
+    * Going to give a presentation about the updates made in 2023 on `pyGRB`
+
 **08 February 2024**
 
 Attendance: Jacob, Sebastian, Prasia, Erin
