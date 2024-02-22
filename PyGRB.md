@@ -102,7 +102,9 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 ## Telecons
 
 **22 February 2024**
+
 Attendance: Erin, Francesco, Jacob, Marco, Prasia, Sebastian
+
 * Erin
     * Running the standard GW170817 workflow, but has noticed that it is quite slow.
     * Suggested integrating code lines to increase disk space allocation into the standard GitLab workflow executable.
