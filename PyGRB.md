@@ -113,7 +113,7 @@ Attendance: Francesco, Jacob, Erin, Tito, Marco, Sebastian
 
 * Jacob: 
   * Implemented fixes on `pycbc_pygrb_inj_combiner` related to injection names not matching what the postprocessing code expects.
-  * Reported the efficiency code producing negative errorbars. Most likely related to background triggers being wiped by an SNR cutoff (work in progress)
+  * Reported the efficiency code producing negative errorbars. Likely related to background triggers being wiped by an SNR cutoff (work in progress)
 
 * Sebastian: Started implementing on-source/off-source window separation. Opened new issue [#4659](https://github.com/gwastro/pycbc/issues/4659)
 
