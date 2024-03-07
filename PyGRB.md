@@ -101,6 +101,26 @@ Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan
 
 ## Telecons
 
+**07 March 2024**
+Attendance: Francesco, Jacob, Erin, Tito, Marco, Sebastian
+
+* Francesco: merged Jacob's PR [#397](https://git.ligo.org/ligo-cbc/pycbc-config/-/merge_requests/397) to update config files
+
+* Erin: Full workflow run complete. Discussed why the html pages were not produced
+  * Discussion led to finding job failures related to pycbc_pygrb_injfinder
+
+* Marco: Done with page_tables PR [#4649](https://github.com/gwastro/pycbc/pull/4649). However, there's something broken with the pycbc repo at the moment that forbids him to pass the tests.
+
+* Jacob: 
+  * Implemented fixes on pycbc_pygrb_injcombiner related to injection names not matching what the postprocessing code expects.
+  * Reported the efficiency code producing negative errorbars. Most likely related to background triggers being wiped by an SNR cutoff (work in progress)
+
+* Sebastian: Started implementing on-source/off-source window separation. Opened new issue [#4659](https://github.com/gwastro/pycbc/issues/4659)
+
+* Tito: mentioned Marion's work on skygrid fixes is currently in progress. see issue [4610](https://github.com/gwastro/pycbc/issues/4610)
+
+
+
 **22 February 2024**
 
 Attendance: Erin, Francesco, Jacob, Marco, Prasia, Sebastian
@@ -120,6 +140,7 @@ Attendance: Erin, Francesco, Jacob, Marco, Prasia, Sebastian
     * Working on `compute_injected_distance` following [Tito's comment ](https://github.com/gwastro/pycbc/issues/4591#issuecomment-1953916513)
 * Sebastian
     * Going to give a presentation about the updates made in 2023 on `pyGRB`
+
 
 **08 February 2024**
 
