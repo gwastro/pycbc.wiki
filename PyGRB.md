@@ -50,7 +50,7 @@ The offline workflow generator was progressively updated to work with the new ex
 * filtering
 * post-processing and production of results webpage
 
-The post-processing is handled by [`pycbc_pygrb_pp_workflow`](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) a dedicated workflow generator called by `pycbc_make_offline_grb_workflow`.
+The post-processing is handled by [`pycbc_pygrb_pp_workflow`](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) a dedicated workflow generator called by `pycbc_make_offline_grb_workflow`.  Another relevant file is [pycbc/workflow/grb_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/workflow/grb_utils.py)
  
 [#4288](https://github.com/gwastro/pycbc/pull/4288) allowed for a workflow to be generated, with timeslides and partial generation of the results webpage for a single sky-point.  The most recent example of the output page is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_apr2024_test2/).
 
@@ -77,14 +77,14 @@ Configuration files for testing **must** be maintained [here](https://git.ligo.o
 | Add other chisq tests | At the moment we only use the single IFO power chisq test, and assemble a cut by combining these. pycbc_multi_inspiral also calculates single IFO bank and auto chisq values but no cut is based on them. New pycbc chi-sq calc is no longer a bottle neck, but would be good to check that pygrb has no potential speed up by using these cheaper cuts. | Jacob | Issues fixed with chisq tests. Attempting to use BestNR as a metric for if the bank and auto chisq test give useful information. |  
 
 ## Post-processing and Results Webpage
-The work undertaken focused on abandoning all PyLAL dependencies, on having one executable per plot/table-production task rather than a couple of scripts producing several outputs, and on using hdf5 as input instead of xml.
+The work undertaken focused on
+- [x] abandoning all PyLAL dependencies
+- [x] having one executable per plot/table-production task rather than a couple of scripts producing several outputs, and on
+- [x] using hdf5 as I/O format rather than xml [#4419](https://github.com/gwastro/pycbc/issues/4419).
 
-For the time being, all new post-processing executables are placed in [pycbc/bin/pygrb](https://github.com/gwastro/pycbc/tree/master/bin/pygrb) and all utility functions in [pycbc/results/pygrb_postprocessing_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_postprocessing_utils.py), or [pycbc/results/pygrb_plotting_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py), while [pycbc/results/legacy_grb.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/legacy_grb.py) is destined to disappear (see [#4288]).
-
-- [x] All PyLAL dependencies in PyGRB have been removed.
+All new post-processing executables are placed in [pycbc/bin/pygrb](https://github.com/gwastro/pycbc/tree/master/bin/pygrb) and all utility functions in [pycbc/results/pygrb_postprocessing_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_postprocessing_utils.py), or [pycbc/results/pygrb_plotting_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/results/pygrb_plotting_utils.py).  `pycbc/results/legacy_grb.py` was removed (see [#4288](https://github.com/gwastro/pycbc/pull/3599)).
 
 * A list of todos and desiderata is maintained in issue [#3660](https://github.com/gwastro/pycbc/pull/3660).
-* An issue dedicated to the items remaining for the full transition from xml to hdf5 is [#4419](https://github.com/gwastro/pycbc/issues/4419)
 
 Credit for development so far: Cameron, Duncan, Francesco, Gino, Michael, Nathan, Viviana, Shamita.
 
