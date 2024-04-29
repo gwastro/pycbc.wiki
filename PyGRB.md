@@ -26,12 +26,12 @@ https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc
 - [x] Add [ligolw_cbc_align_total_spin](https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_align_total_spin) functionalities to PyCBC.
 - [ ] Add [ligolw_cbc_jitter_skyloc](https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc) functionalities to PyCBC
   - [x] Enable distributing injections over Fermi sky-localisation with pycbc_create_injections [#4209](https://github.com/gwastro/pycbc/pull/4209)
-  - [ ] Perform effective distance calculations, including folding phase error and amplitude error in distance draws. (Ongoing, assigned to: Prasia and Sam)
+  - [ ] Perform effective distance calculations, including folding phase error and amplitude error in distance draws. (Ongoing, assigned to: Prasia[#4591](https://github.com/gwastro/pycbc/issues/4591)
 
-An (**outdated!**) [wikipage](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) to coordinate this work is available.
+For the recording, [this](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) is the (**outdated!**) wiki-age originally set up to coordinate this effort.
 
 ### Ranking statistic
-- [ ] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.
+- [x] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.  Defined in [Iain Dorrington's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf).
 - [ ] Implement the ranking statistic based on machine learning proposed in [this thesis](https://dcc.ligo.org/LIGO-P2100285).
 - [ ] Test one against the other to perform an informed decision on wether to improve BestNR or pick up the machine-learning ranking statistic as the new standard.
 
@@ -40,22 +40,21 @@ This area of development addresses the [**postprocessing** and the **output webp
 * hdf5 files, rather than xml ones, and
 * PyCBC style output webpages.
 
-_As of October 2022 this work is in good shape ([preview](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/py3_pygrb_webpage_3/)), but see [this link](https://github.com/gwastro/pycbc/wiki/PyGRB#post-processing-and-results-webpage) for details._ 
+_As of April 2024 this work is essentially complete ([example](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_apr2024_test2/)); adjustments of scripts, configurations files, etc. will follow when needed.
 
 ### The workflow generator(s)
-In order to run the PyGRB pipeline one needs code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This will work out the relationships between different elements of the pipleine (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
+In order to run the PyGRB pipeline one needs code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This works out the relationships between different elements of the pipeline (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
 
-The existing offline workflow generator is being progressively updated to work with the new executables to perform:
+The offline workflow generator was progressively updated to work with the new executables to perform:
 * injections
 * filtering
 * post-processing and production of results webpage
 
-A dedicated [workflow generator](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow)) for the post-processing only has been written but will be phased out.
+The post-processing is handled by [`pycbc_pygrb_pp_workflow`](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) a dedicated workflow generator called by `pycbc_make_offline_grb_workflow`.
  
-[#4288](https://github.com/gwastro/pycbc/pull/4288) is dedicated to the points above and allows for a workflow to be generated, with timeslides and partial generation of the results webpage for a single sky-point. An example of the output is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_dev_test/).
+[#4288](https://github.com/gwastro/pycbc/pull/4288) allowed for a workflow to be generated, with timeslides and partial generation of the results webpage for a single sky-point.  The most recent example of the output page is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_apr2024_test2/).
 
-Issue [#4430](https://github.com/gwastro/pycbc/issues/4430) is dedicated to open points pertaining to the workflow generator(s).
-Links to an early [issue](https://github.com/gwastro/pycbc/issues/4045) and [PR](https://github.com/gwastro/pycbc/pull/4061) are also worth listing.
+At the moment, no issue is dedicated to open points pertaining to the workflow generator(s).
 
 The end products of this activity are
 - [ ] A complete workflow generator for offline analyses
@@ -68,14 +67,14 @@ Configuration files for testing **must** be maintained [here](https://git.ligo.o
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
 | [Time slides](PyGRB-TimeSlides-SkyGrids-Development) | Short (and maybe long) timeslides need to be implemented. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Erin, Hannah, Apratim | ✅ | 
-| Find a new reweighted SNR | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. | Jam/(Tom) | First attempt pushed to master. [#3466](https://github.com/gwastro/pycbc/issues/3466)| 
+|A new reweighted SNR | We are now using single detector chisq tests rather than coherent chisq. This means we need a new way of calculating the reweighted SNR. The one described in [Iain Dorrington's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf) is implemented | Jam/(Tom) | Relevant issue: [#3466](https://github.com/gwastro/pycbc/issues/3466)| 
 | Make work with injections | Injections were originally too slow. Need to implement the pycbc injfilterrejector stuff to make it go faster. | Iain | ✅ |
-| [Rewrite injection code](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Sam/Prasia/Steve | Missing jittering stage. [#3468](https://github.com/gwastro/pycbc/pull/3468) |
+| [Rewrite injection code](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) | These should use hdf5 and generally not be so ad hoc. We should get rid of inspinj, em filter, jitter sky loc, and align spin codes and replace with one executable that makes suitable injections for a GRB search: piggy back on [pycbc_create_injections](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_create_injections) and [pycbc_hdf5_splitbank](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_hdf5_splitbank)| Prasia | Missing jittering stage. [#3468](https://github.com/gwastro/pycbc/pull/3468) [#4591](https://github.com/gwastro/pycbc/issues/4591)|
 | [Search over sky grid](https://github.com/gwastro/pycbc/wiki/PyGRB-TimeSlides-SkyGrids-Development) | At the moment we can only search over a single sky point. pycbc_multi_inspiral will need to loop over a sky patch. | Stephanie |  ✅ [old wiki](https://github.com/tcarver1234/pycbc/wiki/Pygrb_Grid) [#4380](https://github.com/gwastro/pycbc/pull/4380)| 
 | Circularly polarised coherent SNR | This requires a new function to replace the old projection matrix function. It needs to find two matricies (left and right polarised), so it then requires changes later in the code to apply both of these matrices. | Jam/(Tom)/Andrew | ✅ [#3599](https://github.com/gwastro/pycbc/pull/3599) | 
 | Frame filelist must be a list of GWFs | Cache file functionality to be removed. Can run with cache. | -- | Not started |
-| Remove precessing stuff from event manager | If we are sure we do not want precessing stuff, then there is no point event manager storing these values, so we should remove them. Steve: yes remove as never used and unlikely to be used (new ideas about how to do a precessing search would requrie a re-write). | -- | Not started. |
-| Add other chisq tests | At the moment we only use the power chisq test. pycbc_multi_inspiral is (in theory) able to calculate the other chisq values if given the correct options (untested).  At the moment, however, the workflow generation script does not give it these values. Steve: New pycbc chi-sq calc would no longer be a bottle neck, but would be good to check that pygrb has no potential speed up by using these cheaper cuts. | Jacob | Issues fixed with chisq tests. Attempting to use BestNR as a metric for if the bank and auto chisq test give useful information. |  
+| Remove precessing stuff from event manager | There is no point in event manager storing these values, so we should remove them. They are never used and unlikely to be used (new ideas about how to do a precessing search would requrie a re-write). | -- | Not started. |
+| Add other chisq tests | At the moment we only use the single IFO power chisq test, and assemble a cut by combining these. pycbc_multi_inspiral also calculates single IFO bank and auto chisq values but no cut is based on them. New pycbc chi-sq calc is no longer a bottle neck, but would be good to check that pygrb has no potential speed up by using these cheaper cuts. | Jacob | Issues fixed with chisq tests. Attempting to use BestNR as a metric for if the bank and auto chisq test give useful information. |  
 
 ## Post-processing and Results Webpage
 The work undertaken focused on abandoning all PyLAL dependencies, on having one executable per plot/table-production task rather than a couple of scripts producing several outputs, and on using hdf5 as input instead of xml.
