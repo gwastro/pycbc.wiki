@@ -1,2 +1,2 @@
-| Model Name | Publications | Higher-order modes | Aligned Spin | Precession | Eccentricity | Tidal Deformability | Comments on limitations / validity | Domain | source code | PyCBC plugin |   
+| Model Name | Publications | HOM | Aligned Spin | Prec | Ecc | Tides | Comments on limitations / validity | Domain | source code | PyCBC plugin |   
 | ---------- | ------------ | -------------| ---------- | -------------| --------------------|-----|--|--|--|--|
