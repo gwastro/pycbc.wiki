@@ -28,7 +28,7 @@ https://github.com/gwastro/pycbc-pylal/blob/master/bin/ligolw_cbc_jitter_skyloc
   - [x] Enable distributing injections over Fermi sky-localisation with pycbc_create_injections [#4209](https://github.com/gwastro/pycbc/pull/4209)
   - [ ] Perform effective distance calculations, including folding phase error and amplitude error in distance draws. (Ongoing, assigned to: Prasia[#4591](https://github.com/gwastro/pycbc/issues/4591)
 
-For the recording, [this](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) is the (**outdated!**) wiki-age originally set up to coordinate this effort.
+For the record, [this](https://github.com/gwastro/pycbc/wiki/PyGRB-Injection-Development) is the (**outdated!**) wikipage originally set up to coordinate this effort.
 
 ### Ranking statistic
 - [x] Make (an equivalent of) the BestNR ranking statistic used by cohPTF available to `pycbc_multi_inspiral`.  Defined in [Iain Dorrington's thesis](http://orca.cf.ac.uk/128124/1/2019DorringtonIPhD.pdf).
