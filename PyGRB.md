@@ -40,7 +40,7 @@ This area of development addresses the [**postprocessing** and the **output webp
 * hdf5 files, rather than xml ones, and
 * PyCBC style output webpages.
 
-_As of April 2024 this work is essentially complete ([example](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_apr2024_test2/)); adjustments of scripts, configurations files, etc. will follow when needed.
+As of April 2024 this work is essentially complete; adjustments of scripts, configurations files, etc. will follow when needed. [Here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_oct2024_1/) is one of the most recent example pages.
 
 ### The workflow generator(s)
 In order to run the PyGRB pipeline one needs code that generates an analysis workflow, e.g., `pycbc_make_offline_grb_workflow` for offline GRB follow ups. This works out the relationships between different elements of the pipeline (querying data servers, fetching template banks, gating data, filtering data, preparing injections, searching for injections, making plots, etc.).
@@ -50,20 +50,20 @@ The offline workflow generator was progressively updated to work with the new ex
 * filtering
 * post-processing and production of results webpage
 
-The post-processing is handled by [`pycbc_pygrb_pp_workflow`](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_pp_workflow) a dedicated workflow generator called by `pycbc_make_offline_grb_workflow`.  Another relevant file is [pycbc/workflow/grb_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/workflow/grb_utils.py)
+The post-processing is handled by [`pycbc_pygrb_results_workflow`](https://github.com/gwastro/pycbc/blob/master/bin/pygrb/pycbc_pygrb_results_workflow) a dedicated workflow generator called by `pycbc_make_offline_grb_workflow`.  Another relevant file is [pycbc/workflow/grb_utils.py](https://github.com/gwastro/pycbc/blob/master/pycbc/workflow/grb_utils.py)
  
-[#4288](https://github.com/gwastro/pycbc/pull/4288) allowed for a workflow to be generated, with timeslides and partial generation of the results webpage for a single sky-point.  The most recent example of the output page is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_apr2024_test2/).
+The workflow generator currently allows for timeslides and looping over sky-points.  The most recent example of the output page is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_oct2024_1/).
 
 At the moment, no issue is dedicated to open points pertaining to the workflow generator(s).
 
 The end products of this activity are
-- [ ] A complete workflow generator for offline analyses
+- [x] A complete workflow generator for offline analyses
 - [ ] A complete workflow generator for medium latency analysis
 
 Configuration files for testing **must** be maintained [here](https://git.ligo.org/ligo-cbc/pycbc-config/-/tree/master/O4/pygrb/dev), where installation and run scripts for LDG clusters are available.
 
 
-## pycbc_multi_inspiral Tasks (**Update where possible!**)
+## pycbc_multi_inspiral Tasks
 | Issue | Description | Assigned to | Status |
 |---|---|---|---|
 | [Time slides](PyGRB-TimeSlides-SkyGrids-Development) | Short (and maybe long) timeslides need to be implemented. This will require changes to event manager: keep track of which time slide we are on and to treat events from a different time slide as separate events. Also requires changes to trig cluster, trig combiner, inj cluster, and inj combiner. | Erin, Hannah, Apratim | ✅ | 
