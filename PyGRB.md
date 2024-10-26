@@ -54,7 +54,7 @@ The post-processing is handled by [`pycbc_pygrb_results_workflow`](https://githu
  
 The workflow generator currently allows for timeslides and looping over sky-points.  The most recent example of the output page is available [here](https://ldas-jobs.ligo.caltech.edu/~francesco.pannarale/LVC/pygrb_oct2024_1/).
 
-At the moment, no issue is dedicated to open points pertaining to the workflow generator(s).
+The last open point pertaining to the workflow generator(s) is to fold in vetoes.
 
 The end products of this activity are
 - [x] A complete workflow generator for offline analyses
